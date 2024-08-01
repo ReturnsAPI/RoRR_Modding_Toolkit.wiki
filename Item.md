@@ -50,7 +50,7 @@ Returns a table of all item ID of the specified tier(s).
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| ...           | number   | A variable amount of `Item.TIER`s. |
+| ...           | number(s) | A variable amount of `Item.TIER`s. |
 
 <br><br>
 
@@ -61,7 +61,7 @@ Returns a random item ID from the specified tier(s).
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| ...           | number   | A variable amount of `Item.TIER`s. |
+| ...           | number(s) | A variable amount of `Item.TIER`s. |
 
 <br><br>
 
