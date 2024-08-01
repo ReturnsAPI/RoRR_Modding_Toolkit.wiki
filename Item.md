@@ -39,6 +39,7 @@ Returns the item ID (number) found in the global `class_item` array, or `nil` if
 | namespace     | string   | The namespace the item is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
 | identifier    | string   | The identifier of the item. Optional if providing in `namespace` already. |
 
+<br>
 
 `Item.get_stack_count(actor, item)`
 
