@@ -17,7 +17,7 @@ Callback.TYPE
 
 ## Functions
 
-`Callback.add(callback, id, func, replace) -> void`
+`Callback.add(callback, id, func, [replace]) -> void`
 
 Registers a function under a callback used by the game.
 
