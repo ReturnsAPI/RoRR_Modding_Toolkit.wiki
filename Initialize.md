@@ -1,1 +1,2 @@
-You can make a (non-local) function called `__initialize` for one-time initialization of content, called after the game is finished loading.
+You can make a (non-local) function called `__initialize` for one-time initialization of content, called after the game is finished loading.  
+This function will not be run again, even if the mod is hot reloaded.
