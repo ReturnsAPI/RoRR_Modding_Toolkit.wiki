@@ -21,7 +21,8 @@ None
 
 `Player.get_from_name(name) -> CInstance or nil`
 
-Returns the player instance with the given name (for `oP` instances, the variable is `user_name`), or `nil` if they do not exist.
+Returns the player instance with the given name (for `oP` instances, the variable is `user_name`),  
+or `nil` if they do not exist.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
