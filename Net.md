@@ -42,7 +42,7 @@ Registers a function under a provided identifier.
 
 `Net.send(func_id, target, player_name, ...) -> void`
 
-Sends a signal to other players to call a function with the given data.
+Sends a signal to other players to call a function with the given arguments.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -50,4 +50,4 @@ Sends a signal to other players to call a function with the given data.
 | func_id       | string   | The registered function to call. |
 | target        | number   | The `Net.TARGET` for the signal. <br>`all` by default. |
 | player_name   | string   | The name of the player to include/exclude. <br>Provide `nil` if target is `all`. |
-| ...           | number, string, table | A variable amount of data to send. <br>These will be passed in as arguments to the function when called. |
+| ...           | number, string, table | A variable amount of arguments to send. <br>These will be passed into the function when called. |
