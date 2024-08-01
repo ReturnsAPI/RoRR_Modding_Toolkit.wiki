@@ -29,7 +29,7 @@ Item.LOOT_TAG = {
 
 ## Functions
 
-`Item.find(namespace, identifier)`
+`Item.find(namespace, identifier) -> number or nil`
 
 Returns the item ID (number) found in the global `class_item` array, or `nil` if the item does not exist.
 
@@ -41,7 +41,7 @@ Returns the item ID (number) found in the global `class_item` array, or `nil` if
 
 <br><br>
 
-`Item.get_stack_count(actor, item)`
+`Item.get_stack_count(actor, item) -> number`
 
 Returns the total number of stacks (both real and temporary) of the specified item an actor has.
 
