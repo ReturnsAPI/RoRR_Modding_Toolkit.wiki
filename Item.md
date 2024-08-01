@@ -43,6 +43,28 @@ Returns the item ID (number) found in the global `class_item` array, or `nil` if
 
 <br><br>
 
+`Item.find_all(...) -> table`
+
+Returns a table of all item ID of the specified tier(s).
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| ...           | number   | A variable amount of `Item.TIER`s. |
+
+<br><br>
+
+`Item.get_random(...) -> number`
+
+Returns a random item ID from the specified tier(s).
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| ...           | number   | A variable amount of `Item.TIER`s. |
+
+<br><br>
+
 `Item.get_stack_count(actor, item) -> number`
 
 Returns the total number of stacks (both real and temporary) of the specified item an actor has.
