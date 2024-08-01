@@ -1,5 +1,16 @@
 ## Functions
 
+`Helper.initialize(func) -> void`
+
+Marks the function for initialization, which runs once after everything is loaded.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| func          | function | The function to run at initialization time. |
+
+<br><br>
+
 `Helper.chance(n) -> bool`
 
 Returns `true` on success, and `false` otherwise.
