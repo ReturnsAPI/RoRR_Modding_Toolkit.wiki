@@ -31,7 +31,7 @@ Item.LOOT_TAG = {
 
 `Item.find(namespace, identifier)`
 
-Returns the item ID (number) found in the global `class_item` array, or `nil` if none is found.
+Returns the item ID (number) found in the global `class_item` array, or `nil` if the item does not exist.
 
 **Parameters:**
 | **Parameter** | **Type** | **Description** |
@@ -40,3 +40,12 @@ Returns the item ID (number) found in the global `class_item` array, or `nil` if
 | identifier    | string   | The identifier of the item. Optional if providing in `namespace` already. |
 
 
+`Item.get_stack_count(actor, item)`
+
+Returns the total number of stacks (both real and temporary) of the specified item an actor has.
+
+**Parameters:**
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| actor         | CInstance | The GameMaker instance of the actor. |
+| item          | number    | The item ID. |
