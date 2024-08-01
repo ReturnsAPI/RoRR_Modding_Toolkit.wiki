@@ -135,12 +135,12 @@ Registers a callback for an item.
 **`damager` struct:**  
 | **Variable** |  **Type**  | **Description** |
 | ------------ | ---------- | --------------- |
+| critical | bool | Whether or not the damager is a critical hit. <br>Setting this to `true` does _not_ double damage automatically. |
+| damage | number | The actual damage value of the damager. |
+| parent | CInstance | The parent instance of the damage. <br>May not exist (e.g., if killed). |
+| proc | bool | Whether or not this damager can proc items. |
+| stun | number | The stun value of the damager. |
+| team | number | The team the damager belongs to. |
 | x | number | The x position. |
 | y | number | The y position. |
-| team | number | The team the damager belongs to. |
-| parent | CInstance | The parent instance of the damage. <br>May not exist (e.g., if killed). |
-| damage | number | The actual damage value of the damager. |
-| stun | number | The stun value of the damager. |
-| critical | bool | Whether or not the damager is a critical hit. <br>Setting this to `true` does _not_ double damage automatically. |
-| proc | bool | Whether or not this damager can proc items. |
-| more here add later
+| add more here later
