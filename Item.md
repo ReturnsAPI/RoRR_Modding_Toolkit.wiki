@@ -28,6 +28,7 @@ Item.LOOT_TAG = {
 ```
 
 <br>
+
 ## General Functions
 
 `Item.find(namespace, identifier) -> number or nil`
@@ -53,6 +54,7 @@ Returns the total number of stacks (both real and temporary) of the specified it
 | item          | number    | The item ID. |
 
 <br>
+
 ## Custom Item Functions
 
 `Item.create(namespace, identifier) -> number`
