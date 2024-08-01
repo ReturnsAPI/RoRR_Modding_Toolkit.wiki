@@ -120,8 +120,8 @@ Registers a callback for an item.
 **Callbacks:**  
 | **Callback** |            **Arguments**           | **Description** |
 | ------------ | ---------------------------------- | --------------- |
-| "onPickup"   | `actor, stack_count`               | Called when a stack is added. |
-| "onRemove"   | `actor, stack_count`               | Called when a stack is removed. |
+| "onPickup"   | `actor, stack_count`               | Called when a stack is added. <br>`stack_count` is the amount of stacks after pickup. |
+| "onRemove"   | `actor, stack_count`               | Called when a stack is removed. <br>`stack_count` is the amount of stacks prior to removal. |
 | "onShoot"    | `attacker, damager, stack_count`   | Called whenever an attack damager is created. |
 | "onHit"      | `attacker, victim, damager, stack_count` | Called whenever an attack damager hits a target. |
 | "onKill"     | `attacker, victim, stack_count`    | Called when this actor kills a target. |
