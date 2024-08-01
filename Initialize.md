@@ -1,1 +1,1 @@
-test
+After all content has been loaded, RoRR Modding Toolkit will loop through every mod and call any `__initialize` functions it finds.
