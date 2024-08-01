@@ -1,4 +1,4 @@
-### Enums
+## Enums
 
 ```lua
 Item.TIER = {
@@ -26,3 +26,15 @@ Item.LOOT_TAG = {
     item_blacklist_infuser          = 256
 }
 ```
+
+## Functions
+
+`Item.find(namespace, identifier)`
+
+Returns the item ID (number) found in the global `class_item` array, or `nil` if none is found.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --------- | ---- | ----------- |
+| namespace | string | The namespace the item is in. |
+| identifier | string | The identifier of the item. |
