@@ -19,7 +19,7 @@ Returns an ease in value for a given value `x` between 0 and 1.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | x             | number   | The value to apply easing to, <br>between 0 and 1. |
-| [n]           | number   | The easing power (default 2, or quadratic). |
+| [n]           | number   | The easing power. <br>`2` by default (quadratic). |
 
 <br><br>
 
@@ -31,7 +31,7 @@ Returns an ease out value for a given value `x` between 0 and 1.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | x             | number   | The value to apply easing to, <br>between 0 and 1. |
-| [n]           | number   | The easing power (default 2, or quadratic). |
+| [n]           | number   | The easing power. <br>`2` by default (quadratic). |
 
 <br><br>
 
