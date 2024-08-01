@@ -4,7 +4,7 @@
 
 Returns the player instance of this game client, or `nil` if it does not exist.
 
-**Parameters:**
+**Parameters:**  
 None
 
 <br><br>
@@ -14,7 +14,7 @@ None
 Returns the player instance of the lobby host, or `nil` if it does not exist.  
 Returns `nil` if not online.
 
-**Parameters:**
+**Parameters:**  
 None
 
 <br><br>
@@ -23,7 +23,7 @@ None
 
 Returns the player instance with the given name (for `oP` instances, the variable is `user_name`), or `nil` if they do not exist.
 
-**Parameters:**
+**Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | name          | string   | The name of the player to get. |
