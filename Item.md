@@ -75,8 +75,8 @@ Returns a table of all the `class_item` array properties for the given item.
 | tier | number | The `Item.TIER` of the item. |
 | sprite_id | number | The GameMaker sprite_index of the item. |
 | object_id | number | The GameMaker object_index of the item. |
-| item_log_id |  | 
-| achievement_id |  | 
+| item_log_id | number or nil | 
+| achievement_id | number or nil | 
 | is_hidden | bool | 
 | effect_display |  | 
 | actor_component |  | 
