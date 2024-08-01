@@ -1,1 +1,1 @@
-You can make a (non-local) function called `__initialize` for one-time initialization of content, called after all vanilla content and mods have been loaded.
+You can make a (non-local) function called `__initialize` for one-time initialization of content, called after the game is finished loading.
