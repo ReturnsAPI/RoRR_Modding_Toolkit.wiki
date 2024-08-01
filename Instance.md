@@ -65,7 +65,7 @@ Spawns a command crate on the ground below the given position.
 The contents of the crate can be replaced with an array of `class_item` IDs.  
 
 In online multiplayer, spawning as host will automatically sync spawning with clients.  
-[!] Do not manually spawn as client.  
+**[ ! ]** Do not manually spawn as client.  
 
 Returns the spawned instance.  
 
