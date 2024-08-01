@@ -33,7 +33,7 @@ Item.LOOT_TAG = {
 
 Returns the item ID (number) found in the global `class_item` array, or `nil` if the item does not exist.
 
-**Parameters:**
+**Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | namespace     | string   | The namespace the item is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
@@ -45,7 +45,7 @@ Returns the item ID (number) found in the global `class_item` array, or `nil` if
 
 Returns the total number of stacks (both real and temporary) of the specified item an actor has.
 
-**Parameters:**
+**Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | actor         | CInstance | The GameMaker instance of the actor. |
