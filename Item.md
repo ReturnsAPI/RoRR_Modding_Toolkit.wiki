@@ -116,3 +116,18 @@ Registers a callback for an item.
 | item          | number   | The item ID.    |
 | callback      | string   | The type of callback to register (listed below). |
 | func          | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
+
+**Callbacks:**  
+| **Callback** |            **Arguments**           | **Description** |
+| ------------ | ---------------------------------- | --------------- |
+| "onPickup"   | `actor, stack_count`               | Called when a stack is added. |
+| "onRemove"   | `actor, stack_count`               | Called when a stack is removed. |
+| "onShoot"    | `attacker, damager, stack_count`   | Called whenever an attack damager is created. |
+| "onHit"      | `attacker, victim, damager, stack_count` | Called whenever an attack damager hits a target. |
+| "onKill"     | `attacker, victim, stack_count`    | Called when this actor kills a target. |
+| "onDamaged"  | `actor, damager, stack_count`      | Called when this actor takes damage. |
+| "onDamageBlocked" | `actor, damager, stack_count` | Called when this actor blocks damage. |
+| "onInteract" | `actor, interactable, stack_count` | Called when this actor uses an interactable. |
+| "onEquipmentUse" | `actor, equipment, stack_count` | Called when this actor uses an equipment item. |
+| "onStep"     | `actor, stack_count`           | Called every frame. |
+| "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
