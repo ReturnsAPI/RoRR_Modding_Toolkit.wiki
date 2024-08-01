@@ -27,7 +27,7 @@ Item.LOOT_TAG = {
 }
 ```
 
-<br>
+<br><br>
 
 ## General Functions
 
@@ -53,7 +53,7 @@ Returns the total number of stacks (both real and temporary) of the specified it
 | actor         | CInstance | The GameMaker instance of the actor. |
 | item          | number    | The item ID. |
 
-<br>
+<br><br>
 
 ## Custom Item Functions
 
