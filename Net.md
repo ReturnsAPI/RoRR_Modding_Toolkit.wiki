@@ -29,7 +29,7 @@ None
 
 <br><br>
 
-`Net.register(func_id, func, replace) -> void`
+`Net.register(func_id, func, [replace]) -> void`
 
 Registers a function under a provided identifier.
 
@@ -38,7 +38,7 @@ Registers a function under a provided identifier.
 | ------------- | -------- | --------------- |
 | func_id       | string   | The identifier to register under. |
 | func          | function | The function to register. |
-| replace       | bool     | Whether to replace an existing function with the same identifier. <br>`false` by default. |
+| [replace]     | bool     | Whether to replace an existing function with the same identifier. <br>`false` by default. |
 
 <br><br>
 
