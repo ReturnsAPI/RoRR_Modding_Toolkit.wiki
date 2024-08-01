@@ -27,4 +27,4 @@ Registers a function under a callback used by the game.
 | callback      | string   | The type of callback to register. |
 | id            | string   | The identifier to register under. |
 | func          | function | The function to register. <br>The arguments for it should be `(self, other, result, args)`. |
-| replace       | bool     | Whether to replace an existing function with the same identifier. <br>`false` by default. |
+| [replace]     | bool     | Whether to replace an existing function with the same identifier. <br>`false` by default. |
