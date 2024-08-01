@@ -131,3 +131,16 @@ Registers a callback for an item.
 | "onEquipmentUse" | `actor, equipment, stack_count` | Called when this actor uses an equipment item. |
 | "onStep"     | `actor, stack_count`           | Called every frame. |
 | "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
+
+**`damager` struct:**  
+| **Variable** |  **Type**  | **Description** |
+| ------------ | ---------- | --------------- |
+| x | number | The x position. |
+| y | number | The y position. |
+| team | number | The team the damager belongs to. |
+| parent | CInstance | The parent instance of the damage. <br>May not exist (e.g., if killed). |
+| damage | number | The actual damage value of the damager. |
+| stun | number | The stun value of the damager. |
+| critical | bool | Whether or not the damager is a critical hit. <br>Setting this to `true` does _not_ double damage automatically. |
+| proc | bool | Whether or not this damager can proc items. |
+| more here add later
