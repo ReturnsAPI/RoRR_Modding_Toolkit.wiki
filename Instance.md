@@ -47,7 +47,8 @@ Returns the first instance of the specified object_index(es), or `nil` if none e
 
 `Instance.find_all(...) -> table, bool`
 
-Returns a table of all instances of the specified object_index(es), <br>and a boolean that is `true` if the table is _not_ empty, and `false` otherwise.
+Returns a table of all instances of the specified object_index(es),  
+and a boolean that is `true` if the table is _not_ empty, and `false` otherwise.
 
 **Parameters:**
 | **Parameter** | **Type** | **Description** |
