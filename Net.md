@@ -16,6 +16,8 @@ Net.TARGET = {
 }
 ```
 
+<br><br>
+
 ## Functions
 
 `Net.get_type() -> number`
