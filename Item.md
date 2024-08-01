@@ -132,7 +132,7 @@ Registers a callback for an item.
 | "onStep"     | `actor, stack_count`           | Called every frame. |
 | "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
 
-**`damager` struct:**  
+**`damager` struct:** (should be modified as an "onShoot")  
 | **Variable** |  **Type**  | **Description** |
 | ------------ | ---------- | --------------- |
 | critical | bool | Whether or not the damager is a critical hit. <br>Setting this to `true` does _not_ double damage automatically. |
