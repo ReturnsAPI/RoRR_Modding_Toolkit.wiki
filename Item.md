@@ -57,10 +57,10 @@ Returns the total number of stacks (both real and temporary) of the specified it
 
 ## Custom Item Functions
 
-`Item.create(namespace, identifier) -> number`
+`Item.create(namespace, identifier) -> number or nil`
 
 Creates a new item with the given namespace and identifier if it does not already exist.  
-Returns the item ID.  
+Returns the item ID, or `nil` if the item already exists.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
