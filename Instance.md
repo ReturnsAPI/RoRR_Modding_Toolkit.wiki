@@ -41,7 +41,7 @@ Returns the first instance of the specified object_index(es), or `nil` if none e
 **Parameters:**
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| ...           | number or table | A variable amount of GameMaker object_indexes to check. <br>Alternatively, a table containing them can be provided. |
+| ...           | number(s) or table | A variable amount of GameMaker object_indexes to check. <br>Alternatively, a table containing them can be provided. |
 
 <br><br>
 
@@ -52,4 +52,4 @@ Returns a table of all instances of the specified object_index(es), <br>and a bo
 **Parameters:**
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| ...           | number or table | A variable amount of GameMaker object_indexes to check. <br>Alternatively, a table containing them can be provided. |
+| ...           | number(s) or table | A variable amount of GameMaker object_indexes to check. <br>Alternatively, a table containing them can be provided. |
