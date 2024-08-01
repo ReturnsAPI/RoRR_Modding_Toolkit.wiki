@@ -27,4 +27,4 @@ or `nil` if they do not exist.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| name          | string   | The name of the player to get. |
+| name          | string   | The name of the player to search for. |
