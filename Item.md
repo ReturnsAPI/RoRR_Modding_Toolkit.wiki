@@ -56,7 +56,7 @@ Returns a table of all item ID of the specified tier(s).
 
 `Item.get_data(item) -> table`
 
-Returns a table of all the class_item array properties for the given item.
+Returns a table of all the `class_item` array properties for the given item.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
