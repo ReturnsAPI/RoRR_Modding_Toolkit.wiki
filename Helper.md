@@ -11,7 +11,7 @@ Returns `true` on success, and `false` otherwise.
 
 <br><br>
 
-`Helper.ease_in(x, n) -> number`
+`Helper.ease_in(x, [n]) -> number`
 
 Returns an ease in value for a given value `x` between 0 and 1.
 
@@ -19,11 +19,11 @@ Returns an ease in value for a given value `x` between 0 and 1.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | x             | number   | The value to apply easing to, <br>between 0 and 1. |
-| n             | number   | The easing power (default 2, or quadratic). |
+| [n]           | number   | The easing power (default 2, or quadratic). |
 
 <br><br>
 
-`Helper.ease_out(x, n) -> number`
+`Helper.ease_out(x, [n]) -> number`
 
 Returns an ease out value for a given value `x` between 0 and 1.
 
@@ -31,7 +31,7 @@ Returns an ease out value for a given value `x` between 0 and 1.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | x             | number   | The value to apply easing to, <br>between 0 and 1. |
-| n             | number   | The easing power (default 2, or quadratic). |
+| [n]           | number   | The easing power (default 2, or quadratic). |
 
 <br><br>
 
