@@ -1,1 +1,1 @@
-After all content has been loaded, RoRR Modding Toolkit will loop through every mod and call any `__initialize` functions it finds.
+You can make a (non-local) function called `__initialize` for one-time initialization of content, called after all vanilla content and mods have been loaded.
