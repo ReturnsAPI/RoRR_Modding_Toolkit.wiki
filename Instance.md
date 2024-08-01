@@ -21,6 +21,8 @@ Instance.teleporters = {
 }
 ```
 
+<br><br>
+
 ## Functions
 
 `Instance.exists(inst) -> bool`
