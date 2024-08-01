@@ -74,6 +74,6 @@ Returns the spawned instance.
 | ------------- | -------- | --------------- |
 | x             | number   | The x position to spawn at. |
 | y             | number   | The y position to spawn at. <br>Will spawn on the ground if in the air. |
-| tier          | number   | The `Item.TIER` of the crate. <br>Determines appearance and base item pool. |
+| tier          | number   | The [`Item.TIER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item) of the crate. <br>Determines appearance and base item pool. |
 | [items]       | table    | The contents to replace the base item pool with. <br>Pass `nil` if you wish to set `depth` only. |
 | [depth]       | number   | The depth to spawn the crate at. <br>`0` by default. |
