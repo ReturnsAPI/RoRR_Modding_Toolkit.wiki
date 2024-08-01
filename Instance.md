@@ -1,1 +1,44 @@
-blank
+## Tables
+
+```lua
+Instance.chests = {
+    gm.constants.oChest1, gm.constants.oChest2, gm.constants.oChest5,
+    gm.constants.oChestHealing1, gm.constants.oChestDamage1, gm.constants.oChestUtility1,
+    gm.constants.oChestHealing2, gm.constants.oChestDamage2, gm.constants.oChestUtility2,
+    gm.constants.oGunchest
+}
+```
+
+```lua
+Instance.shops = {
+    gm.constants.oShop1, gm.constants.oShop2
+}
+```
+
+```lua
+Instance.teleporters = {
+    gm.constants.oTeleporter, gm.constants.oTeleporterEpic
+}
+```
+
+## Functions
+
+`Instance.exists(inst)`
+
+Returns `true` if the instance exists, and `false` otherwise.
+
+**Parameters:**
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| inst          | CInstance | The GameMaker instance to check. |
+
+<br><br>
+
+`Instance.find(...)`
+
+Returns the first instance of the specified object_index(es), or `nil` if none exist.
+
+**Parameters:**
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| ...           | number   | A variable amount of GameMaker object_indexes to check. <br>Alternatively, a table containing them can be provided. |
