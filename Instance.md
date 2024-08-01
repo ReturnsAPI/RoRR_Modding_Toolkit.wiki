@@ -27,7 +27,7 @@ Instance.teleporters = {
 
 Returns `true` if the instance exists, and `false` otherwise.
 
-**Parameters:**
+**Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | inst          | CInstance | The GameMaker instance to check. |
@@ -38,7 +38,7 @@ Returns `true` if the instance exists, and `false` otherwise.
 
 Returns the first instance of the specified object_index(es), or `nil` if none exist.
 
-**Parameters:**
+**Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | ...           | number(s) or table | A variable amount of GameMaker object_indexes to check. <br>Alternatively, a table containing them can be provided. |
@@ -50,7 +50,7 @@ Returns the first instance of the specified object_index(es), or `nil` if none e
 Returns a table of all instances of the specified object_index(es),  
 and a boolean that is `true` if the table is _not_ empty, and `false` otherwise.
 
-**Parameters:**
+**Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | ...           | number(s) or table | A variable amount of GameMaker object_indexes to check. <br>Alternatively, a table containing them can be provided. |
