@@ -54,6 +54,37 @@ Returns a table of all item ID of the specified tier(s).
 
 <br><br>
 
+`Item.get_data(item) -> table`
+
+Returns a table of all the class_item array properties for the given item.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| item          | number   | The item ID.    |
+
+**Properties:**
+| **Property** | **Type** | **Description** |
+| ------------ | -------- | --------------- |
+| namespace | string | The namespace the item is in. |
+| identifier | string | The identifier of the item. |
+| token_name | string | The translation string for the item name. |
+| token_text | string | The translation string for the item pickup description.
+| on_acquired | number | The callback ID when picked up. |
+| on_removed | number | The callback ID when removed from inventory. |
+| tier | number | The `Item.TIER` of the item. |
+| sprite_id | number | The GameMaker sprite_index of the item. |
+| object_id | number | The GameMaker object_index of the item. |
+| item_log_id |  | 
+| achievement_id |  | 
+| is_hidden | bool | 
+| effect_display |  | 
+| actor_component |  | 
+| loot_tags | number | The `Item.LOOT_TAGS` of the item, as a sum. |
+| is_new_item | bool | 
+
+<br><br>
+
 `Item.get_random(...) -> number`
 
 Returns a random item ID from the specified tier(s).
