@@ -1,1 +1,53 @@
-blank
+## Enums
+
+```lua
+Net.TYPE = {
+    single      = 0,
+    host        = 1,
+    client      = 2
+}
+```
+
+```lua
+Net.TARGET = {
+    all         = 0,
+    only        = 1,
+    exclude     = 2
+}
+```
+
+## Functions
+
+`Net.get_type() -> number`
+
+Returns the corresponding `Net.TYPE` based on the current network status.
+
+**Parameters:**  
+None
+
+<br><br>
+
+`Net.register(func_id, func, replace) -> void`
+
+Registers a function under a provided identifier.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| func_id       | string   | The identifier to register under. |
+| func          | function | The function to register. |
+| replace       | bool     | Whether to replace an existing function with the same identifier. <br>``false` by default. |
+
+<br><br>
+
+`Net.send(func_id, target, player_name, ...) -> void`
+
+Sends a signal to other players to call a function with the given data.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| func_id       | string   | The registered function to call. |
+| target        | number   | The `Net.TARGET` for the signal. <br>`all` by default. |
+| player_name   | string   | The name of the player to include/exclude. <br>Provide `nil` if target is `all`. |
+| ...           | number, string, table | A variable amount of data to send. <br>These will be passed in as arguments to the function when called. |
