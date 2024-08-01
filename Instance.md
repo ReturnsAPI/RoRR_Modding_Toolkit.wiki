@@ -41,4 +41,15 @@ Returns the first instance of the specified object_index(es), or `nil` if none e
 **Parameters:**
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| ...           | number   | A variable amount of GameMaker object_indexes to check. <br>Alternatively, a table containing them can be provided. |
+| ...           | number or table | A variable amount of GameMaker object_indexes to check. <br>Alternatively, a table containing them can be provided. |
+
+<br><br>
+
+`Instance.find_all(...)`
+
+Returns a table of all instances of the specified object_index(es), <br>and a boolean that is `true` if the table is _not_ empty, and `false` otherwise.
+
+**Parameters:**
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| ...           | number or table | A variable amount of GameMaker object_indexes to check. <br>Alternatively, a table containing them can be provided. |
