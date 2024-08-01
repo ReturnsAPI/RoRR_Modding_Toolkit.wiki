@@ -13,6 +13,8 @@ Callback.TYPE
     net_message_onReceived, console_onCommand
 ```
 
+<br><br>
+
 ## Functions
 
 `Callback.add(callback, id, func, replace) -> void`
