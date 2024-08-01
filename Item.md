@@ -108,9 +108,11 @@ Sets the loot tags of an item.
 
 `Item.add_callback(item, callback, func) -> void`
 
-desc
+Registers a callback for an item.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | item          | number   | The item ID.    |
+| callback      | string   | The type of callback to register (listed below). |
+| func          | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
