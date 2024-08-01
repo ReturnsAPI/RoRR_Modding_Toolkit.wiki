@@ -4,12 +4,18 @@
 
 Returns the player instance of this game client, or `nil` if it does not exist.
 
+**Parameters:**
+None
+
 <br><br>
 
 `Player.get_host() -> CInstance or nil`
 
 Returns the player instance of the lobby host, or `nil` if it does not exist.  
 Returns `nil` if not online.
+
+**Parameters:**
+None
 
 <br><br>
 
