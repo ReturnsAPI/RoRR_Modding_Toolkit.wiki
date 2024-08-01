@@ -27,7 +27,7 @@ Item.LOOT_TAG = {
 }
 ```
 
-## Functions
+## General Functions
 
 `Item.find(namespace, identifier) -> number or nil`
 
@@ -50,3 +50,63 @@ Returns the total number of stacks (both real and temporary) of the specified it
 | ------------- | -------- | --------------- |
 | actor         | CInstance | The GameMaker instance of the actor. |
 | item          | number    | The item ID. |
+
+## Custom Item Functions
+
+`Item.create(namespace, identifier) -> number`
+
+Creates a new item with the given namespace and identifier if it does not already exist.  
+Returns the item ID.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| namespace     | string   | The namespace for the item. |
+| identifier    | string   | The identifier for the item. |
+
+<br><br>
+
+`Item.set_sprite(item, sprite) -> void`
+
+Sets the sprite of an item.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| item          | number   | The item ID. |
+| sprite        | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`gm.sprite_add`](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_add.htm). |
+
+<br><br>
+
+`Item.set_tier(item, tier) -> void`
+
+Sets the tier of an item, and adds it to the corresponding loot pool.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| item          | number   | The item ID. |
+| tier          | number   | The `Item.TIER` to set it to. |
+
+<br><br>
+
+`Item.set_loot_tags(item, ...) -> void`
+
+Sets the loot tags of an item.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| item          | number   | The item ID.    |
+| ...           | number   | A variable amount of `Item.LOOT_TAGS` to add. |
+
+<br><br>
+
+`Item.add_callback(item, callback, func) -> void`
+
+desc
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| item          | number   | The item ID.    |
