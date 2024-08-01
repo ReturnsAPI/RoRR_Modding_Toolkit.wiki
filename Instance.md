@@ -23,7 +23,7 @@ Instance.teleporters = {
 
 ## Functions
 
-`Instance.exists(inst)`
+`Instance.exists(inst) -> bool`
 
 Returns `true` if the instance exists, and `false` otherwise.
 
@@ -34,7 +34,7 @@ Returns `true` if the instance exists, and `false` otherwise.
 
 <br><br>
 
-`Instance.find(...)`
+`Instance.find(...) -> CInstance or nil`
 
 Returns the first instance of the specified object_index(es), or `nil` if none exist.
 
@@ -45,7 +45,7 @@ Returns the first instance of the specified object_index(es), or `nil` if none e
 
 <br><br>
 
-`Instance.find_all(...)`
+`Instance.find_all(...) -> table, bool`
 
 Returns a table of all instances of the specified object_index(es), <br>and a boolean that is `true` if the table is _not_ empty, and `false` otherwise.
 
