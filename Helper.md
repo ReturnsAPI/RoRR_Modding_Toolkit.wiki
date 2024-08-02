@@ -63,7 +63,8 @@ When mixing number indexed and string keys, the indexed values will come first i
 
 `Helper.table_to_string(table) -> string`
 
-Returns a string encoding of a table.
+Returns a string encoding of a table.  
+The table should contain only Lua types (bool, number, string, table).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
