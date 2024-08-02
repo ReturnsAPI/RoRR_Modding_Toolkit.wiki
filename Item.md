@@ -141,7 +141,7 @@ Sets the sprite of an item and its log (if it exists).
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | item          | number   | The item ID. |
-| sprite        | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`gm.sprite_add`](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_add.htm). |
+| sprite        | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Resources). |
 
 <br><br>
 
