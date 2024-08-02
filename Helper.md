@@ -73,12 +73,12 @@ Returns the table from a string encoding.
 
 `Helper.mixed_hyperbolic(stack_count, chance, [base_chance]) -> number`
 
-Returns the % chance of the stack count using a variant of hyperbolic scaling.  
+Returns the % chance (between 0 and 1) of the stack count using a variant of hyperbolic scaling.  
 The first stack will always equal the stack %, and not slightly under (as is with the normal hyperbolic formula used).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | stack_count   | number   | The stack count |
-| chance        | number   | The proc chance/scaling/etc. per stack. |
-| [base_chance] | number   | A base % value, should the additional stack <br>value be different from the first stack. |
+| chance        | number   | The proc chance/scaling/etc. per stack, between 0 and 1. |
+| [base_chance] | number   | A base % value (between 0 and 1), should the additional <br>stack value be different from the first stack. |
