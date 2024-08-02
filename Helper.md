@@ -68,3 +68,17 @@ Returns the table from a string encoding.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | string        | string   | The string to decode. |
+
+<br><br>
+
+`Helper.mixed_hyperbolic(stack_count, chance, [base_chance]) -> number`
+
+Returns the % chance of the stack count using a variant of hyperbolic scaling.  
+The first stack will always equal the base stack chance.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| stack_count   | number   | The stack count |
+| chance        | number   | The proc chance/scaling/etc. per stack. |
+| [base_chance] | number   | A base % value, should the additional stack <br>value be different from the first stack. |
