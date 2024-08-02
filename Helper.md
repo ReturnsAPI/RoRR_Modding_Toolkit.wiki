@@ -79,6 +79,6 @@ The first stack will always equal the stack %, and not slightly under (as is wit
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| stack_count   | number   | The stack count |
+| stack_count   | number   | The stack count. |
 | chance        | number   | The proc chance/scaling/etc. per stack, between 0 and 1. |
 | [base_chance] | number   | A base % value (between 0 and 1), should the additional <br>stack value be different from the first stack. |
