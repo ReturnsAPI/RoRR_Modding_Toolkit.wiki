@@ -27,7 +27,7 @@ Applying the same buff while it is already active will set it to the new duratio
 
 <br><br>
 
-`Buff.get_stack(actor, buff) -> number`
+`Buff.get_stack_count(actor, buff) -> number`
 
 Returns the stack count of the specified buff an actor has.
 
