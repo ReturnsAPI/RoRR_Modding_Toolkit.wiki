@@ -137,7 +137,7 @@ Sets the sprite of an item.
 
 `Item.set_tier(item, tier) -> void`
 
-Sets the tier of an item, and adds it to the corresponding loot pool.
+Sets the tier of an item, and adds it to the corresponding loot pool (and removes it from its old one).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
