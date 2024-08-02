@@ -27,6 +27,14 @@ Item.LOOT_TAG = {
 }
 ```
 
+```lua
+Item.TYPE = {
+    all         = 0,
+    real        = 1,
+    temporary   = 2
+}
+```
+
 <br><br>
 
 ## General Functions
@@ -96,7 +104,7 @@ Returns a random item ID from the specified tier(s).
 
 <br><br>
 
-`Item.get_stack_count(actor, item) -> number`
+`Item.get_stack_count(actor, item, [type]) -> number`
 
 Returns the total number of stacks (both real and temporary) of the specified item an actor has.
 
@@ -105,6 +113,7 @@ Returns the total number of stacks (both real and temporary) of the specified it
 | ------------- | -------- | --------------- |
 | actor         | CInstance | The GameMaker instance of the actor. |
 | item          | number    | The item ID. |
+| [type]        | number    | The `Item.TYPE` to check. <br>`all` by default. |
 
 <br><br>
 
