@@ -106,7 +106,7 @@ Returns a random item ID from the specified tier(s).
 
 `Item.get_stack_count(actor, item, [type]) -> number`
 
-Returns the total number of stacks (both real and temporary) of the specified item an actor has.
+Returns the stack count of the specified item an actor has.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
