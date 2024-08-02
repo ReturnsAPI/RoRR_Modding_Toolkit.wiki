@@ -119,7 +119,7 @@ Returns the stack count of the specified item an actor has.
 
 ## Custom Item Functions
 
-`Item.create(namespace, identifier) -> number or nil`
+`Item.create(namespace, identifier, [no_log]) -> number or nil`
 
 Creates a new item with the given namespace and identifier if it does not already exist.  
 Returns the item ID, or `nil` if the item already exists.  
@@ -129,12 +129,13 @@ Returns the item ID, or `nil` if the item already exists.
 | ------------- | -------- | --------------- |
 | namespace     | string   | The namespace for the item. |
 | identifier    | string   | The identifier for the item. |
+| no_log        | bool     | If `true`, an item log will not be created. <br>`false` by default. |
 
 <br><br>
 
 `Item.set_sprite(item, sprite) -> void`
 
-Sets the sprite of an item.
+Sets the sprite of an item and its log (if it exists).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
