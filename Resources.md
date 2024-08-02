@@ -12,7 +12,7 @@ Creates a new sprite from path and returns the sprite_id.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | path          | string   | The path of the sprite asset |
-| img_num       | number   | Use to indicate the number of sub-images. <br> `false` by default. |
+| img_num       | number   | Use to indicate the number of sub-images. <br> `1` by default. |
 | remove_back   | bool     | Indicates whether to make all pixels with the background colour (left-bottom pixel) transparent. <br> `false` by default. |
 | smooth        | bool     |  	Indicates whether to smooth the edges if transparent. <br>`false` by default. |
 | x_orig        | number   |  	Indicates the x position of the origin in the sprite. <br>`0` by default. |
