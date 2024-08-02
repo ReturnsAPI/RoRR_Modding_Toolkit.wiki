@@ -35,7 +35,19 @@ Returns an ease out value for a given value `x` between 0 and 1.
 
 <br><br>
 
-`Helper.table_merge() -> table`
+`Helper.table_has(table, value) -> bool`
+
+Returns `true` if the table contains the value, and `false` otherwise.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| table         | table    | The table to search through. |
+| value         | any      | The value to search for. |
+
+<br><br>
+
+`Helper.table_merge(...) -> table`
 
 Returns a new table containing the values from input tables.  
 
