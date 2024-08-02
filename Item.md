@@ -175,8 +175,9 @@ Registers a callback for an item.
 | ------------ | ---------------------------------- | --------------- |
 | "onPickup"   | `actor, stack_count`               | Called when a stack is added. <br>`stack_count` is the amount after pickup. |
 | "onRemove"   | `actor, stack_count`               | Called when a stack is removed. <br>`stack_count` is the amount before removal. |
-| "onShoot"    | `actor, damager, stack_count`      | Called whenever an attack damager that can proc is created. |
-| "onPostShoot" | `actor, damager, stack_count`     | Called after an attack damager that can proc finishes. |
+| "onBasicUse" | `actor, stack_count`               | Called whenever the primary skill is used. |
+| "onAttack"   | `actor, damager, stack_count`      | Called whenever an attack damager that can proc is created. |
+| "onPostAttack" | `actor, damager, stack_count`     | Called after an attack damager that can proc finishes. |
 | "onHit"      | `attacker, victim, damager, stack_count` | Called whenever an attack damager that can proc hits a target. |
 | "onKill"     | `attacker, victim, stack_count`    | Called when this actor kills a target. |
 | "onDamaged"  | `actor, damager, stack_count`      | Called when this actor takes damage. |
