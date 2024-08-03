@@ -1,3 +1,23 @@
+## Enums
+
+```lua
+Buff.PROPERTY = {
+    show_icon               = 2,
+    icon_sprite             = 3,
+    icon_subimage           = 4,
+    icon_frame_speed        = 5,
+    icon_stack_subimage     = 6,
+    draw_stack_number       = 7,
+    stack_number_col        = 8,
+    max_stack               = 9,
+    is_timed                = 13,
+    is_debuff               = 14,
+    client_handles_removal  = 15
+}
+```
+
+<br><br>
+
 ## General Functions
 
 `Buff.find(namespace, [identifier]) -> number or nil`
@@ -54,15 +74,43 @@ Returns the buff ID, or `nil` if the buff already exists.
 
 <br><br>
 
-`Buff.set_max_stack(buff, max) -> void`
+`Buff.set_property(buff, property, value) -> void`
 
-Sets the maximum stack count for a buff.
+Sets a property of the buff to a given value.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | buff          | number   | The buff ID.    |
-| max           | number   | The maximum stack count. |
+| property      | number   | The `Buff.PROPERTY` to set. |
+| value         | any      | The value to set. |
+
+**Properties:**  
+|  **Property**  | **Type** | **Description** |
+| -------------- | -------- | --------------- |
+| show_icon      | bool     | Whether or not to show the buff icon. <br>`true` by default. |
+| icon_sprite    | sprite   | The GameMaker sprite_index. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Resources). |
+| icon_subimage  | number   | The image_index of the sprite to show. <br>`0` by default. |
+| icon_frame_speed | number | The speed at which to animate the icon. <br>`0` by default. |
+| icon_stack_subimage | number | Whether or not to increase the image_index per stack. <br>`true` by default. |
+| draw_stack_number | bool  | Whether or not to display the stack number on the icon. |
+| stack_number_col |  |  |
+| max_stack      | number   | The maximum stack count. <br>Set to `-1` for infinite stacking. <br>`1` by default. |
+| is_timed       | bool     | If `false`, the buff will persist until manually removed. <br>`true` by default. |
+| is_debuff      | bool     | If `true`, the buff is considered a debuff. <br>`false` by default. |
+| client_handles_removal | bool | If `true`, the client handles removal instead of the server. <br>`false` by default. |
+
+<br><br>
+
+`Buff.get_property(buff, property) -> value`
+
+Returns the value of a property of the buff.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| buff          | number   | The buff ID.    |
+| property      | number   | The `Buff.PROPERTY` to get. |
 
 <br><br>
 
