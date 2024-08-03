@@ -1,4 +1,4 @@
-List of variables for attack damager variables.
+List of variables for attack damagers.
 
 **`damager` struct:**  
 | **Variable** |  **Type**  | **Description** |
