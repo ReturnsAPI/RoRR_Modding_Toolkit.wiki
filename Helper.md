@@ -1,5 +1,20 @@
 ## Functions
 
+`Helper.log_hook(self, other, result, args) -> void`
+
+Prints debug info to the console.  
+CInstances will have their object name displayed, and arrays and structs will be expanded.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| self          |          | The `self` argument of the hook.   |
+| other         |          | The `other` argument of the hook.  |
+| result        |          | The `result` argument of the hook. |
+| args          |          | The `args` argument of the hook.   |
+
+<br><br>
+
 `Helper.chance(n) -> bool`
 
 Returns `true` on success, and `false` otherwise.
