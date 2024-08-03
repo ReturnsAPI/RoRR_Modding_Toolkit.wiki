@@ -23,7 +23,7 @@ Applying the same buff while it is already active will set it to the new duratio
 | actor         | CInstance | The GameMaker instance of the actor. |
 | buff          | number    | The buff ID. |
 | time          | number    | The duration in frames. |
-| [stack]       | number    | The stack count. <br>`1` by default. |
+| [stack]       | number    | The number of stacks to add. <br>`1` by default. |
 
 <br><br>
 
