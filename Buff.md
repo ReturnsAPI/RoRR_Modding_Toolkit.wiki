@@ -35,7 +35,7 @@ Returns the buff ID (number) found in the global `class_buff` array, or `nil` if
 `Buff.apply(actor, buff, time, [stack])`
 
 Applies a buff to the an actor.  
-Applying the same buff while it is already active will set it to the new duration, but will _not_ call "onApply" again.
+Applying the same buff while it is already active will set it to the new duration _if it is higher_, but will _not_ call "onApply" again.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
