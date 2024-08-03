@@ -181,6 +181,7 @@ Registers a callback for an item.
 | func          | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
 
 **Callbacks:**  
+You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
 | **Callback** |            **Arguments**           | **Description** |
 | ------------ | ---------------------------------- | --------------- |
 | "onPickup"   | `actor, stack_count`               | Called when a stack is added. <br>`stack_count` is the amount after pickup. |
@@ -196,5 +197,3 @@ Registers a callback for an item.
 | "onEquipmentUse" | `actor, equipment, stack_count` | Called when this actor uses an equipment item. |
 | "onStep"     | `actor, stack_count`           | Called every frame. |
 | "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
-
-You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
