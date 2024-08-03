@@ -6,7 +6,7 @@ List of variables for attack damagers.
 | attack_flags | number | Bit field for many attack properties (see table below). |
 | critical | bool | Whether or not the damager is a critical hit. <br>Setting this to `true` does _not_ double damage automatically. |
 | damage | number | The actual damage value of the damager. |
-| knockback_kind | number | `0` - No knockback <br>`1` - Standard <br>`2` - Freeze effect
+| knockback_kind | number | `0` - No knockback <br>`1` - Standard <br>`2` - Freeze effect <br>`3` - Different freeze effect <br>`4` - Pull towards
 | parent | CInstance | The parent instance of the damage. <br>May not exist (e.g., if killed). |
 | percent_hp | number | The target loses this fraction of their <br>maximum health, between 0 and 1. |
 | proc | bool | Whether or not this damager can proc items. |
