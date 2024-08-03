@@ -93,7 +93,7 @@ Sets a property of the buff to a given value.
 | icon_subimage  | number   | The image_index of the sprite to show. <br>`0` by default. |
 | icon_frame_speed | number | The speed at which to animate the icon. <br>`0` by default. |
 | icon_stack_subimage | number | Whether or not to increase the image_index per stack. <br>`true` by default. |
-| draw_stack_number | bool  | Whether or not to display the stack number on the icon. |
+| draw_stack_number | bool  | Whether or not to display the stack number on the icon. <br>`false` by default. |
 | stack_number_col |  |  |
 | max_stack      | number   | The maximum stack count. <br>Set to `-1` for infinite stacking. <br>`1` by default. |
 | is_timed       | bool     | If `false`, the buff will persist until manually removed. <br>`true` by default. |
