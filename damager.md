@@ -17,8 +17,8 @@ List of variables for attack damager variables.
 
 **`attack_flags`:**  
 Empty Effect spaces mean that the effect is unknown.
-| **Flag** | *Effect** |
-| -------- | --------- |
+| **Flag** | **Effect** |
+| -------- | ---------- |
 | 1 << 0   | 
 | 1 << 1   | Acrid poison
 | 1 << 2   | 
