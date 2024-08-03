@@ -95,7 +95,7 @@ Sets a property of the buff to a given value.
 | icon_stack_subimage | number | Whether or not to increase the image_index per stack. <br>`true` by default. |
 | draw_stack_number | bool  | Whether or not to display the stack number on the icon. <br>`false` by default. |
 | stack_number_col |  |  |
-| max_stack      | number   | The maximum stack count. <br>Set to `-1` for infinite stacking. <br>`1` by default. |
+| max_stack      | number   | The maximum stack count. <br>Set to `-1` for infinite but separate stacks. <br>`1` by default. |
 | is_timed       | bool     | If `false`, the buff will persist until manually removed. <br>`true` by default. |
 | is_debuff      | bool     | If `true`, the buff is considered a debuff. <br>`false` by default. |
 | client_handles_removal | bool | If `true`, the client handles removal instead of the server. <br>`false` by default. |
