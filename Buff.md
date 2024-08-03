@@ -129,5 +129,5 @@ Registers a callback for a buff.
 | **Callback** |            **Arguments**           | **Description** |
 | ------------ | ---------------------------------- | --------------- |
 | "onApply"    | `actor, stack_count`               | Called when stack(s) are applied. <br>`stack_count` is the amount after application. |
-| "onRemove"   | `actor, stack_count`               | Called when stack(s) are removed. <br>`stack_count` is the amount before removal. |
+| "onRemove"   | `actor, stack_count`               | Called when the buff is removed completely. <br>`stack_count` is the amount before removal. |
 | "onStep"     | `actor, stack_count`               | Called every frame. |
