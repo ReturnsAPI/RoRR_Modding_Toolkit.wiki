@@ -40,7 +40,7 @@ Empty Effect spaces mean that the effect is unknown.
 | 1 << 18  | 
 | 1 << 19  | 
 | 1 << 20  | 
-| 1 << 21  | Weird version of Shattering Justice
+| 1 << 21  | Weird version of Shattering Justice debuff
 | 1 << 22  | Artificer burn (Flamethrower)
 | 1 << 23  | 
 | 1 << 24  | Pilot alternate special marking
