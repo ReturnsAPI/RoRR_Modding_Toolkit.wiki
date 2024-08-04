@@ -19,8 +19,8 @@ List of variables for attack damagers.
 | proc | bool | Whether or not this damager can proc items. |
 | stun | number | The stun value of the damager. |
 | team | number | The team the damager belongs to. |
-| x | number | The x position. |
-| y | number | The y position. |
+| x | number | The x coordinate of the starting position. |
+| y | number | The y coordinate of the starting position. |
 | add more here later
 
 <br>
