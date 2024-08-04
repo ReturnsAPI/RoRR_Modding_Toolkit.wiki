@@ -8,6 +8,7 @@ List of variables for attack damagers.
 | damage | number | The actual damage value of the damager. |
 | damage_color | number | The color of the damage number. <br>`16777215` is pure white. |
 | damage_degrade | number | Remaining damage is reduced by this value as a percentage per pierce. <br>e.g., `0.25` means 25% damage loss per pierce. |
+| hit_number | number | The number of enemies this damager has hit.
 | knockback_kind | number | `0` - No knockback <br>`1` - Standard <br>`2` - Freeze effect <br>`3` - Different freeze effect <br>`4` - Pull towards
 | knockup | number | Causes the target to be knocked upwards.
 | parent | CInstance | The parent instance of the damage. <br>May not exist (e.g., if killed). |
