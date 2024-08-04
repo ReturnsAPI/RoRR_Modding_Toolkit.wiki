@@ -13,9 +13,9 @@ List of variables for attack damagers.
 | hit_number | number | The number of targets this damager has hit.
 | kill_number | number | The number of targets this damager has killed.
 | knockback_kind | number | `0` - No knockback <br>`1` - Standard <br>`2` - Freeze effect <br>`3` - Different freeze effect <br>`4` - Pull towards
-| knockup | number | Causes the target to be knocked upwards.
+| knockup | number | Causes the target(s) to be knocked upwards.
 | parent | CInstance | The parent instance of the damage. <br>May not exist (e.g., if killed). |
-| percent_hp | number | The target loses this fraction of their <br>maximum health, between 0 and 1. |
+| percent_hp | number | The target(s) loses this fraction of their <br>maximum health, between 0 and 1. |
 | proc | bool | Whether or not this damager can proc items. |
 | stun | number | The stun value of the damager. |
 | team | number | The team the damager belongs to. |
