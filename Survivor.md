@@ -34,17 +34,38 @@ Survivor.setup_survivor(namespace, identifier, name, description, end_quote,
 This function is supposed to let you set of your survivor's mandatory fields in one go, but might be refactored soon as it is clumsy.
 
 **Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| namespace     | string   | The namespace of your survivor, should be unique to you. |
-| identifier    | string   | The identifier of the survivor inside of the game. `namespace-identifier` should be unique. |
-| name          | string   | The name of the survivor, as displayed inside the game. Also sets the uppercase name automatically. |
-| description   | string   | The description of the survivor, as displayed inside the game. |
-| end_quote     | string   | The quote displayed at the end of game with this survivor. |
+|  **Parameter**      | **Type** | **Description** |
+| -------------       | -------- | --------------- |
+| namespace           | string   | The `namespace of your survivor`, should be unique to you. |
+| identifier          | string   | The `identifier of the survivor` inside of the game. `namespace-identifier` should be unique. |
+| name                | string   | The `name of the survivor`, as displayed inside the game. Also sets the uppercase name automatically. |
+| description         | string   | The `description of the survivor`, as displayed inside the game. |
+| end_quote           | string   | The `quote` displayed at the end of game with this survivor. |
+| walk_sprite         | number   | The sprite id of your `walk cycle sprite animation`. |
 | |
-| walk_sprite   | number   | The sprite id of your walk cycle sprite |
-| walk_sprite   | number   | The sprite id of your walk cycle sprite |
+| loadout_sprite      | number   | The sprite id of your `loadout animation`. The loadout animation plays on the right of the screen when you select a survivor. |
+| portrait_sprite     | number   | The sprite id of your `portrait sprite`. The portrait is used in the selection screen.|
+| portraitsmall_sprite| number   | The sprite id of your `small portrait sprite`. The small portrait that is shown once you select a survivor.|
+| palette_sprite      | number   | The sprite id of your `palette sprite`. **Palettes aren't functional yet in this toolkit, so set it to any other sprite id.** |
+| |
+| walk_sprite         | number   | The sprite id of your `walk cycle sprite animation`. |
+| idle_sprite         | number   | The sprite id of your `idle cycle sprite animation`. |
+| death_sprite        | number   | The sprite id of your `death sprite animation`. |
+| jump_sprite         | number   | The sprite id of your `jump sprite animation`. |
+| jump_peak_sprite    | number   | The sprite id of your `jump peak sprite animation`. <br> Use `nil` to default to the jump animation.|
+| jumpfall_sprite     | number   | The sprite id of your `falling sprite animation`. <br> Use `nil` to default to the jump animation.|
+| climb_sprite        | number   | The sprite id of your `climbing sprite animation`. <br> Use `nil` to default to the idle animation.|
+| |
+| colour              | table{r,g,b}| Table containing the `rgb values for your survivor's colour`. <br> This colour is used for outlining the skills in the selection menu, as well as the stats screen. |
+| cape_array          | table{1,2,3}| Table containing the `x, y and z position of the Prophet's cape` on your survivor.  |
 
-
-
+Usage
+```lua
+MySurvivor, MySurvivor_id = Survivor.setup_survivor(
+        "MyNamespace", "My Survivor", "The Survivor", "The Survivor has a deep backstory. <y>Something in yellow.<y>.", "Endquote",
+        loadout_sprite, portrait_sprite, portraitsmall_sprite, loadout_sprite,
+        walk_sprite, idle_sprite, death_sprite, jump_sprite, jumpfall_sprite, jumpfall_sprite, nil,
+        {["r"]=17, ["g"] = 26, ["b"] = 143}, {[1] = 0.0, [2] = -4.0, [3] = 3.0}
+    )
+```
 
