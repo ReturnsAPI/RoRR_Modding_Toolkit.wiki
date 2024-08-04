@@ -41,13 +41,12 @@ This function is supposed to let you set of your survivor's mandatory fields in 
 | name                | string   | The `name of the survivor`, as displayed inside the game. Also sets the uppercase name automatically. |
 | description         | string   | The `description of the survivor`, as displayed inside the game. |
 | end_quote           | string   | The `quote` displayed at the end of game with this survivor. |
-| walk_sprite         | number   | The sprite id of your `walk cycle sprite animation`. |
-| |
+| --------------------|----------|-------------------------------------------|
 | loadout_sprite      | number   | The sprite id of your `loadout animation`. The loadout animation plays on the right of the screen when you select a survivor. |
 | portrait_sprite     | number   | The sprite id of your `portrait sprite`. The portrait is used in the selection screen.|
 | portraitsmall_sprite| number   | The sprite id of your `small portrait sprite`. The small portrait that is shown once you select a survivor.|
 | palette_sprite      | number   | The sprite id of your `palette sprite`. **Palettes aren't functional yet in this toolkit, so set it to any other sprite id.** |
-| |
+| --------------------|----------|-------------------------------------------|
 | walk_sprite         | number   | The sprite id of your `walk cycle sprite animation`. |
 | idle_sprite         | number   | The sprite id of your `idle cycle sprite animation`. |
 | death_sprite        | number   | The sprite id of your `death sprite animation`. |
@@ -55,7 +54,7 @@ This function is supposed to let you set of your survivor's mandatory fields in 
 | jump_peak_sprite    | number   | The sprite id of your `jump peak sprite animation`. <br> Use `nil` to default to the jump animation.|
 | jumpfall_sprite     | number   | The sprite id of your `falling sprite animation`. <br> Use `nil` to default to the jump animation.|
 | climb_sprite        | number   | The sprite id of your `climbing sprite animation`. <br> Use `nil` to default to the idle animation.|
-| |
+| --------------------|----------|-------------------------------------------|
 | colour              | table{r,g,b}| Table containing the `rgb values for your survivor's colour`. <br> This colour is used for outlining the skills in the selection menu, as well as the stats screen. |
 | cape_array          | table{1,2,3}| Table containing the `x, y and z position of the Prophet's cape` on your survivor.  |
 
