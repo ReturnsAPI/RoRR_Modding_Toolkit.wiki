@@ -1,5 +1,7 @@
 List of variables for attack damagers.
 
+<br>
+
 **`damager` struct:**  
 | **Variable** |  **Type**  | **Description** |
 | ------------ | ---------- | --------------- |
@@ -19,6 +21,8 @@ List of variables for attack damagers.
 | x | number | The x position. |
 | y | number | The y position. |
 | add more here later
+
+<br>
 
 **`attack_flags`:**  
 Empty Effect spaces mean that the effect is unknown.
