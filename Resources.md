@@ -35,7 +35,7 @@ Duplicates an existing sprite and returns the sprite_id.
 
 <br><br>
 
-`Resources.sfx_load = function(path) -> number`
+`Resources.sfx_load(path) -> number`
 
 Loads a sound file and returns the asset_id.
 
