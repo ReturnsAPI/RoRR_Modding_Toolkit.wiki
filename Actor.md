@@ -31,6 +31,40 @@ Deals damage to an actor.
 | x             | number | The x position of the actor to damage. <br>(This may be removed in the future if it is not actually needed.) |
 | y             | number | The y position of the actor to damage. |
 | [color]       | number | The color of the damage number. <br>`16777215` (pure white) by default. |
-| [crit_sfx]    | bool   | Whether or not to play the critical hit sound and add an "!" to the damage number. <br>Setting this to `true` will _not_ double _damage_ automatically. |
+| [crit_sfx]    | bool   | Whether or not to play the critical hit sound and add an "!" to the damage number. <br>Setting this to `true` will _not_ double _damage_ automatically. <br>`false` by default. |
 
 <br><br>
+
+`Actor.heal(actor, amount) -> void`
+
+Heals an actor.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| actor         | CInstance | The actor instance to heal. |
+| amount        | number    | The amount of heal. |
+
+<br><br>
+
+`Actor.add_barrier(actor, amount) -> void`
+
+Adds to an actor's barrier value.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| actor         | CInstance | The actor instance to grant barrier to. |
+| amount        | number    | The amount of barrier to grant. |
+
+<br><br>
+
+`Actor.set_barrier(actor, amount) -> void`
+
+Sets an actor's barrier value.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| actor         | CInstance | The actor instance to grant barrier to. |
+| amount        | number    | The value to set barrier to. |
