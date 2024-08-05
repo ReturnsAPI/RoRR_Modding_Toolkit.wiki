@@ -2,8 +2,7 @@
 
 `Actor.fire_bullet(actor, x, y, direction, range, damage, [pierce_multiplier], [hit_sprite]) -> struct`
 
-Creates a bullet damager.  
-Returns the damager.
+Creates and returns a bullet damager.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
