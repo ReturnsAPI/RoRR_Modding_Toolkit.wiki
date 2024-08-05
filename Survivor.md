@@ -20,7 +20,7 @@ You will also need **at least** 4 sprite animations (sprite sheets):
 * `Jump` animation
 * `Death` animation
 
-To set all of these values, use the function `Survivor.setup_survivor()`.
+To set all of these values, use the function [`Survivor.setup_survivor()`](#foo).
 
 ## Functions
 
@@ -68,3 +68,33 @@ MySurvivor, MySurvivor_id = Survivor.setup_survivor(
     )
 ```
 
+<br><br>
+
+```lua
+Survivor.setup_stats(survivor_id, armor, attack_speed, movement_speed, critical_chance, damage, hp_regen, maxhp, maxbarrier, maxshield, maxhp_cap, jump_force) -> void
+```
+
+<br><br>
+
+```lua
+Survivor.setup_level_stats(survivor_id, armor_level, attack_speed_level, critical_chance_level, damage_level, hp_regen_level, maxhp_level) -> void
+```
+
+<br><br>
+
+```lua
+Survivor.setup_skill(skill_ref, name, description, 
+            sprite, sprite_subimage,animation, 
+            cooldown, damage, is_primary, skill_id)
+```
+
+<br><br>
+
+```lua
+Survivor.setup_empty_skill(skill_reference)
+```
+<br><br>
+
+```lua
+Survivor.add_callback(Survivor_id, callback_name, func)
+```
