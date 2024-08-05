@@ -117,6 +117,20 @@ Returns the stack count of the specified item an actor has.
 
 <br><br>
 
+`Item.spawn_drop(item, x, y, target) -> void`
+
+Spawns an item drop.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| item          | number   | The item ID.    |
+| x             | number   | The x position of creation. |
+| y             | number   | The y position of creation. |
+| target        | CInstance | The target instance's position to move the item towards. <br>The position is determined on spawn, and does not follow the instance. |
+
+<br><br>
+
 ## Custom Item Functions
 
 `Item.create(namespace, identifier, [no_log]) -> number or nil`
@@ -147,7 +161,9 @@ Sets the sprite of an item and its log (if it exists).
 
 `Item.set_tier(item, tier) -> void`
 
-Sets the tier of an item, and adds it to the corresponding loot pool (and removes it from its old one).
+Sets the tier of an item and performs relevant actions:
+* Adds it to the corresponding loot pool (and removes it from its old one).
+* Positions the log at the end of the correct tier group when viewing in Logs and Unlockables (if applicable.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
