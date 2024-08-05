@@ -1,6 +1,4 @@
-Documentation for RoRR Modding Toolkit.  
-
-1.0.1 changelog WIP  
+Documentation for RoRR Modding Toolkit.   
 
 To use, include the following line in your code:  
 ```lua
