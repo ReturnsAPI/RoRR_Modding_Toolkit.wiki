@@ -108,7 +108,7 @@ Sets a property of the buff to a given value.
 | icon_frame_speed | number | The speed at which to animate the icon. <br>`0` by default. |
 | icon_stack_subimage | number | Whether or not to increase the image_index per stack. <br>`true` by default. |
 | draw_stack_number | bool  | Whether or not to display the stack number on the icon. <br>`false` by default. |
-| stack_number_col | array  | An array of colors to display the stack number in. <br>Must create this if `draw_stack_number` is `true`. <br>`nil` by default. |
+| stack_number_col | array  | An array of colors to display the stack number in. <br>Must create this if `draw_stack_number` is `true`. <br>For custom buffs, defaults to a size 1 array with the color `16777215` (pure white). |
 | max_stack      | number   | The maximum stack count. <br>Set to `-1` for infinite but separate stacks. <br>`1` by default. |
 | is_timed       | bool     | If `false`, the buff will persist until manually removed. <br>`true` by default. |
 | is_debuff      | bool     | If `true`, the buff is considered a debuff. <br>`false` by default. |
