@@ -2,7 +2,7 @@
 
 `Actor.fire_bullet(actor, x, y, direction, range, damage, [pierce_multiplier], [hit_sprite]) -> struct`
 
-Creates and returns a bullet damager.  
+Creates and returns a bullet [damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
