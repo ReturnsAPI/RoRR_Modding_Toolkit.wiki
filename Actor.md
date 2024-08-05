@@ -66,5 +66,5 @@ Sets an actor's barrier value.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| actor         | CInstance | The actor instance to grant barrier to. |
+| actor         | CInstance | The actor instance to set the barrier of. |
 | amount        | number    | The value to set barrier to. |
