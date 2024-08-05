@@ -18,3 +18,19 @@ Creates and returns a bullet damager.
 
 <br><br>
 
+`Actor.damage(actor, source, damage, x, y, color, crit_sfx) -> void`
+
+Deals damage to an actor.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| actor         | CInstance | The actor instance to inflict damage on. |
+| source        | CInstance | The source instance of the damage. <br>If the player is killed, this actor will appear as the cause of death. <br>Leaving as `nil` will display "???". |
+| damage        | number | The damage value of the bullet. <br>This is the actual damage value, and _not_ scaled off of `source`. |
+| x             | number | The x position of the actor to damage. <br>(This may be removed in the future if it is not actually needed.) |
+| y             | number | The y position of the actor to damage. |
+| [color]       | number | The color of the damage number. <br>`16777215` (pure white) by default. |
+| [crit_sfx]    | bool   | Whether or not to play the critical hit sound and add an "!" to the damage number. <br>Setting this to `true` will _not_ double _damage_ automatically. |
+
+<br><br>
