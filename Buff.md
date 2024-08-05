@@ -32,9 +32,9 @@ Returns the buff ID (number) found in the global `class_buff` array, or `nil` if
 
 <br><br>
 
-`Buff.apply(actor, buff, time, [stack])`
+`Buff.apply(actor, buff, time, [stack]) -> void`
 
-Applies a buff to the an actor.  
+Applies a buff to an actor.  
 Applying the same buff while it is already active will set it to the new duration _if it is higher_, but will _not_ call "onApply" again.
 
 **Parameters:**  
@@ -44,6 +44,20 @@ Applying the same buff while it is already active will set it to the new duratio
 | buff          | number    | The buff ID. |
 | time          | number    | The duration in frames. |
 | [stack]       | number    | The number of stacks to add. <br>`1` by default. |
+
+<br><br>
+
+`Buff.remove(actor, buff, [stack]) -> void`
+
+Removes a buff from an actor.  
+Can specify to remove a certain number of stacks.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| actor         | CInstance | The GameMaker instance of the actor. |
+| buff          | number    | The buff ID. |
+| [stack]       | number    | The number of stacks to remove. <br>Removes all by default. |
 
 <br><br>
 
