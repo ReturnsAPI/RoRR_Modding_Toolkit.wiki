@@ -205,8 +205,8 @@ You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/Ro
 | "onBasicUse" | `actor, stack_count`               | Called whenever the primary skill is used. |
 | "onAttack"   | `actor, damager, stack_count`      | Called whenever an attack damager that can proc is created. |
 | "onPostAttack" | `actor, damager, stack_count`     | Called after an attack damager that can proc finishes. |
-| "onHit"      | `attacker, victim, damager, stack_count` | Called whenever an attack damager that can proc hits a target. |
-| "onKill"     | `attacker, victim, stack_count`    | Called when this actor kills a target. |
+| "onHit"      | `actor, victim, damager, stack_count` | Called whenever an attack damager that can proc hits a target. |
+| "onKill"     | `actor, victim, stack_count`       | Called when this actor kills a target. |
 | "onDamaged"  | `actor, damager, stack_count`      | Called when this actor takes damage. |
 | "onDamageBlocked" | `actor, damager, stack_count` | Called when this actor blocks damage. |
 | "onInteract" | `actor, interactable, stack_count` | Called when this actor uses an interactable. |
