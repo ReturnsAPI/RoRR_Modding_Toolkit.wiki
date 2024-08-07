@@ -2,9 +2,11 @@ Documentation for RoRR Modding Toolkit.
 
 To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.0.1` as a dependency, and place the following line in your code:  
 ```lua
-mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then Actor = m.Actor Buff = m.Buff Callback = m.Callback Helper = m.Helper Instance = m.Instance Item = m.Item Net = m.Net Player = m.Player Resources = m.Resources Survivor = m.Survivor break end end end)
+mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then Actor = m.Actor Buff = m.Buff Callback = m.Callback Helper = m.Helper Instance = m.Instance Item = m.Item Net = m.Net Object = m.Object Player = m.Player Resources = m.Resources Survivor = m.Survivor break end end end)
 
 ```
+
+doc updates for 1.0.2 changelog in progress
 
 <br>
 
@@ -32,3 +34,16 @@ TODO
     * Actor.set_barrier
 * Item.set_tier : Now positions the log at the end of the correct tier group when viewing in Logs and Unlockables.
 * Added Item.spawn_drop
+
+### v1.0.2
+* Added Actor.fire_explosion
+* Added Buff onDraw callback
+* Buff.get_stack_count : Now returns "0" if it returned "nil" previously
+* Item.spawn_drop : Now returns the dropped instance, and spawns on the exact y position
+* Added Object module
+    * Object.find
+    * Object.create
+    * Object.spawn
+    * Object.add_callback
+* Item.find, Item.find_all : Now work with custom RMT Objects
+* Added Instance.number
