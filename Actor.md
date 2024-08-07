@@ -18,6 +18,24 @@ Creates and returns a bullet [damager](https://github.com/RoRRModdingToolkit/RoR
 
 <br><br>
 
+`Actor.fire_explosion(actor, x, y, x_radius, y_radius, damage, [stun], [hit_sprite]) -> struct`
+
+Creates and returns an explosion [damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| actor         | CInstance | The actor instance that owns the damager. |
+| x             | number | The x position of the origin. |
+| y             | number | The y position of the origin. |
+| x_radius      | number | The horizontal "radius" of the rectangle hitbox (in pixels). |
+| y_radius      | number | The vertical "radius" of the rectangle hitbox (in pixels). |
+| damage        | number | The damage value of the explosion. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
+| [stun]        | number | Stun time for the explosion (in seconds). <br>Leave as `nil` for no stun. |
+| [hit_sprite]  | sprite | The sprite_index to use for each actor hit by the explosion. <br>`nil` by default (no sprite). |
+
+<br><br>
+
 `Actor.damage(actor, source, damage, x, y, color, crit_sfx) -> void`
 
 Deals damage to an actor.
