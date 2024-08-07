@@ -1,0 +1,62 @@
+This is not a true implementation using an `oCustomObject`, but rather creates a custom item and pretends that it is a new object via overrides.  
+It functions effectively as a custom object but is standalone and cannot be used for vanilla functions related to objects.  
+
+## General Functions
+
+`Object.find(namespace, identifier) -> number or nil`
+
+Returns the object ID (number), or `nil` if the item does not exist.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| namespace     | string   | The namespace the item is in. |
+| identifier    | string   | The identifier of the item. |
+
+<br><br>
+
+`Object.spawn(object, x, y) -> CInstance`
+
+Spawns and returns a custom object.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| object        | number   | The object ID.  |
+| x             | number   | The x position of creation. |
+| y             | number   | The y position of creation. |
+
+<br><br>
+
+## Custom Object Functions
+
+`Object.create(namespace, identifier) -> number or nil`
+
+Creates a new object with the given namespace and identifier if it does not already exist.  
+Returns the object ID, or `nil` if the object already exists.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| namespace     | string   | The namespace for the object. |
+| identifier    | string   | The identifier for the object. |
+
+<br><br>
+
+`Object.add_callback(object, callback, func) -> void`
+
+Registers a callback for a custom object.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| object        | number   | The object ID.  |
+| callback      | string   | The type of callback to register (listed below). |
+| func          | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
+
+**Callbacks:**  
+| **Callback** |            **Arguments**           | **Description** |
+| ------------ | ---------------------------------- | --------------- |
+| "Init"       | `self`                             | Called when an instance of the object is created. |
+| "Step"       | `self`                             | Called every frame. |
+| "Draw"       | `self`                             | Called every frame (for drawing). |
