@@ -117,9 +117,9 @@ Returns the stack count of the specified item an actor has.
 
 <br><br>
 
-`Item.spawn_drop(item, x, y, target) -> void`
+`Item.spawn_drop(item, x, y, target) -> CInstance`
 
-Spawns an item drop.
+Spawns and returns an item drop.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
