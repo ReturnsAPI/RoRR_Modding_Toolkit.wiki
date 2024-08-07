@@ -59,6 +59,17 @@ and a boolean that is `true` if the table is _not_ empty, and `false` otherwise.
 
 <br><br>
 
+`Instance.number(index) -> number`
+
+Returns the instance count of the specified object_index.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| index         | number   | The GameMaker object_index to check. |
+
+<br><br>
+
 `Instance.spawn_crate(x, y, tier, [items], [depth]) -> CInstance`
 
 Spawns a command crate on the ground below the given position.  
