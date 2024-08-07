@@ -32,7 +32,7 @@ Spawns and returns a custom object.
 
 `Object.create(namespace, identifier) -> number or nil`
 
-Creates a new object with the given namespace and identifier if it does not already exist.  
+Creates a new custom object with the given namespace and identifier if it does not already exist.  
 Returns the object ID, or `nil` if the object already exists.  
 
 **Parameters:**  
