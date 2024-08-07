@@ -6,8 +6,6 @@ mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "tab
 
 ```
 
-doc updates for 1.0.2 changelog in progress
-
 <br>
 
 TODO
