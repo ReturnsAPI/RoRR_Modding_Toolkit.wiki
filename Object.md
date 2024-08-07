@@ -5,7 +5,7 @@ It functions effectively as a custom object but is standalone and cannot be used
 
 `Object.find(namespace, identifier) -> number or nil`
 
-Returns the object ID (number), or `nil` if the item does not exist.
+Returns the object ID (number) of a custom object, or `nil` if the item does not exist.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
