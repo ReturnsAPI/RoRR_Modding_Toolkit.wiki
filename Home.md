@@ -6,7 +6,7 @@ mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "tab
 
 ```
 
-Changelog 1.0.3 docs update in progress
+**Changelog 1.0.3 docs update in progress**
 
 <br>
 
@@ -47,3 +47,10 @@ TODO
     * Object.add_callback
 * Instance.find, Instance.find_all : Now work with custom RMT Objects
 * Added Instance.number
+
+### v1.0.3
+* Added hitbox system for custom objects
+    * Object.set_hitbox
+    * Object.is_colliding
+    * Object.get_collisions
+    * Object.get_collision_box
