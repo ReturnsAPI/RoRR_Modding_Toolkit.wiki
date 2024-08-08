@@ -1,6 +1,8 @@
 This is not a true implementation using an `oCustomObject`, but rather creates a custom item and pretends that it is a new object via overrides.  
 It functions effectively as a custom object but is standalone and cannot be used for vanilla functions related to objects.  
 
+Because the vanilla Step event is overridden, the built-in GameMaker hitbox does not update its position. Instead, several hitbox-related functions have been provided below.  
+
 ## General Functions
 
 `Object.find(namespace, identifier) -> number or nil`
@@ -40,6 +42,24 @@ Returns the object ID, or `nil` if the object already exists.
 | ------------- | -------- | --------------- |
 | namespace     | string   | The namespace for the object. |
 | identifier    | string   | The identifier for the object. |
+
+<br><br>
+
+`Object.set_hitbox(object, left, top, right, bottom) -> void`
+
+Sets the rectangular hitbox of a custom object.
+
+Example: `Object.set_hitbox(-8, -8, 8, 8)` will set the hitbox to a 16x16 size, with the object origin in the center.
+
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| object        | number   | The object ID.  |
+| left          | number   | Left edge offset from x position.   |
+| top           | number   | Top edge offset from y position.    |
+| right         | number   | Right edge offset from x position.  |
+| bottom        | number   | Bottom edge offset from y position. |
 
 <br><br>
 
