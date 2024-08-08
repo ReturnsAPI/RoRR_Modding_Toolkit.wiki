@@ -49,7 +49,7 @@ Returns the object ID, or `nil` if the object already exists.
 
 Sets the rectangular hitbox of a custom object.
 
-Example: `Object.set_hitbox(-8, -8, 8, 8)` will set the hitbox to a 16x16 size, with the object origin in the center.
+Example: `Object.set_hitbox(object, -8, -8, 8, 8)` will set the hitbox to a 16x16 size, with the object origin in the center.
 
 
 **Parameters:**  
