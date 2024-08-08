@@ -42,6 +42,31 @@ Returns `true` if the custom object `instance` is colliding with the `other` ins
 
 <br><br>
 
+`Object.get_collisions(instance, index) -> table, bool`
+
+Returns a table of all instances of the specified object_index(es) that the custom object instance is colliding with,  
+and a boolean that is `true` if the table is _not_ empty, and `false` otherwise.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| instance      | CInstance | The custom object instance to check.  |
+| index         | number   | The GameMaker object_index to search for. <br>**As of now, this can only be vanilla objects**; this will be changed in the future. |
+
+<br><br>
+
+`Object.get_collision_box(instance) -> table`
+
+Returns the coordinates of the custom object instance's collision rectangle at its _current position_.  
+The table contains the following variables: `left`, `top`, `right`, `bottom`.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| instance      | CInstance | The custom object instance to check.  |
+
+<br><br>
+
 ## Custom Object Functions
 
 `Object.create(namespace, identifier) -> number or nil`
