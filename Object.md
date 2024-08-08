@@ -30,6 +30,18 @@ Spawns and returns a custom object.
 
 <br><br>
 
+`Object.is_colliding(instance, other) -> bool`
+
+Returns `true` if the custom object `instance` is colliding with the `other` instance, and `false` otherwise.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| instance      | CInstance | The custom object instance to check.  |
+| other         | CInstance | The other instance. <br>**As of now, this can only be vanilla instances**; this will be changed in the future. |
+
+<br><br>
+
 ## Custom Object Functions
 
 `Object.create(namespace, identifier) -> number or nil`
