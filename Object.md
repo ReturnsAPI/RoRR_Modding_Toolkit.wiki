@@ -51,15 +51,14 @@ Sets the rectangular hitbox of a custom object.
 
 Example: `Object.set_hitbox(myObject, -8, -8, 8, 8)` will set the hitbox to a 16x16 size, with the object origin in the center.
 
-
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | object        | number   | The object ID.  |
-| left          | number   | Left edge offset from x position.   |
-| top           | number   | Top edge offset from y position.    |
-| right         | number   | Right edge offset from x position.  |
-| bottom        | number   | Bottom edge offset from y position. |
+| left          | number   | Left edge offset from x position/origin.   |
+| top           | number   | Top edge offset from y position/origin.    |
+| right         | number   | Right edge offset from x position/origin.  |
+| bottom        | number   | Bottom edge offset from y position/origin. |
 
 <br><br>
 
