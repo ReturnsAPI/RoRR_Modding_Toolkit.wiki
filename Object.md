@@ -38,7 +38,7 @@ Returns `true` if the custom object `instance` is colliding with the `other` ins
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | instance      | CInstance | The custom object instance to check.  |
-| other         | CInstance | The other instance. <br>**As of now, this can only be vanilla instances**; this will be changed in the future. |
+| other         | CInstance | The other instance. |
 
 <br><br>
 
@@ -51,7 +51,7 @@ and a boolean that is `true` if the table is _not_ empty, and `false` otherwise.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | instance      | CInstance | The custom object instance to check.  |
-| index         | number   | The GameMaker object_index to search for. <br>**As of now, this can only be vanilla objects**; this will be changed in the future. |
+| index         | number   | The GameMaker object_index or custom object to search for. |
 
 <br><br>
 
