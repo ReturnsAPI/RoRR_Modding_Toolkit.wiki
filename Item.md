@@ -107,7 +107,7 @@ Returns a random item ID from the specified tier(s).
 `Item.get_stack_count(actor, item, [type]) -> number`
 
 Returns the stack count of the specified item an actor has.  
-Returns 0 if `actor` is invalid or not a child of the object `pActor`.
+Returns `0` if `actor` is invalid or not a child of the object `pActor`.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
