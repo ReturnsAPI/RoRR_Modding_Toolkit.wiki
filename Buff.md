@@ -146,3 +146,4 @@ Registers a callback for a buff.
 | "onRemove"   | `actor, stack_count`               | Called when the buff is removed completely. <br>`stack_count` is the amount before removal. |
 | "onStep"     | `actor, stack_count`               | Called every frame. |
 | "onDraw"     | `actor, stack_count`               | Called every frame (for drawing). |
+| "onChange"   | `actor, to, stack_count`           | Called when the actor is transformed into a new actor instance. <br>(e.g., Lemurian rider being dismounted). <br>`to` is the new actor instance. |
