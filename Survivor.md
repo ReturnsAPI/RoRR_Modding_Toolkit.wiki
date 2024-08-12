@@ -98,3 +98,87 @@ Survivor.setup_empty_skill(skill_reference)
 ```lua
 Survivor.add_callback(Survivor_id, callback_name, func)
 ```
+
+## Classes 
+
+```lua
+survivor_setup.Survivor{
+
+    namespace
+    identifier
+
+    token_name
+    token_name_upper
+    token_description
+    token_end_quote
+    
+    skill_family_z
+    skill_family_x
+    skill_family_c
+    skill_family_v
+    skin_family
+    all_loadout_families
+    all_skill_families
+
+    sprite_loadout
+    sprite_title
+    sprite_idle
+    sprite_portrait
+    sprite_portrait_small
+    sprite_palette
+    sprite_portrait_palette
+    sprite_loadout_palette
+    sprite_credits
+    primary_color
+    select_sound_id
+
+    log_id
+
+    achievement_id
+
+    on_init
+    on_step
+    on_remove
+
+    is_secret
+
+    cape_offset
+}
+```
+
+```lua
+survivor_setup.Skill{
+    namespace,
+    identifier,
+    token_name,
+    token_description,
+    sprite,
+    subimage,
+    cooldown,
+    damage,
+    max_stock,
+    start_with_stock,
+    auto_restock,
+    required_stock,
+    require_key_press,
+    allow_buffered_input,
+    use_delay,
+    animation,
+    is_utility,
+    is_primary,
+    required_interrupt_priority,
+    hold_facing_direction,
+    override_strafe_direction,
+    ignore_aim_direction,
+    disable_aim_stall,
+    does_change_activity_state,
+    --callbacks
+    on_can_activate,
+    on_activate,
+    on_step,
+    on_equipped,
+    on_unequipped,
+    
+    upgrade_skill
+}
+```
