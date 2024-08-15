@@ -26,7 +26,6 @@ List of variables for attack damagers.
 <br>
 
 **`attack_flags`:**  
-Empty Effect spaces mean that the effect is unknown.
 | **Flag** | **Effect** |
 | -------- | ---------- |
 | 1 << 0   | Reset cooldowns on kill
