@@ -29,32 +29,33 @@ List of variables for attack damagers.
 Empty Effect spaces mean that the effect is unknown.
 | **Flag** | **Effect** |
 | -------- | ---------- |
-| 1 << 0   | 
+| 1 << 0   | Reset cooldowns on kill
 | 1 << 1   | Acrid poison
-| 1 << 2   | 
-| 1 << 3   | Different hit sprite (I don't know which)
+| 1 << 2   | CHEF ignite
+| 1 << 3   | Concussion Grenade vfx
 | 1 << 4   | Boxing Glove proc
-| 1 << 5   | Ukelele proc
-| 1 << 6   | Sniper perfect reload bonus damage
-| 1 << 7   | Sniper imperfect reload bonus damage
-| 1 << 8   | 
-| 1 << 9   | 
+| 1 << 5   | Ukelele proc (spawn lightning)
+| 1 << 6   | Sniper perfect reload bonus damage (+60%)
+| 1 << 7   | Sniper imperfect reload bonus damage (+30%)
+| 1 << 8   | `hand_steam_1`
+| 1 << 9   | `hand_steam_5`
 | 1 << 10  | Generates scrap (Drifter resource)
-| 1 << 11  | 
-| 1 << 12  | 
-| 1 << 13  | 
+| 1 << 11  | `drifter_scrap_bit2`
+| 1 << 12  | `drifter_execute`
+| 1 << 13  | `miner_heat`
 | 1 << 14  | Commando Wound debuff
-| 1 << 15  | 
-| 1 << 16  | 
-| 1 << 17  | 
-| 1 << 18  | 
-| 1 << 19  | 
-| 1 << 20  | 
-| 1 << 21  | Weird version of Shattering Justice debuff
-| 1 << 22  | Artificer burn (Flamethrower)
-| 1 << 23  | 
+| 1 << 15  | `commando_wound_damage`
+| 1 << 16  | `gain_skull_on_kill`
+| 1 << 17  | `gain_skull_boosted`
+| 1 << 18  | `chef_freeze`
+| 1 << 19  | `chef_bigfreeze`
+| 1 << 20  | `chef_food`
+| 1 << 21  | Weird version of Shattering Justice debuff / `inflict_armor_strip`
+| 1 << 22  | Artificer burn (Flamethrower) / `inflict_flame_dot`
+| 1 << 23  | `merc_afterimage_nodamage`
 | 1 << 24  | Pilot alternate special marking
 | 1 << 25  | Pilot upgraded alternate special marking
-| 1 << 26  | 
-| 1 << 27  | Artificer burn (Chakram)
-| 1 << 28 to 63  | 
+| 1 << 26  | `pilot_mine`
+| 1 << 27  | Artificer burn (Chakram) / `inflict_arti_flame_dot`
+| 1 << 28  | `sawmerang`
+| 1 << 29  | `force_proc`
