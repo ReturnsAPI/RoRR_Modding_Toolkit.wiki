@@ -186,6 +186,33 @@ Sets the loot tags of an item.
 
 <br><br>
 
+`Item.add_achievement(item, [progress_req], [single_run]) -> void`
+
+Creates an achievement for the item.  
+The item will be locked until it is completed.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| item          | number   | The item ID.    |
+| [progress_req] | number  | The amount of progress required to gain the achievement. <br>`1` by default. |
+| [single_run]  | bool     | If `true`, progress will reset on a new run. <br>`false` by default. |
+
+<br><br>
+
+`Item.progress_achievement(item, [amount]) -> void`
+
+Adds progress towards an item achievement.  
+The item will be unlocked when the required progress is reached.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| item          | number   | The item ID.    |
+| [amount]      | number   | The amount of progress to add. <br>`1` by default. |
+
+<br><br>
+
 `Item.add_callback(item, callback, func) -> void`
 
 Registers a callback for an item.
