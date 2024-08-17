@@ -16,9 +16,10 @@ Returns the equipment ID (number) found in the global `class_equipment` array, o
 
 `Equipment.create(namespace, identifier) -> number or nil`
 
-Creates a new equipment item with the given namespace and identifier if it does not already exist.  
-The equipment has a default cooldown of 45 seconds.  
+Creates a new equipment item with the given namespace and identifier if it does not already exist.   
 Returns the equipment ID, or `nil` if the item already exists.  
+
+The equipment has a default cooldown of 45 seconds.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
