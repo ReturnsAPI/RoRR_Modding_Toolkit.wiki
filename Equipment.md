@@ -1,0 +1,81 @@
+## General Functions
+
+`Equipment.find(namespace, [identifier]) -> number or nil`
+
+Returns the equipment ID (number) found in the global `class_equipment` array, or `nil` if the equipment does not exist.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| namespace     | string   | The namespace the equipment is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-snowglobe`). |
+| [identifier]  | string   | The identifier of the equipment. <br>Optional if provided in `namespace` already. |
+
+<br><br>
+
+## Custom Equipment Functions
+
+`Equipment.create(namespace, identifier) -> number or nil`
+
+Creates a new equipment item with the given namespace and identifier if it does not already exist.  
+The equipment has a default cooldown of 45 seconds.  
+Returns the equipment ID, or `nil` if the item already exists.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| namespace     | string   | The namespace for the equipment. |
+| identifier    | string   | The identifier for the equipment. |
+
+<br><br>
+
+`Equipment.set_sprite(equipment, sprite) -> void`
+
+Sets the sprite of an equipment item and its log.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| equipment     | number   | The equipment ID. |
+| sprite        | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Resources). |
+
+<br><br>
+
+`Item.set_cooldown(equipment, cooldown) -> void`
+
+Sets the cooldown of an equipment item.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| equipment     | number   | The equipment ID. |
+| cooldown      | number   | The cooldown to set (in seconds). |
+
+<br><br>
+
+`Item.set_loot_tags(item, ...) -> void`
+
+Sets the loot tags of an equipment item.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| equipment     | number   | The equipment ID. |
+| ...           | number   | A variable amount of [`Item.LOOT_TAGS`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item) to add. |
+
+<br><br>
+
+`Equipment.add_callback(equipment, callback, func) -> void`
+
+Registers a callback for an equipment item.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| equipment     | number   | The equipment ID. |
+| callback      | string   | The type of callback to register (listed below). |
+| func          | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
+
+**Callbacks:**  
+| **Callback** |      **Arguments**      | **Description** |
+| ------------ | ----------------------- | --------------- |
+| "onUse"      | `actor`                 | Called when this actor uses the equipment. |
