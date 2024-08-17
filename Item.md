@@ -210,6 +210,8 @@ You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/Ro
 | "onKill"     | `actor, victim, stack_count`       | Called when this actor kills a target. |
 | "onDamaged"  | `actor, damager, stack_count`      | Called when this actor takes damage. |
 | "onDamageBlocked" | `actor, damager, stack_count` | Called when this actor blocks damage. |
+| "onHeal"     | `actor, amount, stack_count`       | Called when this actor is healed.<br>`amount` is the raw heal value. |
+| "onShieldBreak" | `actor, stack_count`            | Called when this actor loses all their shield. |
 | "onInteract" | `actor, interactable, stack_count` | Called when this actor uses an interactable. |
 | "onEquipmentUse" | `actor, equipment, stack_count` | Called when this actor uses an equipment item. |
 | "onStep"     | `actor, stack_count`           | Called every frame. |
