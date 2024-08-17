@@ -47,7 +47,7 @@ Returns the item ID (number) found in the global `class_item` array, or `nil` if
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | namespace     | string   | The namespace the item is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
-| [identifier]  | string   | The identifier of the item. Optional if provided in `namespace` already. |
+| [identifier]  | string   | The identifier of the item. <br>Optional if provided in `namespace` already. |
 
 <br><br>
 
