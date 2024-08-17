@@ -36,7 +36,7 @@ Creates and returns an explosion [damager](https://github.com/RoRRModdingToolkit
 
 <br><br>
 
-`Actor.damage(actor, source, damage, x, y, color, crit_sfx) -> void`
+`Actor.damage(actor, source, damage, x, y, [color], [crit_sfx]) -> void`
 
 Deals damage to an actor.
 
