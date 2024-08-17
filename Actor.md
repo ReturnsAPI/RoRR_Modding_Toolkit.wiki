@@ -31,7 +31,7 @@ Creates and returns an explosion [damager](https://github.com/RoRRModdingToolkit
 | x_radius      | number | The horizontal "radius" of the rectangle hitbox (in pixels). |
 | y_radius      | number | The vertical "radius" of the rectangle hitbox (in pixels). |
 | damage        | number | The damage value of the explosion. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
-| [stun]        | number | Stun time for the explosion (in seconds). <br>Leave as `nil` for no stun. |
+| [stun]        | number | Stun time for the explosion (in seconds?). <br>Leave as `nil` for no stun. |
 | [hit_sprite]  | sprite | The sprite_index to use for each actor hit by the explosion. <br>`nil` by default (no sprite). |
 
 <br><br>
