@@ -98,3 +98,36 @@ Returns the skill ID (number) found in the global `class_skill` array, or `nil` 
 | ------------- | -------- | --------------- |
 | namespace     | string   | The namespace the skill is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-commandoX`). |
 | [identifier]  | string   | The identifier of the skill. <br>Optional if provided in `namespace` already. |
+
+<br><br>
+
+`Actor.add_callback(callback, func, [skill_id]) -> void`
+
+Registers a callback for all actors.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| callback      | string   | The type of callback to register (listed below). |
+| func          | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
+| [skill_id]    | number   | The skill to register for. <br>Used by the `onSkillUse` callback. |
+
+**Callbacks:**  
+You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
+| **Callback** |        **Arguments**       | **Description** |
+| ------------ | ---------------------------------- | --------------- |
+| "onSkillUse" | `actor`                    | Called whenever the skill passed in `skill_id` is used. |
+| "onBasicUse" | `actor`                    | Called whenever the primary skill is used. |
+| "onAttack"   | `actor, damager`           | Called whenever an attack damager that can proc is created. |
+| "onPostAttack" | `actor, damager`         | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
+| "onHit"      | `actor, victim, damager`   | Called whenever an attack damager that can proc hits a target. |
+| "onKill"     | `actor, victim`            | Called when this actor kills a target. |
+| "onDamaged"  | `actor, damager`           | Called when this actor takes damage. |
+| "onDamageBlocked" | `actor, damager`      | Called when this actor blocks damage. |
+| "onHeal"     | `actor, amount`            | Called when this actor is healed.<br>`amount` is the raw heal value. |
+| "onShieldBreak" | `actor`                 | Called when this actor loses all their shield. |
+| "onInteract" | `actor, interactable`      | Called when this actor uses an interactable. |
+| "onEquipmentUse" | `actor, equipment`     | Called when this actor uses an equipment item. |
+| "onPreStep"  | `actor`                    | Called every frame (pre-step). |
+| "onPostStep" | `actor`                    | Called every frame (post-step). |
+| "onDraw"     | `actor`                    | Called every frame (for drawing). |
