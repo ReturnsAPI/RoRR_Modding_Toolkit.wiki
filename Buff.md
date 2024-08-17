@@ -28,7 +28,7 @@ Returns the buff ID (number) found in the global `class_buff` array, or `nil` if
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | namespace     | string   | The namespace the buff is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-wormEye`). |
-| [identifier]  | string   | The identifier of the buff. Optional if provided in `namespace` already. |
+| [identifier]  | string   | The identifier of the buff. <br>Optional if provided in `namespace` already. |
 
 <br><br>
 
