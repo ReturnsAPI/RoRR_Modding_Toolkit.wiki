@@ -17,7 +17,7 @@ List of variables for attack damagers.
 | parent | CInstance | The parent instance of the damage. <br>May not exist (e.g., if killed). |
 | percent_hp | number | The target(s) loses this fraction of their <br>maximum health, between 0 and 1. |
 | proc | bool | Whether or not this damager can proc items. |
-| stun | number | The stun value of the damager. <br>Only seems to work for `explosion` damagers, not `bullet`s. |
+| stun | number | The stun value of the damager. <br>Only seems to work for `explosion` damagers, not `bullet`s. <br>Additionally, only works if `proc` is true (for some reason). |
 | team | number | The team the damager belongs to. |
 | x | number | The x coordinate of the starting position. |
 | y | number | The y coordinate of the starting position. |
