@@ -203,7 +203,7 @@ The item will be locked until it is completed.
 `Item.progress_achievement(item, [amount]) -> void`
 
 Adds progress towards an item achievement.  
-The item will be unlocked when the required progress is reached.  
+The item will be unlocked when the progress requirement is reached.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
