@@ -86,3 +86,15 @@ Sets an actor's barrier value.
 | ------------- | -------- | --------------- |
 | actor         | CInstance | The actor instance to set the barrier of. |
 | amount        | number    | The value to set barrier to. |
+
+<br><br>
+
+`Actor.find_skill_id(namespace, [identifier]) -> number or nil`
+
+Returns the skill ID (number) found in the global `class_skill` array, or `nil` if the skill does not exist.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| namespace     | string   | The namespace the skill is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-commandoX`). |
+| [identifier]  | string   | The identifier of the skill. <br>Optional if provided in `namespace` already. |
