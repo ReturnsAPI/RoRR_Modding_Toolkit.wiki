@@ -1,10 +1,12 @@
 Documentation for RoRR Modding Toolkit.   
 
-To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.0.6` as a dependency, and place the following line in your code:  
+To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.0.7` as a dependency, and place the following line in your code:  
 ```lua
-mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then Actor = m.Actor Buff = m.Buff Callback = m.Callback Helper = m.Helper Instance = m.Instance Item = m.Item Net = m.Net Object = m.Object Player = m.Player Resources = m.Resources Survivor = m.Survivor break end end end)
+mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then Actor = m.Actor Buff = m.Buff Callback = m.Callback Equipment = m.Equipment Helper = m.Helper Instance = m.Instance Item = m.Item Net = m.Net Object = m.Object Player = m.Player Resources = m.Resources Survivor = m.Survivor break end end end)
 
 ```
+
+1.0.7 doc update in progress
 
 <br>
 
@@ -66,3 +68,21 @@ TODO
 ### v1.0.6
 * Fixed apply_buff_internal error for custom buffs when an actor turned into another one (e.g., Lemurian rider being dismounted).
 * Added Buff onChange callback
+
+### v1.0.7
+* Added Item callbacks
+    * onHeal
+    * onShieldBreak
+* Item onBasicUse callback now works with Sniper's Snipe properly.
+* Added achievement functions for Item
+    * Item.add_achievement
+    * Item.progress_achievement
+* Added Actor callback system
+* Added Actor.find_skill_id
+* Added Equipment module
+    * Equipment.find
+    * Equipment.create
+    * Equipment.set_sprite
+    * Equipment.set_cooldown
+    * Equipment.set_loot_tags
+    * Equipment.add_callback
