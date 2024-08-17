@@ -65,6 +65,33 @@ Sets the loot tags of an equipment item.
 
 <br><br>
 
+`Equipment.add_achievement(equipment, [progress_req], [single_run]) -> void`
+
+Creates an achievement for the equipment item.  
+The equipment will be locked until it is completed.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| equipment     | number   | The equipment ID. |
+| [progress_req] | number  | The amount of progress required to gain the achievement. <br>`1` by default. |
+| [single_run]  | bool     | If `true`, progress will reset on a new run. <br>`false` by default. |
+
+<br><br>
+
+`Equipment.progress_achievement(equipment, [amount]) -> void`
+
+Adds progress towards an equipment achievement.  
+The equipment will be unlocked when the progress requirement is reached.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| equipment     | number   | The equipment ID. |
+| [amount]      | number   | The amount of progress to add. <br>`1` by default. |
+
+<br><br>
+
 `Equipment.add_callback(equipment, callback, func) -> void`
 
 Registers a callback for an equipment item.
