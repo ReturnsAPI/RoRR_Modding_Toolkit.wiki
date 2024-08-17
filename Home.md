@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.   
 
-To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.0.7` as a dependency, and place the following line in your code:  
+To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.0.8` as a dependency, and place the following line in your code:  
 ```lua
 mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then Actor = m.Actor Buff = m.Buff Callback = m.Callback Equipment = m.Equipment Helper = m.Helper Instance = m.Instance Item = m.Item Net = m.Net Object = m.Object Player = m.Player Resources = m.Resources Survivor = m.Survivor break end end end)
 
@@ -84,3 +84,9 @@ TODO
     * Equipment.set_cooldown
     * Equipment.set_loot_tags
     * Equipment.add_callback
+
+### v1.0.8
+* Added achievement functions for Equipment
+    * Equipment.add_achievement
+    * Equipment.progress_achievement
+* Custom Equipment item logs now appear after all the vanilla ones.
