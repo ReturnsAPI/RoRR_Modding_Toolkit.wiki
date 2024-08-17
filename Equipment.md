@@ -40,7 +40,7 @@ Sets the sprite of an equipment item and its log.
 
 <br><br>
 
-`Item.set_cooldown(equipment, cooldown) -> void`
+`Equipment.set_cooldown(equipment, cooldown) -> void`
 
 Sets the cooldown of an equipment item.
 
@@ -52,7 +52,7 @@ Sets the cooldown of an equipment item.
 
 <br><br>
 
-`Item.set_loot_tags(item, ...) -> void`
+`Equipment.set_loot_tags(item, ...) -> void`
 
 Sets the loot tags of an equipment item.
 
