@@ -20,6 +20,7 @@ Creates a new equipment item with the given namespace and identifier if it does 
 Returns the equipment ID, or `nil` if the item already exists.  
 
 The equipment has a default cooldown of 45 seconds.  
+The equipment item log will appear after all the vanilla ones.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
