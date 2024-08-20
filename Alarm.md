@@ -1,116 +1,26 @@
 Recreates a custom alarm system, since the GameMaker alarm system is too restrictive in this modding environment.
 
-## General Functions
+`Alarm.create(func, time, args) -> nil`
 
-
-`Object.find(namespace, identifier) -> number or nil`
-
-Returns the object ID (number) of a custom object, or `nil` if the item does not exist.
+Creates an alarm which will call the given function with custom parameters after a certain amount of frames
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| namespace     | string   | The namespace the item is in. |
-| identifier    | string   | The identifier of the item. |
+| func          | function | The function you want to call|
+| time          | number   | The number of frames before the function is called|
+| args          | additional arguments of any type | The arguments you want to pass to function|
 
-<br><br>
+<br>
 
-`Object.spawn(object, x, y) -> CInstance`
+Example usage
 
-Spawns and returns a custom object.
+```lua
+local function myFunc(inst, arg2, arg3)
+    -- your code here will execute in 10 frames
+end
 
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| object        | number   | The object ID.  |
-| x             | number   | The x position of creation. |
-| y             | number   | The y position of creation. |
+Alarm.create(myFunc, 10, arg2, arg3)
+```
 
-<br><br>
 
-`Object.is_colliding(instance, other) -> bool`
-
-Returns `true` if the custom object `instance` is colliding with the `other` instance, and `false` otherwise.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| instance      | CInstance | The custom object instance to check.  |
-| other         | CInstance | The other instance. |
-
-<br><br>
-
-`Object.get_collisions(instance, index) -> table, bool`
-
-Returns a table of all instances of the specified object_index(es) that the custom object instance is colliding with,  
-and a boolean that is `true` if the table is _not_ empty, and `false` otherwise.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| instance      | CInstance | The custom object instance to check.  |
-| index         | number   | The GameMaker object_index or custom object to search for. |
-
-<br><br>
-
-`Object.get_collision_box(instance) -> table`
-
-Returns the coordinates of the custom object instance's collision rectangle at its _current position_.  
-The table contains the following variables: `left`, `top`, `right`, `bottom`.  
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| instance      | CInstance | The custom object instance to check.  |
-
-<br><br>
-
-## Custom Object Functions
-
-`Object.create(namespace, identifier) -> number or nil`
-
-Creates a new custom object with the given namespace and identifier if it does not already exist.  
-Returns the object ID, or `nil` if the object already exists.  
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| namespace     | string   | The namespace for the object. |
-| identifier    | string   | The identifier for the object. |
-
-<br><br>
-
-`Object.set_hitbox(object, left, top, right, bottom) -> void`
-
-Sets the rectangular hitbox of a custom object.
-
-Example: `Object.set_hitbox(myObject, -8, -8, 8, 8)` will set the hitbox to a 16x16 size, with the object origin in the center.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| object        | number   | The object ID.  |
-| left          | number   | Left edge offset from x position/origin.   |
-| top           | number   | Top edge offset from y position/origin.    |
-| right         | number   | Right edge offset from x position/origin.  |
-| bottom        | number   | Bottom edge offset from y position/origin. |
-
-<br><br>
-
-`Object.add_callback(object, callback, func) -> void`
-
-Registers a callback for a custom object.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| object        | number   | The object ID.  |
-| callback      | string   | The type of callback to register (listed below). |
-| func          | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
-
-**Callbacks:**  
-| **Callback** |            **Arguments**           | **Description** |
-| ------------ | ---------------------------------- | --------------- |
-| "Init"       | `self`                             | Called when an instance of the object is created. |
-| "Step"       | `self`                             | Called every frame. |
-| "Draw"       | `self`                             | Called every frame (for drawing). |
