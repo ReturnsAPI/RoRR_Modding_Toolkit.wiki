@@ -34,6 +34,7 @@ Instance.projectiles = {
     gm.constants.oScavengerBulletNoSync, gm.constants.oScavengerBullet
 }
 ```
+* These are hostile projectiles only.
 
 <br><br>
 
