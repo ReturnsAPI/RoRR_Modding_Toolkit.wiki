@@ -1,4 +1,4 @@
-These functions are intended _only_ for custom objects created using RoRR Modding Toolkit.
+**These functions are intended _only_ for custom objects created using RoRR Modding Toolkit.**
 
 This is not a true implementation using an `oCustomObject`, but rather creates a custom item and pretends that it is a new object via overrides.  
 It functions effectively as a custom object but is standalone and cannot be used for vanilla functions related to objects.  
