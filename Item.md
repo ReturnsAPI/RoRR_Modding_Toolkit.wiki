@@ -15,15 +15,15 @@ Item.TIER = {
 
 ```lua
 Item.LOOT_TAG = {
-    category_damage                 = 1,
-    category_healing                = 2,
-    category_utility                = 4,
-    equipment_blacklist_enigma      = 8,
-    equipment_blacklist_chaos       = 16,
-    equipment_blacklist_activator   = 32,
-    item_blacklist_engi_turrets     = 64,
-    item_blacklist_vendor           = 128,
-    item_blacklist_infuser          = 256
+    category_damage                 = 1,    -- 1 << 0
+    category_healing                = 2,    -- 1 << 1
+    category_utility                = 4,    -- 1 << 2
+    equipment_blacklist_enigma      = 8,    -- 1 << 3
+    equipment_blacklist_chaos       = 16,   -- 1 << 4
+    equipment_blacklist_activator   = 32,   -- 1 << 5
+    item_blacklist_engi_turrets     = 64,   -- 1 << 6
+    item_blacklist_vendor           = 128,  -- 1 << 7
+    item_blacklist_infuser          = 256   -- 1 << 8
 }
 ```
 
