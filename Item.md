@@ -164,7 +164,7 @@ Sets the sprite of an item and its log (if it exists).
 
 Sets the tier of an item and performs relevant actions:
 * Adds it to the corresponding loot pool (and removes it from its old one).
-* Positions the log at the end of the correct tier group when viewing in Logs and Unlockables (if applicable.
+* Positions the log at the end of the correct tier group when viewing in Logs and Unlockables (if applicable).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
