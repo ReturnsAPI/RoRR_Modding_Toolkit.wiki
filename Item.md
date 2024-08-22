@@ -89,7 +89,7 @@ Returns a table of all the `class_item` array properties for the given item.
 | effect_display |  | 
 | actor_component |  | 
 | loot_tags | number | The `Item.LOOT_TAGS` of the item, as a sum. |
-| is_new_item | bool | `true` for custom items. |
+| is_new_item | bool | `true` for custom items (and possibly items that are new in Returns; need verification). |
 
 <br><br>
 
