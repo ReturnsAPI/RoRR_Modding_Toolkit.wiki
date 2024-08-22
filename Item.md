@@ -84,7 +84,7 @@ Returns a table of all the `class_item` array properties for the given item.
 | sprite_id | number | The GameMaker sprite_index of the item. |
 | object_id | number | The GameMaker object_index of the item. |
 | item_log_id | number or nil | The `class_item_log` ID of its log. <br>`nil` if it does not have one. |
-| achievement_id | number or nil | 
+| achievement_id | number or nil | The `class_achievement` ID of the achievement required to unlock the item. <br>`nil` if it does not have one. |
 | is_hidden | bool | 
 | effect_display |  | 
 | actor_component |  | 
