@@ -49,7 +49,7 @@ Deals damage to an actor.
 | x             | number | The x position of the actor to damage. <br>(This may be removed in the future if it is not actually needed.) |
 | y             | number | The y position of the actor to damage. |
 | [color]       | number | The color of the damage number. <br>`16777215` (pure white) by default. |
-| [crit_sfx]    | bool   | Whether or not to play the critical hit sound and add an "!" to the damage number. <br>Setting this to `true` will _not_ double _damage_ automatically. <br>`false` by default. |
+| [crit_sfx]    | bool   | Whether or not to play the critical hit sound and add an "!" to the damage number. <br>Setting this to `true` will _not_ double `damage` automatically. <br>`false` by default. |
 
 <br><br>
 
