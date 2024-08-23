@@ -118,7 +118,7 @@ Returns `0` if `actor` is invalid or not a child of the object `pActor`.
 
 <br><br>
 
-`Item.spawn_drop(item, x, y, target) -> CInstance`
+`Item.spawn_drop(item, x, y, [target]) -> CInstance`
 
 Spawns and returns an item drop.
 
@@ -128,7 +128,7 @@ Spawns and returns an item drop.
 | item          | number   | The item ID.    |
 | x             | number   | The x position of creation. |
 | y             | number   | The y position of creation. |
-| target        | CInstance | The target instance's position to move the item towards. <br>The position is determined on spawn, and does not follow the instance. |
+| [target]      | CInstance | The target instance's position to move the item towards. <br>The position is determined on spawn, and does not follow the instance. <br>If `nil`, will drop in a random direction around spawn location. |
 
 <br><br>
 
