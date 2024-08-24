@@ -132,6 +132,19 @@ Spawns and returns an item drop.
 
 <br><br>
 
+`Item.toggle_loot(item, enabled) -> void`
+
+Toggles whether or not the item can drop as loot.  
+It does so by adding/removing from its loot pools.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| item          | number   | The item ID.    |
+| enabled       | bool     | `true` - The item can appear as loot. <br>`false` - The item cannot appear as loot. |
+
+<br><br>
+
 ## Custom Item Functions
 
 `Item.create(namespace, identifier, [no_log]) -> number or nil`
