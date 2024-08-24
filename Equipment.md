@@ -12,6 +12,19 @@ Returns the equipment ID (number) found in the global `class_equipment` array, o
 
 <br><br>
 
+`Equipment.toggle_loot(equipment, enabled) -> void`
+
+Toggles whether or not the equipment can drop as loot.  
+It does so by adding/removing from its loot pools.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| equipment     | number   | The equipment ID. |
+| enabled       | bool     | `true` - The equipment can appear as loot. <br>`false` - The equipment cannot appear as loot. |
+
+<br><br>
+
 ## Custom Equipment Functions
 
 `Equipment.create(namespace, identifier) -> number or nil`
