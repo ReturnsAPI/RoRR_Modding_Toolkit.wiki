@@ -16,11 +16,11 @@ Creates an alarm which will call the given function with custom parameters after
 Example usage
 
 ```lua
-local function myFunc(inst, arg2, arg3)
+local function myFunc(arg1, arg2)
     -- your code here will execute in 10 frames
 end
 
-Alarm.create(myFunc, 10, arg2, arg3)
+Alarm.create(myFunc, 10, arg1, arg2)
 ```
 
 
