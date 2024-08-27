@@ -91,7 +91,8 @@ Sets an actor's barrier value.
 
 `Actor.find_skill_id(namespace, [identifier]) -> number or nil`
 
-Returns the skill ID (number) found in the global `class_skill` array, or `nil` if the skill does not exist.
+Returns the skill ID (number) found in the global `class_skill` array, or `nil` if the skill does not exist.  
+**NOTE:** Do not call this very often, or memory usage will go up.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
