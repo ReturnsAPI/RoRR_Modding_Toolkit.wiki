@@ -174,14 +174,14 @@ Example usage:
 
 -- setting all animations
 my_survivor:set_animations({idle = idle_sprite, 
-							walk = walk_sprite, walk_last = walk_last_sprite,
-							jump = jump_sprite, jump_peak = jump_peak_sprite, 
-							fall= fall_sprite, 
-							climb = climb_sprite, climb_hurt = climb_hurt_sprite,
-							death = death_sprite, 
-							decoy = decoy_sprite,
-							drone_idle = drone_idle_sprite, drone_shoot = drone_shoot_sprite,
-							palette = palette_sprite})
+			    walk = walk_sprite, walk_last = walk_last_sprite,
+			    jump = jump_sprite, jump_peak = jump_peak_sprite, 
+			    fall= fall_sprite, 
+			    climb = climb_sprite, climb_hurt = climb_hurt_sprite,
+			    death = death_sprite, 
+			    decoy = decoy_sprite,
+			    drone_idle = drone_idle_sprite, drone_shoot = drone_shoot_sprite,
+			    palette = palette_sprite})
 
 -- setting only a few animations
 my_survivor:set_animations({idle = idle_sprite, walk = walk_sprite, jump = jump_sprite})
@@ -214,8 +214,8 @@ Sets the text fields of the survivor.  The description allows for color coding.
 Example usage:
 ```lua
 my_survivor:set_text("My Survivor",
-					 "My Survivor is an <y>example<w> survivor for this modding toolkit",
-					 "My Survivor's ending quote")
+		     "My Survivor is an <y>example<w> survivor for this modding toolkit",
+		     "My Survivor's ending quote")
 ```
 <br>
 
