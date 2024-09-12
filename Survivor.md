@@ -176,7 +176,7 @@ Example usage:
 my_survivor:set_animations({idle = idle_sprite, 
 			    walk = walk_sprite, walk_last = walk_last_sprite,
 			    jump = jump_sprite, jump_peak = jump_peak_sprite, 
-			    fall= fall_sprite, 
+			    fall = fall_sprite, 
 			    climb = climb_sprite, climb_hurt = climb_hurt_sprite,
 			    death = death_sprite, 
 			    decoy = decoy_sprite,
