@@ -16,6 +16,7 @@ Returns a Gamemaker color from rgb values.
 
 
 <br>
+
 ```lua
 Color.from_hex(hex) -> number
 ```
@@ -26,6 +27,7 @@ Returns a Gamemaker color from a lua hexadecimal number.
 | hex           |hex number| The hex color code in lua syntax  |
 
 Example usage :
+
 ```lua
 my_colour = Color.from_hex(0xff00ff) --magenta
 ```
@@ -42,6 +44,7 @@ Returns a calculated Gamemaker color from hsv values.
 | v             | number   | Value of the color, ranging from 0 to 100 |
 
 ### Getting the values of an existing color
+
 ```lua
 Color.to_hex(col) -> number
 ```
@@ -75,7 +78,6 @@ Returns calculated Hue, Saturation and Values of an existing Gamemaker color
  ---
  
 ### Color conversion 
-
 
 ```lua
 Color.hsv_to_rgb(h,s,v) -> r,g,b
