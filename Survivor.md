@@ -1,8 +1,6 @@
-This page is a work in progress. If you have any questions about using this, please contact @Miguelito on the modding discord for help.
+This page is a work in progress. If you have any questions about using this, please contact @Umigatari on the modding discord for help.
 
 <br>
-
-This module provides a lot of utility for Survivor/Skill creation, still lacking a lot of features.
 
 ## Survivor Creation Process 
 
@@ -14,171 +12,301 @@ You will need 3 static sprites :
 * A small portrait sprite : `27x27` pixels
 * A sprite for each skill (or a sprite sheet) : `24x24` pixels
 
-You will also need **at least** 4 sprite animations (sprite sheets):
-* `Idle` animation
-* `Walk` animation
-* `Jump` animation
-* `Death` animation
-
-To set all of these values, use the function [`Survivor.setup_survivor()`](#foo).
-
-## Functions
+## Static Methods
 
 ```lua
-Survivor.setup_survivor(namespace, identifier, name, description, end_quote,
-                        loadout_sprite, portrait_sprite, portraitsmall_sprite, palette_sprite,
-                        walk_sprite, idle_sprite, death_sprite, jump_sprite, jump_peak_sprite, jumpfall_sprite, climb_sprite,
-                        colour, cape_array) -> Survivor object, Survivor id
+Survivor.new(namespace, identifier)  -> survivor object
 ```
 
-This function is supposed to let you set of your survivor's mandatory fields in one go, but might be refactored soon as it is clumsy.
+Creates a new survivor object with the specified namespace and identifier, or returns it if it already exists.
 
-**Parameters:**  
-|  **Parameter**      | **Type** | **Description** |
-| -------------       | -------- | --------------- |
-| namespace           | string   | The `namespace of your survivor`, should be unique to you. |
-| identifier          | string   | The `identifier of the survivor` inside of the game. `namespace-identifier` should be unique. |
-| name                | string   | The `name of the survivor`, as displayed inside the game. Also sets the uppercase name automatically. |
-| description         | string   | The `description of the survivor`, as displayed inside the game. |
-| end_quote           | string   | The `quote` displayed at the end of game with this survivor. |
-| --------------------|----------|-------------------------------------------|
-| loadout_sprite      | number   | The sprite id of your `loadout animation`. The loadout animation plays on the right of the screen when you select a survivor. |
-| portrait_sprite     | number   | The sprite id of your `portrait sprite`. The portrait is used in the selection screen.|
-| portraitsmall_sprite| number   | The sprite id of your `small portrait sprite`. The small portrait that is shown once you select a survivor.|
-| palette_sprite      | number   | The sprite id of your `palette sprite`. **Palettes aren't functional yet in this toolkit, so set it to any other sprite id.** |
-| --------------------|----------|-------------------------------------------|
-| walk_sprite         | number   | The sprite id of your `walk cycle sprite animation`. |
-| idle_sprite         | number   | The sprite id of your `idle cycle sprite animation`. |
-| death_sprite        | number   | The sprite id of your `death sprite animation`. |
-| jump_sprite         | number   | The sprite id of your `jump sprite animation`. |
-| jump_peak_sprite    | number   | The sprite id of your `jump peak sprite animation`. <br> Use `nil` to default to the jump animation.|
-| jumpfall_sprite     | number   | The sprite id of your `falling sprite animation`. <br> Use `nil` to default to the jump animation.|
-| climb_sprite        | number   | The sprite id of your `climbing sprite animation`. <br> Use `nil` to default to the idle animation.|
-| --------------------|----------|-------------------------------------------|
-| colour              | table{r,g,b}| Table containing the `rgb values for your survivor's colour`. <br> This colour is used for outlining the skills in the selection menu, as well as the stats screen. |
-| cape_array          | table{1,2,3}| Table containing the `x, y and z position of the Prophet's cape` on your survivor.  |
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| namespace     | number   | The `namespace of your survivor`, should be unique to your modding team. |
+| identifier    | number   | The `identifier of your survivor`. `namespace-identifier` pairs should be unique. |
 
-Usage
-```lua
-MySurvivor, MySurvivor_id = Survivor.setup_survivor(
-        "MyNamespace", "My Survivor", "The Survivor", "The Survivor has a deep backstory. <y>Something in yellow.<y>.", "Endquote",
-        loadout_sprite, portrait_sprite, portraitsmall_sprite, loadout_sprite,
-        walk_sprite, idle_sprite, death_sprite, jump_sprite, jumpfall_sprite, jumpfall_sprite, nil,
-        {["r"]=17, ["g"] = 26, ["b"] = 143}, {[1] = 0.0, [2] = -4.0, [3] = 3.0}
-    )
-```
-
-<br><br>
+<br>
 
 ```lua
-Survivor.setup_stats(survivor_id, armor, attack_speed, movement_speed, critical_chance, damage, hp_regen, maxhp, maxbarrier, maxshield, maxhp_cap, jump_force) -> void
+Survivor.find(namespace, identifier) -> survivor object
 ```
+Returns a survivor object having the specified namespace and identifier or nil if it  doesn't exist.
 
-<br><br>
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| namespace     | number   | The `namespace of the survivor`, should be unique to you. |
+| identifier    | number   | The `identifier of the survivor` inside of the game. `namespace-identifier` pairs should be unique. |
+
+<br>
 
 ```lua
-Survivor.setup_level_stats(survivor_id, armor_level, attack_speed_level, critical_chance_level, damage_level, hp_regen_level, maxhp_level) -> void
+Survivor.get_callback_count() -> number
 ```
+Returns the total number of callbacks for survivors.
 
-<br><br>
+## Instance Methods (called on a Survivor object)
+
+### Callbacks
 
 ```lua
-Survivor.setup_skill(skill_ref, name, description, 
-            sprite, sprite_subimage,animation, 
-            cooldown, damage, is_primary, skill_id)
+survivor:onInit(func) -> nil
 ```
-
-<br><br>
+Registers a function under the OnInit callback of the Survivor.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| func          | function | The function you want to be called |
 
 ```lua
-Survivor.setup_empty_skill(skill_reference)
+survivor:onStep(func) -> nil
 ```
-<br><br>
+Registers a function under the OnStep callback of the Survivor.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| func          | function | The function you want to be called |
 
 ```lua
-Survivor.add_callback(Survivor_id, callback_name, func)
+survivor:onRemove(func) -> nil
+```
+Registers a function under the OnRemove callback of the Survivor.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| func          | function | The function you want to be called |
+
+
+Example use
+```lua
+my_survivor = Survivor.new("RMT", "my_survivor")
+
+my_survivor:OnInit(function (inst)
+	-- this code will execute when the player instance is initiliased
+	-- inst is the player instance
+end)
+my_survivor:OnStep(function (inst)
+	-- this code will execute every frame
+	-- inst is the player instance
+end)
+my_survivor:OnRemove(function (inst)
+	-- no idea what it does (probably when your survivor is removed)
+	-- inst is the player instance
+end)
 ```
 
-## Classes 
+---
+
+
+### Skills
 
 ```lua
-survivor_setup.Survivor{
-
-    namespace
-    identifier
-
-    token_name
-    token_name_upper
-    token_description
-    token_end_quote
-    
-    skill_family_z
-    skill_family_x
-    skill_family_c
-    skill_family_v
-    skin_family
-    all_loadout_families
-    all_skill_families
-
-    sprite_loadout
-    sprite_title
-    sprite_idle
-    sprite_portrait
-    sprite_portrait_small
-    sprite_palette
-    sprite_portrait_palette
-    sprite_loadout_palette
-    sprite_credits
-    primary_color
-    select_sound_id
-
-    log_id
-
-    achievement_id
-
-    on_init
-    on_step
-    on_remove
-
-    is_secret
-
-    cape_offset
-}
+survivor:add_skill(skill, skill_family_index, achievement[optional]) -> nil
 ```
+Adds the specified `Skill Object` as the next skill for the specified skill family index.  You can  specify an optional achievement object.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| skill         |skill object| A primary skill |
+| skill_family_index|number| Number from 1-4 for the different skill families. |
+| achievement   |achievement object| The achievement which will unlock this skill. |
+
+<br>
 
 ```lua
-survivor_setup.Skill{
-    namespace,
-    identifier,
-    token_name,
-    token_description,
-    sprite,
-    subimage,
-    cooldown,
-    damage,
-    max_stock,
-    start_with_stock,
-    auto_restock,
-    required_stock,
-    require_key_press,
-    allow_buffered_input,
-    use_delay,
-    animation,
-    is_utility,
-    is_primary,
-    required_interrupt_priority,
-    hold_facing_direction,
-    override_strafe_direction,
-    ignore_aim_direction,
-    disable_aim_stall,
-    does_change_activity_state,
-    --callbacks
-    on_can_activate,
-    on_activate,
-    on_step,
-    on_equipped,
-    on_unequipped,
-    
-    upgrade_skill
-}
+survivor:get_skill(skill_family_index, family_index) -> skill object
 ```
+Returns the primary skill at the specified index inside of the skill family for the specified index.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| skill_family_index|number| Number from 1-4 for the different skill families. |
+| family_index  | number   | The index of the skill inside of the `primary skill family` |
+
+<br>
+
+```lua
+survivor:add_primary(skill, achievement[optional]) -> nil
+```
+Adds the specified `Skill Object` as the next primary skill. You can  specify an optional achievement object.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| skill         |skill object| A primary skill |
+| achievement   |achievement object| The achievement which will unlock this skill. |
+
+<br>
+
+These functions work in the same way as add_primary but for `secondary`, `utility` and `special` skill slots.
+
+```lua
+survivor:add_secondary(skill, achievement[optional]) -> nil
+survivor:add_utility(skill, achievement[optional]) -> nil
+survivor:add_special(skill, achievement[optional]) -> nil
+```
+
+<br>
+
+```lua
+survivor:get_primary(family_index) -> skill object
+```
+Returns the primary skill at the specified index inside of the primary skill family.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| family_index  | number   | The index of the skill inside of the `primary skill family` |
+
+These functions work in the same way as get_primary but for `secondary`, `utility` and `special` skill families.
+
+```lua
+survivor:get_secondary(family_index) -> skill object
+survivor:get_utility(family_index) -> skill object
+survivor:get_special(family_index) -> skill object
+```
+
+---
+
+### Setting Survivor fields
+
+```lua
+survivor:set_animations(sprites) -> nil
+```
+Sets animations using a sprite table
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| sprites       | lua table| A table containing your survivor's sprites. |
+
+Example usage:
+```lua
+-- load all of your sprites
+
+-- setting all animations
+my_survivor:set_animations({idle = idle_sprite, 
+							walk = walk_sprite, walk_last = walk_last_sprite,
+							jump = jump_sprite, jump_peak = jump_peak_sprite, 
+							fall= fall_sprite, 
+							climb = climb_sprite, climb_hurt = climb_hurt_sprite,
+							death = death_sprite, 
+							decoy = decoy_sprite,
+							drone_idle = drone_idle_sprite, drone_shoot = drone_shoot_sprite,
+							palette = palette_sprite})
+
+-- setting only a few animations
+my_survivor:set_animations({idle = idle_sprite, walk = walk_sprite, jump = jump_sprite})
+```
+
+<br>
+
+```lua
+my_survivor:set_primary_color(r,g,b) -> nil
+```
+Sets the primary color of the survivor. This color is used for outlining the skills in the selection menu, as well as the stats screen.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| r             | number   | Red portion of the color, ranging from 0 to 255  |
+| g             | number   | Green portion of the color, ranging from 0 to 255 |
+| b             | number   | Blue portion of the color, ranging from 0 to 255 |
+
+<br>
+
+```lua
+survivor:set_text(name, description, end_quote) -> nil
+```
+Sets the text fields of the survivor.  The description allows for color coding.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| name          | string   | The name of the survivor. Automatically gets converted for the uppercase version.  |
+| description   | string   | The description of the survivor. |
+| end_quote     | string   | The quote that gets displayed at the end of the run. |
+
+Example usage:
+```lua
+my_survivor:set_text("My Survivor",
+					 "My Survivor is an <y>example<w> survivor for this modding toolkit",
+					 "My Survivor's ending quote")
+```
+<br>
+
+```lua
+survivor:set_stats_base(maxhp, damage, regen, armor, attack_speed, critical_chance,  maxshield) -> nil
+```
+Sets the base stats of the survivor.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| maxhp         | number   | The base max health points of the survivor |
+| damage        | number   | The base damage of the survivor  |
+| regen         | number   | The base health regen per frame of the survivor |
+| armor         | number   | The base armor of the survivor |
+| attack_speed  | number   | The base attack speed of the survivor |
+|critical_chance| number   | The base critical chance of the survivor |
+| maxshield     | number   | The base max shield of the survivor |
+
+<br>
+
+```lua
+survivor:set_stats_level(maxhp, damage, regen, armor, attack_speed, critical_chance) -> nil
+```
+Sets the stats gained on level up of the survivor.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| maxhp         | number   | The base max health points of the survivor |
+| damage        | number   | The base damage of the survivor  |
+| regen         | number   | The base health regen per frame of the survivor |
+| armor         | number   | The base armor of the survivor |
+| attack_speed  | number   | The base attack speed of the survivor |
+|critical_chance| number   | The base critical chance of the survivor |
+
+<br>
+
+```lua
+survivor:set_physic_base(hmax, vmax, gravity1, gravity2, accel) -> nil
+```
+Sets the base physics properties of the survivor.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| hmax          | number   | The max horizontal speed of the survivor |
+| vmax          | number   | The max vertical speed of the survivor  |
+| gravity1      | number   | The gravity for a short jump |
+| gravity2      | number   | The gravity for a held jump |
+| accel         | number   | The acceleration of the survivor, how fast it can reach it's max horizontal/vertical speed. |
+
+<br>
+
+```lua
+survivor:set_scale(xscale, yscale) -> nil
+```
+Sets the vertical and horizontal scale of the survivor.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| xscale        | number   | The horizontal scale of the survivor. Default is 1.0 |
+| yscale        | number   | The vertical scale of the survivor. Default is 1.0 |
+
+<br>
+
+```lua
+survivor:set_cape_offset(xoffset, yoffset, xoffset_rope, yoffset_rope) -> nil
+```
+Sets the position of the cape on the survivor.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| xoffset        | number   | The x offset of the cape |
+| yoffset        | number   | The y offset of the cape |
+| xoffset_rope   | number   | The x offset of the cape on a rope, ladder or tree|
+| yoffset_rope   | number   | The y offset of the cape on a rope, ladder or tree|
+
+<br>
+
+```lua
+survivor:add_skin(name, skin_index, achievement) -> nil
+```
+Adds a new custom skin for the survivor.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| name        | number   | The name of the skin |
+| skin_index  | number   | Index of the skin inside of the palette sprite. Start at `1` for custom skins |
+| achievement | achievement object| The achievement which will unlock this skin|
+
+
+<br>
+
+```lua
+my_survivor:set_palettes(palette, portrait_palette, loadout_palette)
+```
+Sets the color palettes for the survivor.
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| palette       | number   | The sprite id of the palette sprite |
+|portrait_palette| number  | The sprite id of the portrait palette sprite |
+|loadout_palette| number   | The sprite id of the loadout palette sprite |
