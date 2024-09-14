@@ -160,6 +160,7 @@ Registers a callback for an item.
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
 | `[all_damage]` | function | Whether or not the callback should also be called by damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
 
+<a name="callbacks-table"></a>
 **Callbacks:**  
 You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
 | **Callback** |            **Arguments**           | **Description** |
@@ -262,6 +263,8 @@ The item will be unlocked when the progress requirement is reached.
 ## Callbacks
 
 wip
+
+Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks-table) (`func` parameters can be found there).  
 
 `item:onPickup(func)`  
 `item:onRemove(func)`  
