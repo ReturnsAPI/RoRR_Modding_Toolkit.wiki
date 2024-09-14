@@ -84,7 +84,8 @@ Item.TYPE = {
 
 ## Static Methods
 
-<a name="Item.find"></a> `Item.find(namespace, [identifier]) -> Item wrapper`
+<a name="Item.find"></a>
+`Item.find(namespace, [identifier]) -> Item wrapper`
 
 Returns an Item wrapper of the item to search for.
 
