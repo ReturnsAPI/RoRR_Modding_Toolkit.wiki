@@ -5,9 +5,9 @@ wip
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#enums)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
-  * Item.find
-  * Item.new
-  * Item.wrap
+  * [Item.find](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
+  * [Item.new](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
+  * [Item.wrap](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
   * item:create
@@ -118,6 +118,8 @@ Returns an Item wrapper from the given item ID.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `item_id`     | string   | The item ID.    |
+
+<br><br>
 
 ## Instance Methods
 
