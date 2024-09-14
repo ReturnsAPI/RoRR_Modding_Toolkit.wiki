@@ -261,6 +261,8 @@ The item will be unlocked when the progress requirement is reached.
 
 ## Callbacks
 
+wip
+
 `item:onPickup(func)`  
 `item:onRemove(func)`  
 `item:onStatRecalc(func)`  
