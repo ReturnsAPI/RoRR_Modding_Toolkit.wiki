@@ -6,11 +6,11 @@ wip
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
   * [Item.find](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.find)
-  * [Item.new](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
-  * [Item.wrap](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
+  * [Item.new](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.new)
+  * [Item.wrap](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.wrap)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
-  * item:create
+  * [item:create](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:create)
   * item:add_callback
   * item:set_sprite
   * item:set_tier
@@ -96,7 +96,7 @@ Returns an Item wrapper of the item to search for.
 
 <br><br>
 
-`Item.new(namespace, identifier, [no_log]) -> Item wrapper`
+<a name="Item.new"></a> `Item.new(namespace, identifier, [no_log]) -> Item wrapper`
 
 Creates a new item with the given namespace and identifier if it does not already exist.  
 Returns the Item wrapper, or `nil` if the item already exists.  
@@ -110,7 +110,7 @@ Returns the Item wrapper, or `nil` if the item already exists.
 
 <br><br>
 
-`Item.wrap(item_id) -> Item wrapper`
+<a name="Item.wrap"></a> `Item.wrap(item_id) -> Item wrapper`
 
 Returns an Item wrapper from the given item ID.
 
@@ -123,7 +123,7 @@ Returns an Item wrapper from the given item ID.
 
 ## Instance Methods
 
-`item:create(x, y, target) -> Instance wrapper`
+<a name="item:create"></a> `item:create(x, y, target) -> Instance wrapper`
 
 Spawns and returns an item drop. 
 
