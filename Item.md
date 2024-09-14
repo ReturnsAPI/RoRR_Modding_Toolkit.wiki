@@ -152,7 +152,7 @@ Spawns and returns an item drop.
 `item:add_callback(callback, func, [all_damage]) -> void`
 
 Registers a callback for an item.  
-Alternatively, you can add callbacks through [`:`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks).
+Alternatively, you can add callbacks through [`instance methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
