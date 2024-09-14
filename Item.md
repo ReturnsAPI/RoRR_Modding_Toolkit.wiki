@@ -17,9 +17,9 @@ wip
   * [item:set_sprite](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:set_sprite)
   * [item:set_tier](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:set_tier)
   * [item:set_loot_tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:set_loot_tags)
-  * item:is_unlocked
-  * item:add_achievement
-  * item:progress_achievement
+  * [item:is_unlocked](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:is_unlocked)
+  * [item:add_achievement](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_achievement)
+  * [item:progress_achievement](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:progress_achievement)
   * item:toggle_loot
 
 <br><br>
@@ -217,3 +217,40 @@ Sets the loot tags of an item.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `...`         | sprite   | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.LOOT_TAG) to add.
+
+<br><br>
+
+<a name="item:is_unlocked"></a>
+`item:is_unlocked() -> bool`
+
+Returns `true` if the item is unlocked, or has no unlock achievement.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="item:add_achievement"></a>
+`item:add_achievement([progress_req], [single_run]) -> void`
+
+Creates an achievement for the item.  
+The item will be locked until it is completed.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `[progress_req]` | number | The amount of progress required to gain the achievement. <br>`1` by default. |
+| `[single_run]` | bool | If `true`, progress will reset on a new run. <br>`false` by default. |
+
+<br><br>
+
+<a name="item:progress_achievement"></a>
+`item:progress_achievement([amount]) -> void`
+
+Adds progress towards an item achievement.  
+The item will be unlocked when the progress requirement is reached.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `[amount]`    | number | The amount of progress to add. <br>`1` by default. |
