@@ -3,6 +3,10 @@ wip
 # Item
 
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#enums)
+  * [Item.ARRAY](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.ARRAY)
+  * [Item.TIER](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TIER)
+  * [Item.LOOT_TAG](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.LOOT_TAG)
+  * [Item.TYPE](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TYPE)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
   * [Item.find](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.find)
@@ -12,9 +16,9 @@ wip
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
   * [item:create](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:create)
   * [item:add_callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_callback)
-  * item:set_sprite
-  * item:set_tier
-  * item:set_loot_tags
+  * [item:set_sprite](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:set_sprite)
+  * [item:set_tier](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:set_tier)
+  * [item:set_loot_tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:set_loot_tags)
   * item:is_unlocked
   * item:add_achievement
   * item:progress_achievement
@@ -24,6 +28,7 @@ wip
 
 ## Enums
 
+<a name="Item.ARRAY"></a>
 ```lua
 Item.ARRAY = {
     namespace       = 0,
@@ -45,6 +50,7 @@ Item.ARRAY = {
 }
 ```
 
+<a name="Item.TIER"></a>
 ```lua
 Item.TIER = {
     common      = 0,
@@ -58,6 +64,7 @@ Item.TIER = {
 }
 ```
 
+<a name="Item.LOOT_TAG"></a>
 ```lua
 Item.LOOT_TAG = {
     category_damage                 = 1 << 0,
@@ -72,6 +79,7 @@ Item.LOOT_TAG = {
 }
 ```
 
+<a name="Item.TYPE"></a>
 ```lua
 Item.TYPE = {
     all         = 0,
@@ -127,7 +135,7 @@ Returns an Item wrapper from the given item ID.
 ## Instance Methods
 
 <a name="item:create"></a>
-`item:create(x, y, target) -> Instance wrapper`
+`item:create(x, y, [target]) -> Instance wrapper`
 
 Spawns and returns an item drop. 
 
@@ -136,7 +144,7 @@ Spawns and returns an item drop.
 | ------------- | -------- | --------------- |
 | `x`           | number   | The x spawn coordinate. |
 | `y`           | number   | The y spawn coordinate. |
-| `target`      | Instance | The target instance's position to move the item towards. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around spawn location. |
+| `[target]`    | Instance | The target instance's position to move the item towards. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around spawn location. |
 
 <br><br>
 
@@ -173,3 +181,41 @@ You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/Ro
 | "onEquipmentUse" | `actor, equipment, stack_count` | Called when this actor uses an equipment item. |
 | "onStep"     | `actor, stack_count`           | Called every frame. |
 | "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
+
+<br><br>
+
+<a name="item:set_sprite"></a>
+`item:set_sprite(sprite) -> void`
+
+Sets the sprite of an item and its log (if it exists).
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `sprite`      | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Resources).
+
+<br><br>
+
+<a name="item:set_tier"></a>
+`item:set_tier(tier) -> void`
+
+Sets the tier of an item and performs relevant actions:
+* Adds it to the corresponding loot pool (and removes it from its old one).
+* Positions the log at the end of the correct tier group when viewing in Logs and Unlockables (if applicable).
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `tier`        | sprite   | The [tier](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TIER) to set it to.
+
+<br><br>
+
+<a name="item:set_loot_tags"></a>
+`item:set_loot_tags(...) -> void`
+
+Sets the loot tags of an item.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `...`         | sprite   | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.LOOT_TAG) to add.
