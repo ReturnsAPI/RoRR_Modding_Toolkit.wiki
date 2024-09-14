@@ -1,0 +1,1 @@
+RMT methods will wrap many values in a lua table, allowing methods to be called on them through the `:` notation (e.g., `item:create()`).
