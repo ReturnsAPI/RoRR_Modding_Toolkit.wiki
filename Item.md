@@ -91,7 +91,7 @@ Item.TYPE = {
 ## Static Methods
 
 <a name="Item.find"></a>
-`Item.find(namespace, [identifier]) -> Item wrapper`
+`Item.find(namespace, [identifier]) -> Item [wrapper](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Wrapper)`
 
 Returns an Item wrapper of the item to search for.
 
