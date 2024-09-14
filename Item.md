@@ -272,9 +272,12 @@ Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoR
 `item:onStatRecalc(func)`  
 `item:onPostStatRecalc(func)`  
 `item:onBasicUse(func)`  
-`item:onAttack(func, all_damage)`    - `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
-`item:onPostAttack(func, all_damage)`    - `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
-`item:onHit(func, all_damage)`    - `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
+`item:onAttack(func, all_damage)`
+* `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
+`item:onPostAttack(func, all_damage)`
+* `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
+`item:onHit(func, all_damage)`
+* `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
 `item:onKill(func)`  
 `item:onDamaged(func)`  
 `item:onDamageBlocked(func)`  
