@@ -84,111 +84,40 @@ Item.TYPE = {
 
 ## Static Methods
 
-`Item.find(namespace, [identifier]) -> number or nil`
+`Item.find(namespace, [identifier]) -> Item wrapper`
 
-Returns the item ID (number) found in the global `class_item` array, or `nil` if the item does not exist.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| namespace     | string   | The namespace the item is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
-| [identifier]  | string   | The identifier of the item. <br>Optional if provided in `namespace` already. |
-
-<br><br>
-
-`Item.find_all(...) -> table`
-
-Returns a table of all item ID of the specified tier(s).
+Returns an Item wrapper of the item to search for.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| ...           | number(s) | A variable amount of `Item.TIER`s. |
+| `namespace`   | string   | The namespace the item is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
+| `[identifier]` | string  | The identifier of the item. <br>Optional if provided in `namespace` already. |
 
 <br><br>
 
-`Item.get_data(item) -> table`
+`Item.new(namespace, identifier, [no_log]) -> Item wrapper`
 
-Returns a table of all the `class_item` array properties for the given item.
+Creates a new item with the given namespace and identifier if it does not already exist.  
+Returns the Item wrapper, or `nil` if the item already exists.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| item          | number   | The item ID.    |
-
-**Properties:**
-| **Property** | **Type** | **Description** |
-| ------------ | -------- | --------------- |
-| namespace | string | The namespace the item is in. |
-| identifier | string | The identifier of the item. |
-| token_name | string | The translation string for the item name. |
-| token_text | string | The translation string for the item pickup description.
-| on_acquired | number | The callback ID when picked up. |
-| on_removed | number | The callback ID when removed from inventory. |
-| tier | number | The `Item.TIER` of the item. |
-| sprite_id | number | The GameMaker sprite_index of the item. |
-| object_id | number | The GameMaker object_index of the item. |
-| item_log_id | number or nil | The `class_item_log` ID of its log. <br>`nil` if it does not have one. |
-| achievement_id | number or nil | The `class_achievement` ID of the achievement required to unlock the item. <br>`nil` if it does not have one. |
-| is_hidden | bool | 
-| effect_display |  | 
-| actor_component |  | 
-| loot_tags | number | The `Item.LOOT_TAGS` of the item, as a sum. |
-| is_new_item | bool | `true` for custom items (and possibly items that are new in Returns; need verification). |
+| `namespace`   | string   | The namespace for the item. |
+| `identifier`  | string   | The identifier for the item. |
+| `[no_log]`    | bool     | If `true`, an item log will not be created. <br>`false` by default. |
 
 <br><br>
 
-`Item.get_random(...) -> number`
+`Item.wrap(item_id) -> Item wrapper`
 
-Returns a random item ID from the specified tier(s).
+Returns an Item wrapper from the given item ID.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| ...           | number(s) | A variable amount of `Item.TIER`s. |
-
-<br><br>
-
-`Item.get_stack_count(actor, item, [type]) -> number`
-
-Returns the stack count of the specified item an actor has.  
-Returns `0` if `actor` is invalid or not a child of the object `pActor`.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| actor         | CInstance | The GameMaker instance of the actor. |
-| item          | number    | The item ID. |
-| [type]        | number    | The `Item.TYPE` to check. <br>`all` by default. |
-
-<br><br>
-
-`Item.spawn_drop(item, x, y, [target]) -> CInstance`
-
-Spawns and returns an item drop.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| item          | number   | The item ID.    |
-| x             | number   | The x position of creation. |
-| y             | number   | The y position of creation. |
-| [target]      | CInstance | The target instance's position to move the item towards. <br>The position is determined on spawn, and does not follow the instance. <br>If `nil`, will drop in a random direction around spawn location. |
-
-<br><br>
-
-`Item.toggle_loot(item, enabled) -> void`
-
-Toggles whether or not the item can drop as loot.  
-It does so by adding/removing from its loot pools.  
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| item          | number   | The item ID.    |
-| enabled       | bool     | `true` - The item can appear as loot. <br>`false` - The item cannot appear as loot. |
-
-<br><br>
+| `item_id`     | string   | The item ID.    |
 
 ## Instance Methods
 
