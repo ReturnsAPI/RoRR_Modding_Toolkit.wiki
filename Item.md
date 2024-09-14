@@ -1,12 +1,24 @@
+wip  
+
 # Item
 
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#enums)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
-  * test
+  * Item.find
+  * Item.new
+  * Item.wrap
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
-  * 
+  * item:create
+  * item:add_callback
+  * item:set_sprite
+  * item:set_tier
+  * item:set_loot_tags
+  * item:is_unlocked
+  * item:add_achievement
+  * item:progress_achievement
+  * item:toggle_loot
 
 <br><br>
 
