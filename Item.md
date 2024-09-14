@@ -267,17 +267,16 @@ wip
 Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks-table).  
 (`func` parameters can be found there)  
 
+`all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
+
 `item:onPickup(func)`  
 `item:onRemove(func)`  
 `item:onStatRecalc(func)`  
 `item:onPostStatRecalc(func)`  
 `item:onBasicUse(func)`  
 `item:onAttack(func, all_damage)`
-* `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
-`item:onPostAttack(func, all_damage)`
-* `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
-`item:onHit(func, all_damage)`
-* `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
+`item:onPostAttack(func, all_damage)` 
+`item:onHit(func, all_damage)` 
 `item:onKill(func)`  
 `item:onDamaged(func)`  
 `item:onDamageBlocked(func)`  
