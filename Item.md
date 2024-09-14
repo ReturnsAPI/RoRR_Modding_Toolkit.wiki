@@ -1,5 +1,3 @@
-wip  
-
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#enums)
   * [Item.ARRAY](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.ARRAY)
   * [Item.TIER](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TIER)
@@ -20,7 +18,7 @@ wip
   * [item:is_unlocked](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:is_unlocked)
   * [item:add_achievement](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_achievement)
   * [item:progress_achievement](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:progress_achievement)
-  * item:toggle_loot
+  * item:toggle_loot (not re-implemented yet)
 
 <br><br>
 
