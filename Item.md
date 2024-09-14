@@ -264,7 +264,8 @@ The item will be unlocked when the progress requirement is reached.
 
 wip
 
-Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks-table) (`func` parameters can be found there).  
+Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks-table).  
+(`func` parameters can be found there)  
 
 `item:onPickup(func)`  
 `item:onRemove(func)`  
