@@ -21,7 +21,8 @@
   * [item:add_achievement](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_achievement)
   * [item:progress_achievement](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:progress_achievement)
   * item:toggle_loot (not re-implemented yet)
-  * add direct callback methods here after as well
+
+* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks)
 
 <br><br>
 
@@ -255,3 +256,7 @@ The item will be unlocked when the progress requirement is reached.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `[amount]`    | number | The amount of progress to add. <br>`1` by default. |
+
+<br><br>
+
+## Callbacks
