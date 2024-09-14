@@ -1,5 +1,14 @@
 # Item
 
+* [**Enums**]
+
+* **Static Methods**
+  * test
+
+* **Instance Methods**
+
+<br><br>
+
 ## Enums
 
 ```lua
