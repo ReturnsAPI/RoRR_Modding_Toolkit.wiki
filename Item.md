@@ -262,8 +262,6 @@ The item will be unlocked when the progress requirement is reached.
 
 ## Callbacks
 
-wip
-
 Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks-table).  
 (`func` parameters can be found there)  
 
@@ -274,9 +272,9 @@ Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoR
 `item:onStatRecalc(func)`  
 `item:onPostStatRecalc(func)`  
 `item:onBasicUse(func)`  
-`item:onAttack(func, all_damage)`
-`item:onPostAttack(func, all_damage)` 
-`item:onHit(func, all_damage)` 
+`item:onAttack(func, all_damage)`  
+`item:onPostAttack(func, all_damage)`  
+`item:onHit(func, all_damage)`  
 `item:onKill(func)`  
 `item:onDamaged(func)`  
 `item:onDamageBlocked(func)`  
