@@ -11,7 +11,7 @@ wip
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
   * [item:create](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:create)
-  * item:add_callback
+  * [item:add_callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_callback)
   * item:set_sprite
   * item:set_tier
   * item:set_loot_tags
@@ -97,7 +97,8 @@ Returns an Item wrapper of the item to search for.
 
 <br><br>
 
-<a name="Item.new"></a> `Item.new(namespace, identifier, [no_log]) -> Item wrapper`
+<a name="Item.new"></a>
+`Item.new(namespace, identifier, [no_log]) -> Item wrapper`
 
 Creates a new item with the given namespace and identifier if it does not already exist.  
 Returns the Item wrapper, or `nil` if the item already exists.  
@@ -111,7 +112,8 @@ Returns the Item wrapper, or `nil` if the item already exists.
 
 <br><br>
 
-<a name="Item.wrap"></a> `Item.wrap(item_id) -> Item wrapper`
+<a name="Item.wrap"></a>
+`Item.wrap(item_id) -> Item wrapper`
 
 Returns an Item wrapper from the given item ID.
 
@@ -124,7 +126,8 @@ Returns an Item wrapper from the given item ID.
 
 ## Instance Methods
 
-<a name="item:create"></a> `item:create(x, y, target) -> Instance wrapper`
+<a name="item:create"></a>
+`item:create(x, y, target) -> Instance wrapper`
 
 Spawns and returns an item drop. 
 
@@ -137,81 +140,17 @@ Spawns and returns an item drop.
 
 <br><br>
 
-`Item.set_sprite(item, sprite) -> void`
-
-Sets the sprite of an item and its log (if it exists).
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| item          | number   | The item ID. |
-| sprite        | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Resources). |
-
-<br><br>
-
-`Item.set_tier(item, tier) -> void`
-
-Sets the tier of an item and performs relevant actions:
-* Adds it to the corresponding loot pool (and removes it from its old one).
-* Positions the log at the end of the correct tier group when viewing in Logs and Unlockables (if applicable).
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| item          | number   | The item ID. |
-| tier          | number   | The `Item.TIER` to set it to. |
-
-<br><br>
-
-`Item.set_loot_tags(item, ...) -> void`
-
-Sets the loot tags of an item.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| item          | number   | The item ID.    |
-| ...           | number   | A variable amount of `Item.LOOT_TAGS` to add. |
-
-<br><br>
-
-`Item.add_achievement(item, [progress_req], [single_run]) -> void`
-
-Creates an achievement for the item.  
-The item will be locked until it is completed.  
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| item          | number   | The item ID.    |
-| [progress_req] | number  | The amount of progress required to gain the achievement. <br>`1` by default. |
-| [single_run]  | bool     | If `true`, progress will reset on a new run. <br>`false` by default. |
-
-<br><br>
-
-`Item.progress_achievement(item, [amount]) -> void`
-
-Adds progress towards an item achievement.  
-The item will be unlocked when the progress requirement is reached.  
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| item          | number   | The item ID.    |
-| [amount]      | number   | The amount of progress to add. <br>`1` by default. |
-
-<br><br>
-
-`Item.add_callback(item, callback, func) -> void`
+<a name="item:add_callback"></a>
+`item:add_callback(callback, func, [all_damage]) -> void`
 
 Registers a callback for an item.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| item          | number   | The item ID.    |
-| callback      | string   | The type of callback to register (listed below). |
-| func          | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
+| `callback`    | string   | The type of callback to register (listed below). |
+| `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
+| `[all_damage]` | function | Whether or not the callback should also be called by damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
 
 **Callbacks:**  
 You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
@@ -219,9 +158,11 @@ You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/Ro
 | ------------ | ---------------------------------- | --------------- |
 | "onPickup"   | `actor, stack_count`               | Called when a stack is added. <br>`stack_count` is the amount after pickup. |
 | "onRemove"   | `actor, stack_count`               | Called when a stack is removed. <br>`stack_count` is the amount before removal. |
+| "onStatRecalc" | `actor, stack_count`             | Called when this actor's stats are recalculated. <br>Use this for items that modify stats. |
+| "onPostStatRecalc" | `actor, stack_count`         | Called after `onStatRecalc` has been called for all items. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
 | "onBasicUse" | `actor, stack_count`               | Called whenever the primary skill is used. |
 | "onAttack"   | `actor, damager, stack_count`      | Called whenever an attack damager that can proc is created. |
-| "onPostAttack" | `actor, damager, stack_count`     | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
+| "onPostAttack" | `actor, damager, stack_count`    | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
 | "onHit"      | `actor, victim, damager, stack_count` | Called whenever an attack damager that can proc hits a target. |
 | "onKill"     | `actor, victim, stack_count`       | Called when this actor kills a target. |
 | "onDamaged"  | `actor, damager, stack_count`      | Called when this actor takes damage. |
