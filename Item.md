@@ -1,11 +1,12 @@
 # Item
 
-* [**Enums**]
+* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#enums)
 
-* **Static Methods**
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
   * test
 
-* **Instance Methods**
+* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
+  * 
 
 <br><br>
 
@@ -48,7 +49,7 @@ Item.TYPE = {
 
 <br><br>
 
-## General Functions
+## Static Methods
 
 `Item.find(namespace, [identifier]) -> number or nil`
 
@@ -156,7 +157,7 @@ It does so by adding/removing from its loot pools.
 
 <br><br>
 
-## Custom Item Functions
+## Instance Methods
 
 `Item.create(namespace, identifier, [no_log]) -> number or nil`
 
