@@ -25,6 +25,27 @@ wip
 ## Enums
 
 ```lua
+Item.ARRAY = {
+    namespace       = 0,
+    identifier      = 1,
+    token_name      = 2,
+    token_text      = 3,
+    on_acquired     = 4,
+    on_removed      = 5,
+    tier            = 6,
+    sprite_id       = 7,
+    object_id       = 8,
+    item_log_id     = 9,
+    achievement_id  = 10,
+    is_hidden       = 11,
+    effect_display  = 12,
+    actor_component = 13,
+    loot_tags       = 14,
+    is_new_item     = 15
+}
+```
+
+```lua
 Item.TIER = {
     common      = 0,
     uncommon    = 1,
@@ -39,15 +60,15 @@ Item.TIER = {
 
 ```lua
 Item.LOOT_TAG = {
-    category_damage                 = 1,    -- 1 << 0
-    category_healing                = 2,    -- 1 << 1
-    category_utility                = 4,    -- 1 << 2
-    equipment_blacklist_enigma      = 8,    -- 1 << 3
-    equipment_blacklist_chaos       = 16,   -- 1 << 4
-    equipment_blacklist_activator   = 32,   -- 1 << 5
-    item_blacklist_engi_turrets     = 64,   -- 1 << 6
-    item_blacklist_vendor           = 128,  -- 1 << 7
-    item_blacklist_infuser          = 256   -- 1 << 8
+    category_damage                 = 1 << 0,
+    category_healing                = 1 << 1,
+    category_utility                = 1 << 2,
+    equipment_blacklist_enigma      = 1 << 3,
+    equipment_blacklist_chaos       = 1 << 4,
+    equipment_blacklist_activator   = 1 << 5,
+    item_blacklist_engi_turrets     = 1 << 6,
+    item_blacklist_vendor           = 1 << 7,
+    item_blacklist_infuser          = 1 << 8
 }
 ```
 
