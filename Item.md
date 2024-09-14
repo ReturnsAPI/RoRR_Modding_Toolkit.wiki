@@ -121,17 +121,16 @@ Returns an Item wrapper from the given item ID.
 
 ## Instance Methods
 
-`Item.create(namespace, identifier, [no_log]) -> number or nil`
+`item:create(x, y, target) -> Instance wrapper`
 
-Creates a new item with the given namespace and identifier if it does not already exist.  
-Returns the item ID, or `nil` if the item already exists.  
+Spawns and returns an item drop. 
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| namespace     | string   | The namespace for the item. |
-| identifier    | string   | The identifier for the item. |
-| no_log        | bool     | If `true`, an item log will not be created. <br>`false` by default. |
+| `x`           | number   | The x spawn coordinate. |
+| `y`           | number   | The y spawn coordinate. |
+| `target`      | Instance | The target instance's position to move the item towards. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around spawn location. |
 
 <br><br>
 
