@@ -1,7 +1,5 @@
 wip  
 
-# Item
-
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#enums)
   * [Item.ARRAY](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.ARRAY)
   * [Item.TIER](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TIER)
