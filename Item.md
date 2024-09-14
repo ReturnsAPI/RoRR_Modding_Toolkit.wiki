@@ -261,12 +261,20 @@ The item will be unlocked when the progress requirement is reached.
 
 ## Callbacks
 
-`item:onPickup(func)`
-`item:onRemove(func)`
-`item:onStatRecalc(func)`
-`item:onPickup(func)`
-`item:onPickup(func)`
-`item:onPickup(func)`
-`item:onPickup(func)`
-`item:onPickup(func)`
-`item:onPickup(func)`
+`item:onPickup(func)`  
+`item:onRemove(func)`  
+`item:onStatRecalc(func)`  
+`item:onPostStatRecalc(func)`  
+`item:onBasicUse(func)`  
+`item:onAttack(func, all_damage)` - `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
+`item:onPostAttack(func, all_damage)` - `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
+`item:onHit(func, all_damage)` - `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
+`item:onKill(func)`  
+`item:onDamaged(func)`  
+`item:onDamageBlocked(func)`  
+`item:onHeal(func)`  
+`item:onShieldBreak(func)`  
+`item:onInteract(func)`  
+`item:onEquipmentUse(func)`  
+`item:onStep(func)`  
+`item:onDraw(func)`  
