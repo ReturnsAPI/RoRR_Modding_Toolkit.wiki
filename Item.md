@@ -21,6 +21,7 @@
   * [item:add_achievement](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_achievement)
   * [item:progress_achievement](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:progress_achievement)
   * item:toggle_loot (not re-implemented yet)
+  * add direct callback methods here after as well
 
 <br><br>
 
