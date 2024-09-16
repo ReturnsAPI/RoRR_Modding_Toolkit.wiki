@@ -5,11 +5,11 @@
   * [Item.TYPE](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TYPE)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
+  * [Item.new](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.new)
   * [Item.find](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.find)
   * Item.find_all (not implemented yet)
   * Item.find_rarity (not re-implemented yet)
   * Item.get_random (not implemented yet)
-  * [Item.new](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.new)
   * [Item.wrap](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.wrap)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
@@ -93,21 +93,6 @@ Item.TYPE = {
 
 ## Static Methods
 
-<a name="Item.find"></a>
-```lua
-Item.find(namespace, [identifier]) -> Item wrapper
-```
-
-Returns an Item wrapper of the item to search for.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `namespace`   | string   | The namespace the item is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
-| `[identifier]` | string  | The identifier of the item. <br>Optional if provided in `namespace` already. |
-
-<br><br>
-
 <a name="Item.new"></a>
 ```lua
 Item.new(namespace, identifier, [no_log]) -> Item wrapper
@@ -122,6 +107,21 @@ Returns the Item wrapper, or `nil` if the item already exists.
 | `namespace`   | string   | The namespace for the item. |
 | `identifier`  | string   | The identifier for the item. |
 | `[no_log]`    | bool     | If `true`, an item log will not be created. <br>`false` by default. |
+
+<br><br>
+
+<a name="Item.find"></a>
+```lua
+Item.find(namespace, [identifier]) -> Item wrapper
+```
+
+Returns an Item wrapper of the item to search for.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `namespace`   | string   | The namespace the item is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
+| `[identifier]` | string  | The identifier of the item. <br>Optional if provided in `namespace` already. |
 
 <br><br>
 
