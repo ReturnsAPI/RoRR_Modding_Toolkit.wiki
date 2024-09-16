@@ -42,7 +42,7 @@ GameMaker instances will have their object name displayed, and arrays and struct
 Helper.log_struct(struct) -> void
 ```
 
-Logs the struct to the console.
+Logs a struct to the console.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
