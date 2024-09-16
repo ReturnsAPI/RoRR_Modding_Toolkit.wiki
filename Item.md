@@ -99,11 +99,11 @@ Item.TYPE = {
 
 <a name="Item.new"></a>
 ```lua
-Item.new(namespace, identifier, [no_log]) -> Item wrapper
+Item.new(namespace, identifier, [no_log]) -> Item object
 ```
 
 Creates a new item with the given namespace and identifier if it does not already exist.  
-Returns the Item wrapper, or `nil` if the item already exists.  
+Returns the Item object, or `nil` if the item already exists.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -116,10 +116,10 @@ Returns the Item wrapper, or `nil` if the item already exists.
 
 <a name="Item.find"></a>
 ```lua
-Item.find(namespace, [identifier]) -> Item wrapper
+Item.find(namespace, [identifier]) -> Item object
 ```
 
-Returns an Item wrapper of the item to search for.
+Returns an Item object of the item to search for.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -131,10 +131,10 @@ Returns an Item wrapper of the item to search for.
 
 <a name="Item.get_random"></a>
 ```lua
-Item.get_random(...) -> Item wrapper
+Item.get_random(...) -> Item object
 ```
 
-Returns a random Item wrapper from the specified tier(s), or from all tiers if `...` is empty.  
+Returns a random Item object from the specified tier(s), or from all tiers if `...` is empty.  
 There are no weightings between multiple tiers.  
 
 **Parameters:**  
@@ -146,10 +146,10 @@ There are no weightings between multiple tiers.
 
 <a name="Item.wrap"></a>
 ```lua
-Item.wrap(item_id) -> Item wrapper
+Item.wrap(item_id) -> Item object
 ```
 
-Returns an Item wrapper from the given item ID.
+Returns an Item object from the given item ID.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -164,7 +164,7 @@ Returns an Item wrapper from the given item ID.
 
 <a name="item:create"></a>
 ```lua
-item:create(x, y, [target]) -> Instance wrapper
+item:create(x, y, [target]) -> Instance object
 ```
 
 Spawns and returns an item drop. 
