@@ -76,6 +76,6 @@ Sends a signal to other players to call a function with the given arguments.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `func_id`     | string   | The registered function to call. |
-| `target`      | number   | The `Net.TARGET` for the signal. <br>`all` by default. |
+| `target`      | number   | The [`Net.TARGET`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#TARGET) for the signal. <br>`all` by default. |
 | `player_name` | string   | The name of the player to include/exclude. <br>Provide `nil` if target is `all`. |
 | `...`         | bool, number, string, table | A variable amount of arguments to send. <br>These will be passed into the function when called. |
