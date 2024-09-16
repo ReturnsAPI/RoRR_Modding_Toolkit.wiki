@@ -93,7 +93,9 @@ Item.TYPE = {
 ## Static Methods
 
 <a name="Item.find"></a>
-`Item.find(namespace, [identifier]) -> Item wrapper`
+```lua
+Item.find(namespace, [identifier]) -> Item wrapper
+```
 
 Returns an Item wrapper of the item to search for.
 
@@ -106,7 +108,9 @@ Returns an Item wrapper of the item to search for.
 <br><br>
 
 <a name="Item.new"></a>
-`Item.new(namespace, identifier, [no_log]) -> Item wrapper`
+```lua
+Item.new(namespace, identifier, [no_log]) -> Item wrapper
+```
 
 Creates a new item with the given namespace and identifier if it does not already exist.  
 Returns the Item wrapper, or `nil` if the item already exists.  
@@ -121,7 +125,9 @@ Returns the Item wrapper, or `nil` if the item already exists.
 <br><br>
 
 <a name="Item.wrap"></a>
-`Item.wrap(item_id) -> Item wrapper`
+```lua
+Item.wrap(item_id) -> Item wrapper
+```
 
 Returns an Item wrapper from the given item ID.
 
@@ -135,7 +141,9 @@ Returns an Item wrapper from the given item ID.
 ## Instance Methods
 
 <a name="item:create"></a>
-`item:create(x, y, [target]) -> Instance wrapper`
+```lua
+item:create(x, y, [target]) -> Instance wrapper
+```
 
 Spawns and returns an item drop. 
 
@@ -149,7 +157,9 @@ Spawns and returns an item drop.
 <br><br>
 
 <a name="item:add_callback"></a>
-`item:add_callback(callback, func, [all_damage]) -> void`
+```lua
+item:add_callback(callback, func, [all_damage]) -> void
+```
 
 Registers a callback for an item.  
 Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks).
@@ -187,7 +197,9 @@ You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/Ro
 <br><br>
 
 <a name="item:set_sprite"></a>
-`item:set_sprite(sprite) -> void`
+```lua
+item:set_sprite(sprite) -> void
+```
 
 Sets the sprite of an item and its log (if it exists).
 
@@ -199,7 +211,9 @@ Sets the sprite of an item and its log (if it exists).
 <br><br>
 
 <a name="item:set_tier"></a>
-`item:set_tier(tier) -> void`
+```lua
+item:set_tier(tier) -> void
+```
 
 Sets the tier of an item and performs relevant actions:
 * Adds it to the corresponding loot pool (and removes it from its old one).
@@ -213,7 +227,9 @@ Sets the tier of an item and performs relevant actions:
 <br><br>
 
 <a name="item:set_loot_tags"></a>
-`item:set_loot_tags(...) -> void`
+```lua
+item:set_loot_tags(...) -> void
+```
 
 Sets the loot tags of an item.
 
@@ -225,7 +241,9 @@ Sets the loot tags of an item.
 <br><br>
 
 <a name="item:is_unlocked"></a>
-`item:is_unlocked() -> bool`
+```lua
+item:is_unlocked() -> bool
+```
 
 Returns `true` if the item is unlocked, or has no unlock achievement.
 
@@ -235,7 +253,9 @@ None
 <br><br>
 
 <a name="item:add_achievement"></a>
-`item:add_achievement([progress_req], [single_run]) -> void`
+```lua
+item:add_achievement([progress_req], [single_run]) -> void
+```
 
 Creates an achievement for the item.  
 The item will be locked until it is completed.  
@@ -249,7 +269,9 @@ The item will be locked until it is completed.
 <br><br>
 
 <a name="item:progress_achievement"></a>
-`item:progress_achievement([amount]) -> void`
+```lua
+item:progress_achievement([amount]) -> void
+```
 
 Adds progress towards an item achievement.  
 The item will be unlocked when the progress requirement is reached.  
