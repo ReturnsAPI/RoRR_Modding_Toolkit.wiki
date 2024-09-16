@@ -42,7 +42,7 @@ Net.TARGET = {
 Net.get_type() -> number
 ```
 
-Returns the corresponding `Net.TYPE` based on the current network status.
+Returns the corresponding [`Net.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#TYPE) based on the current network status.
 
 **Parameters:**  
 None
