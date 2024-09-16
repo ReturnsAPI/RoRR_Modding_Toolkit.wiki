@@ -174,7 +174,7 @@ Spawns and returns an item drop.
 | ------------- | -------- | --------------- |
 | `x`           | number   | The x spawn coordinate. |
 | `y`           | number   | The y spawn coordinate. |
-| `[target]`    | Instance | The target instance's position to move the item towards. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around spawn location. |
+| `[target]`    | Instance | The target instance's position to move the drop towards. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around spawn location. |
 
 <br><br>
 
@@ -183,7 +183,7 @@ Spawns and returns an item drop.
 item:add_callback(callback, func, [all_damage]) -> void
 ```
 
-Registers a callback for an item.  
+Registers a callback for the item.  
 Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks).
 
 **Parameters:**  
