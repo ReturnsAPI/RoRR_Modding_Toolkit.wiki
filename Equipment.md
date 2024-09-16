@@ -107,7 +107,7 @@ Returns an Equipment object from the given equipment ID.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `equipment_id` | string   | The equipment ID.    |
+| `equipment_id` | string  | The equipment ID. |
 
 <br><br>
 
@@ -115,68 +115,56 @@ Returns an Equipment object from the given equipment ID.
 
 ## Instance Methods
 
-<a name="item:create"></a>
+<a name="equipment:create"></a>
 ```lua
-item:create(x, y, [target]) -> Instance object
+equipment:create(x, y, [target]) -> Instance object
 ```
 
-Spawns and returns an item drop. 
+Spawns and returns an equipment drop. 
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `x`           | number   | The x spawn coordinate. |
 | `y`           | number   | The y spawn coordinate. |
-| `[target]`    | Instance | The target instance's position to move the item towards. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around spawn location. |
+| `[target]`    | Instance | The target instance's position to move the drop towards. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around spawn location. |
 
 <br><br>
 
-<a name="item:add_callback"></a>
+<a name="equipment:add_callback"></a>
 ```lua
-item:add_callback(callback, func, [all_damage]) -> void
+equipment:add_callback(callback, func, [all_damage]) -> void
 ```
 
-Registers a callback for an item.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks).
+Registers a callback for the equipment.  
+Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#callbacks).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `callback`    | string   | The type of callback to register (listed below). |
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
-| `[all_damage]` | function | Whether or not the callback should also be called by damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
 
 **Callbacks:**  
 You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
 | **Callback** |            **Arguments**           | **Description** |
 | ------------ | ---------------------------------- | --------------- |
-| "onPickup"   | `actor, stack_count`               | Called when a stack is added. <br>`stack_count` is the amount after pickup. |
-| "onRemove"   | `actor, stack_count`               | Called when a stack is removed. <br>`stack_count` is the amount before removal. |
-| "onStatRecalc" | `actor, stack_count`             | Called when this actor's stats are recalculated. <br>Use this for items that modify stats. |
-| "onPostStatRecalc" | `actor, stack_count`         | Called after `onStatRecalc` has been called for all items. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
-| "onBasicUse" | `actor, stack_count`               | Called whenever the primary skill is used. |
-| "onAttack"   | `actor, damager, stack_count`      | Called whenever an attack damager that can proc is created. |
-| "onPostAttack" | `actor, damager, stack_count`    | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
-| "onHit"      | `actor, victim, damager, stack_count` | Called whenever an attack damager that can proc hits a target. |
-| "onKill"     | `actor, victim, stack_count`       | Called when this actor kills a target. |
-| "onDamaged"  | `actor, damager, stack_count`      | Called when this actor takes damage. |
-| "onDamageBlocked" | `actor, damager, stack_count` | Called when this actor blocks damage. |
-| "onHeal"     | `actor, amount, stack_count`       | Called when this actor is healed.<br>`amount` is the raw heal value. |
-| "onShieldBreak" | `actor, stack_count`            | Called when this actor loses all their shield. |
-| "onInteract" | `actor, interactable, stack_count` | Called when this actor uses an interactable. |
-| "onEquipmentUse" | `actor, equipment, stack_count` | Called when this actor uses an equipment item. |
-| "onNewStage" | `actor, stack_count`           | Called upon entering a new stage. |
-| "onStep"     | `actor, stack_count`           | Called every frame. |
-| "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
+| "onPickup"   | `actor`                            | Called when the equipment is picked up. |
+| "onDrop"     | `actor, new`                       | Called when the equipment is dropped. <br>`new` is the Equipment object of the new equipment picked up. |
+| "onUse"      | `actor`                            | Called when this actor uses the equipment. |
+| "onStatRecalc" | `actor`                          | Called when this actor's stats are recalculated. <br>Use this for items that modify stats. |
+| "onPostStatRecalc" | `actor`                      | Called after `onStatRecalc` has been called for all items. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
+| "onStep"     | `actor`                            | Called every frame. |
+| "onDraw"     | `actor`                            | Called every frame (for drawing). |
 
 <br><br>
 
-<a name="item:set_sprite"></a>
+<a name="equipment:set_sprite"></a>
 ```lua
-item:set_sprite(sprite) -> void
+equipment:set_sprite(sprite) -> void
 ```
 
-Sets the sprite of an item and its log (if it exists).
+Sets the sprite of the equipment and its log (if it exists).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -185,55 +173,67 @@ Sets the sprite of an item and its log (if it exists).
 
 <br><br>
 
-<a name="item:set_tier"></a>
+<a name="equipment:set_loot_tags"></a>
 ```lua
-item:set_tier(tier) -> void
+equipment:set_loot_tags(...) -> void
 ```
 
-Sets the tier of an item and performs relevant actions:
-* Adds it to the corresponding loot pool (and removes it from its old one).
-* Positions the log at the end of the correct tier group when viewing in Logs and Unlockables (if applicable).
+Sets the loot tags of the equipment.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `tier`        | sprite   | The [tier](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TIER) to set it to.
+| `...`         | number(s) | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.LOOT_TAG) to add.
 
 <br><br>
 
-<a name="item:set_loot_tags"></a>
+<a name="equipment:set_cooldown"></a>
 ```lua
-item:set_loot_tags(...) -> void
+equipment:set_cooldown(cooldown) -> void
 ```
 
-Sets the loot tags of an item.
+Sets the cooldown of the equipment.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | sprite   | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.LOOT_TAG) to add.
+| `cooldown`    | number   | The cooldown to set (in seconds). |
 
 <br><br>
 
-<a name="item:is_unlocked"></a>
+<a name="equipment:set_passive"></a>
 ```lua
-item:is_unlocked() -> bool
+equipment:set_passive(bool) -> void
 ```
 
-Returns `true` if the item is unlocked, or has no unlock achievement.
+Sets whether or not the equipment can be activated.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `bool`        | bool     |  |
+
+<br><br>
+
+<a name="equipment:is_unlocked"></a>
+```lua
+equipment:is_unlocked() -> bool
+```
+
+Returns `true` if the equipment is unlocked, or has no unlock achievement.
 
 **Parameters:**  
 None
 
 <br><br>
 
-<a name="item:add_achievement"></a>
+<a name="equipment:add_achievement"></a>
 ```lua
-item:add_achievement([progress_req], [single_run]) -> void
+equipment:add_achievement([progress_req], [single_run]) -> void
 ```
 
-Creates an achievement for the item.  
-The item will be locked until it is completed.  
+Creates an achievement for the equipment.  
+The equipment will be locked until it is completed.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -243,13 +243,13 @@ The item will be locked until it is completed.
 
 <br><br>
 
-<a name="item:progress_achievement"></a>
+<a name="equipment:progress_achievement"></a>
 ```lua
-item:progress_achievement([amount]) -> void
+equipment:progress_achievement([amount]) -> void
 ```
 
-Adds progress towards an item achievement.  
-The item will be unlocked when the progress requirement is reached.  
+Adds progress towards the equipment's achievement.  
+The equipment will be unlocked when the progress requirement is reached.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -262,26 +262,13 @@ The item will be unlocked when the progress requirement is reached.
 
 ## Callbacks
 
-Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_callback).  
+Alternative to [`equipment:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#equipment:add_callback).  
 (`func` parameters can be found there)  
 
-`all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
-
-`item:onPickup(func)`  
-`item:onRemove(func)`  
-`item:onStatRecalc(func)`  
-`item:onPostStatRecalc(func)`  
-`item:onBasicUse(func)`  
-`item:onAttack(func, all_damage)`  
-`item:onPostAttack(func, all_damage)`  
-`item:onHit(func, all_damage)`  
-`item:onKill(func)`  
-`item:onDamaged(func)`  
-`item:onDamageBlocked(func)`  
-`item:onHeal(func)`  
-`item:onShieldBreak(func)`  
-`item:onInteract(func)`  
-`item:onEquipmentUse(func)`  
-`item:onNewStage(func)`  
-`item:onStep(func)`  
-`item:onDraw(func)`  
+`equipment:onPickup(func)`  
+`equipment:onDrop(func)`  
+`equipment:onUse(func)`  
+`equipment:onStatRecalc(func)`  
+`equipment:onPostStatRecalc(func)`  
+`equipment:onStep(func)`  
+`equipment:onDraw(func)`  
