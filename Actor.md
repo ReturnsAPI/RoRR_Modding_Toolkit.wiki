@@ -131,6 +131,41 @@ None
 
 <br><br>
 
+<a name="actor:recalculate_stats"></a>
+```lua
+actor:recalculate_stats() -> void
+```
+
+Forces a stat recalculation for the actor.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="actor:fire_bullet"></a>
+```lua
+actor:fire_bullet(x, y, range, direction, damage, pierce_multiplier, stun, color, hit_sprite, flags) -> damager
+```
+
+Creates and returns a bullet [damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `x`             | number | The x position of the origin. |
+| `y`             | number | The y position of the origin. |
+| `range`         | number | The range of the bullet (in pixels). |
+| `direction`     | number | The angle to fire the bullet in (in degrees). |
+| `damage`        | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
+| `[pierce_multiplier]` | number | Remaining damage is multiplied by this value per pierce. <br>Leave as `nil` for no piercing. |
+| `[stun]`        | number | The amount of stun to apply (in increments of 1.5 seconds). |
+| `[color]`       | number | The color of the damage number. <br>White by default. |
+| `[hit_sprite]`  | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `[flags]`       | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.DAMAGER) to apply to the damager. |
+
+<br><br>
+
 ---
 
 ## Callbacks
