@@ -210,7 +210,7 @@ Sets whether or not the equipment can be activated.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `bool`        | bool     |  |
+| `bool`        | bool     | `true` - Passive <br>`false` - Active |
 
 <br><br>
 
