@@ -106,7 +106,7 @@ Returns an Equipment object from the given equipment ID.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `equipment_id` | string  | The equipment ID. |
+| `equipment_id` | number  | The equipment ID. |
 
 <br><br>
 
