@@ -1,22 +1,22 @@
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#enums)
-  * [`Equipment.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#Equipment.ARRAY)
+  * [`Equipment.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#ARRAY)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#static-methods)
-  * [`Equipment.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#Equipment.new)
-  * [`Equipment.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#Equipment.find)
-  * [`Equipment.get_random`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#Equipment.get_random)
-  * [`Equipment.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#Equipment.wrap)
+  * [`Equipment.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#new)
+  * [`Equipment.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#find)
+  * [`Equipment.get_random`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#get_random)
+  * [`Equipment.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#wrap)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#instance-methods)
-  * [`equipment:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#equipment:create)
-  * [`equipment:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#equipment:add_callback)
-  * [`equipment:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#equipment:set_sprite)
-  * [`equipment:set_loot_tags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#equipment:set_loot_tags)
-  * [`equipment:set_cooldown`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#equipment:set_cooldown)
-  * [`equipment:set_passive`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#equipment:set_passive)
-  * [`equipment:is_unlocked`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#equipment:is_unlocked)
-  * [`equipment:add_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#equipment:add_achievement)
-  * [`equipment:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#equipment:progress_achievement)
+  * [`equipment:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#create)
+  * [`equipment:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#add_callback)
+  * [`equipment:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#set_sprite)
+  * [`equipment:set_loot_tags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#set_loot_tags)
+  * [`equipment:set_cooldown`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#set_cooldown)
+  * [`equipment:set_passive`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#set_passive)
+  * [`equipment:is_unlocked`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#is_unlocked)
+  * [`equipment:add_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#add_achievement)
+  * [`equipment:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#progress_achievement)
   * `equipment:toggle_loot` (not re-implemented yet)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#callbacks)
@@ -27,7 +27,7 @@
 
 ## Enums
 
-<a name="Equipment.ARRAY"></a>
+<a name="ARRAY"></a>
 ```lua
 Equipment.ARRAY = {
     namespace           = 0,
@@ -53,7 +53,7 @@ Equipment.ARRAY = {
 
 ## Static Methods
 
-<a name="Equipment.new"></a>
+<a name="new"></a>
 ```lua
 Equipment.new(namespace, identifier) -> Equipment object
 ```
@@ -69,7 +69,7 @@ Returns the Equipment object, or `nil` if the equipment already exists.
 
 <br><br>
 
-<a name="Equipment.find"></a>
+<a name="find"></a>
 ```lua
 Equipment.find(namespace, [identifier]) -> Equipment object
 ```
@@ -84,7 +84,7 @@ Returns an Equipment object of the equipment to search for.
 
 <br><br>
 
-<a name="Equipment.get_random"></a>
+<a name="get_random"></a>
 ```lua
 Equipment.get_random() -> Equipment object
 ```
@@ -96,7 +96,7 @@ None
 
 <br><br>
 
-<a name="Equipment.wrap"></a>
+<a name="wrap"></a>
 ```lua
 Equipment.wrap(equipment_id) -> Equipment object
 ```
@@ -114,7 +114,7 @@ Returns an Equipment object from the given equipment ID.
 
 ## Instance Methods
 
-<a name="equipment:create"></a>
+<a name="create"></a>
 ```lua
 equipment:create(x, y, [target]) -> Instance object
 ```
@@ -130,7 +130,7 @@ Spawns and returns an equipment drop.
 
 <br><br>
 
-<a name="equipment:add_callback"></a>
+<a name="add_callback"></a>
 ```lua
 equipment:add_callback(callback, func, [all_damage]) -> void
 ```
@@ -157,7 +157,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 
 <br><br>
 
-<a name="equipment:set_sprite"></a>
+<a name="set_sprite"></a>
 ```lua
 equipment:set_sprite(sprite) -> void
 ```
@@ -171,7 +171,7 @@ Sets the sprite of the equipment and its log (if it exists).
 
 <br><br>
 
-<a name="equipment:set_loot_tags"></a>
+<a name="set_loot_tags"></a>
 ```lua
 equipment:set_loot_tags(...) -> void
 ```
@@ -185,7 +185,7 @@ Sets the loot tags of the equipment.
 
 <br><br>
 
-<a name="equipment:set_cooldown"></a>
+<a name="set_cooldown"></a>
 ```lua
 equipment:set_cooldown(cooldown) -> void
 ```
@@ -199,7 +199,7 @@ Sets the cooldown of the equipment.
 
 <br><br>
 
-<a name="equipment:set_passive"></a>
+<a name="set_passive"></a>
 ```lua
 equipment:set_passive(bool) -> void
 ```
@@ -213,7 +213,7 @@ Sets whether or not the equipment can be activated.
 
 <br><br>
 
-<a name="equipment:is_unlocked"></a>
+<a name="is_unlocked"></a>
 ```lua
 equipment:is_unlocked() -> bool
 ```
@@ -225,7 +225,7 @@ None
 
 <br><br>
 
-<a name="equipment:add_achievement"></a>
+<a name="add_achievement"></a>
 ```lua
 equipment:add_achievement([progress_req], [single_run]) -> void
 ```
@@ -241,7 +241,7 @@ The equipment will be locked until it is completed.
 
 <br><br>
 
-<a name="equipment:progress_achievement"></a>
+<a name="progress_achievement"></a>
 ```lua
 equipment:progress_achievement([amount]) -> void
 ```
