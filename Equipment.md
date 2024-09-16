@@ -145,7 +145,6 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
 
 **Callbacks:**  
-You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
 | **Callback** |            **Arguments**           | **Description** |
 | ------------ | ---------------------------------- | --------------- |
 | "onPickup"   | `actor`                            | Called when the equipment is picked up. |
