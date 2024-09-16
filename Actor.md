@@ -12,6 +12,7 @@
   * [`actor:fire_bullet`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:fire_bullet)
   * [`actor:fire_explosion`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:fire_explosion)
   * [`actor:take_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:take_damage)
+  * [`actor:kill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:kill)
   * [`actor:heal`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:heal)
   * [`actor:add_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:add_barrier)
   * [`actor:set_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:set_barrier)
@@ -19,7 +20,6 @@
   * [`actor:set_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:set_immune)
   * [`actor:remove_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:remove_immune)
   * [`actor:apply_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:apply_stun)
-  * [`actor:kill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:kill)
   * [`actor:item_give`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:item_give)
   * [`actor:item_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:item_remove)
   * [`actor:item_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:item_stack_count)
@@ -210,6 +210,18 @@ By default, the damager cannot proc, cannot land critical hits, and prevents stu
 
 <br><br>
 
+<a name="actor:kill"></a>
+```lua
+actor:kill() -> void
+```
+
+Kills the actor.
+
+**Parameters:**  
+None
+
+<br><br>
+
 <a name="actor:heal"></a>
 ```lua
 actor:heal(amount) -> void
@@ -304,18 +316,6 @@ Inflicts stun ("knockback") on the actor.
 | `kind`        | number   | The [`kind`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_KIND) of stun to apply. |
 | `direction` | number | The [knockback direction](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_DIR) of the stun. |
 | `duration` | number | The duration of the stun (in seconds). |
-
-<br><br>
-
-<a name="actor:kill"></a>
-```lua
-actor:kill() -> void
-```
-
-Kills the actor.
-
-**Parameters:**  
-None
 
 <br><br>
 
