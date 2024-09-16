@@ -1,5 +1,3 @@
-wip
-
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#enums)
   * [`Equipment.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#Equipment.ARRAY)
 
