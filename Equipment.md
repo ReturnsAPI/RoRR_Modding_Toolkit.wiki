@@ -19,7 +19,7 @@
   * [`equipment:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#equipment:progress_achievement)
   * `equipment:toggle_loot` (not re-implemented yet)
 
-* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks)
+* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#callbacks)
 
 <br><br>
 
