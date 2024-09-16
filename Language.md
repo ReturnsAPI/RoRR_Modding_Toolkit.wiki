@@ -1,4 +1,4 @@
-You can create a folder called `"languages"` containing language json files (e.g., `english.json`), and they will automatically be loaded in with the base language file.
+You can create a folder called `languages` containing language json files (e.g., `english.json`), and they will automatically be loaded in with the base language file.
 
 Example:
 ```json
