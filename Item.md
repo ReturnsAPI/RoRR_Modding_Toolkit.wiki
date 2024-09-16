@@ -223,7 +223,7 @@ You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/Ro
 item:set_sprite(sprite) -> void
 ```
 
-Sets the sprite of an item and its log (if it exists).
+Sets the sprite of the item and its log (if it exists).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -237,7 +237,7 @@ Sets the sprite of an item and its log (if it exists).
 item:set_tier(tier) -> void
 ```
 
-Sets the tier of an item and performs relevant actions:
+Sets the tier of the item and performs relevant actions:
 * Adds it to the corresponding loot pool (and removes it from its old one).
 * Positions the log at the end of the correct tier group when viewing in Logs and Unlockables (if applicable).
 
@@ -253,7 +253,7 @@ Sets the tier of an item and performs relevant actions:
 item:set_loot_tags(...) -> void
 ```
 
-Sets the loot tags of an item.
+Sets the loot tags of the item.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -295,7 +295,7 @@ The item will be locked until it is completed.
 item:progress_achievement([amount]) -> void
 ```
 
-Adds progress towards an item achievement.  
+Adds progress towards the item's achievement.  
 The item will be unlocked when the progress requirement is reached.  
 
 **Parameters:**  
