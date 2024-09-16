@@ -180,6 +180,7 @@ You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/Ro
 | "onShieldBreak" | `actor, stack_count`            | Called when this actor loses all their shield. |
 | "onInteract" | `actor, interactable, stack_count` | Called when this actor uses an interactable. |
 | "onEquipmentUse" | `actor, equipment, stack_count` | Called when this actor uses an equipment item. |
+| "onNewStage" | `actor, stack_count`           | Called upon entering a new stage. |
 | "onStep"     | `actor, stack_count`           | Called every frame. |
 | "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
 
@@ -282,5 +283,6 @@ Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoR
 `item:onShieldBreak(func)`  
 `item:onInteract(func)`  
 `item:onEquipmentUse(func)`  
+`item:onNewStage(func)`  
 `item:onStep(func)`  
 `item:onDraw(func)`  
