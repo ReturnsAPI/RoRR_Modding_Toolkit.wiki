@@ -1,28 +1,22 @@
 wip
 
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#enums)
-  * [`Object.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.ARRAY)
+* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#enums)
+  * [`Object.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#ARRAY)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
-  * [`Item.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.new)
-  * [`Item.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.find)
-  * `Item.find_all` (not implemented yet)
-  * `Item.find_rarity` (not re-implemented yet)
-  * [`Item.get_random`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.get_random)
-  * [`Item.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.wrap)
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#static-methods)
+  * [`Object.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#new)
+  * [`Object.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#find)
+  * [`Object.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
-  * [`item:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:create)
-  * [`item:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_callback)
-  * [`item:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:set_sprite)
-  * [`item:set_tier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:set_tier)
-  * [`item:set_loot_tags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:set_loot_tags)
-  * [`item:is_unlocked`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:is_unlocked)
-  * [`item:add_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_achievement)
-  * [`item:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:progress_achievement)
-  * `item:toggle_loot` (not re-implemented yet)
+* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#instance-methods)
+  * [`object:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#create)
+  * [`object:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#add_callback)
+  * [`object:get_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#get_sprite)
+  * [`object:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#set_sprite)
+  * [`object:get_depth`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#get_depth)
+  * [`object:set_depth`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#set_depth)
 
-* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks)
+* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#callbacks)
 
 <br><br>
 
@@ -101,68 +95,63 @@ Returns an Object object from the given object ID.
 
 ## Instance Methods
 
-<a name="item:create"></a>
+<a name="create"></a>
 ```lua
-item:create(x, y, [target]) -> Instance object
+object:create(x, y) -> Instance object
 ```
 
-Spawns and returns an item drop. 
+Spawns and returns an instance of the object. 
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `x`           | number   | The x spawn coordinate. |
 | `y`           | number   | The y spawn coordinate. |
-| `[target]`    | Instance | The target instance's position to move the drop towards. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around spawn location. |
 
 <br><br>
 
-<a name="item:add_callback"></a>
+<a name="add_callback"></a>
 ```lua
-item:add_callback(callback, func, [all_damage]) -> void
+object:add_callback(callback, func) -> void
 ```
 
-Registers a callback for the item.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks).
+Registers a callback for the **custom** object.  
+Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#callbacks).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `callback`    | string   | The type of callback to register (listed below). |
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
-| `[all_damage]` | function | Whether or not the callback should also be called by damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
 
 **Callbacks:**  
-You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
-| **Callback** |            **Arguments**           | **Description** |
-| ------------ | ---------------------------------- | --------------- |
-| "onPickup"   | `actor, stack_count`               | Called when a stack is added. <br>`stack_count` is the amount after pickup. |
-| "onRemove"   | `actor, stack_count`               | Called when a stack is removed. <br>`stack_count` is the amount before removal. |
-| "onStatRecalc" | `actor, stack_count`             | Called when this actor's stats are recalculated. <br>Use this for items that modify stats. |
-| "onPostStatRecalc" | `actor, stack_count`         | Called after `onStatRecalc` has been called for all items. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
-| "onBasicUse" | `actor, stack_count`               | Called whenever the primary skill is used. |
-| "onAttack"   | `actor, damager, stack_count`      | Called whenever an attack damager that can proc is created. |
-| "onPostAttack" | `actor, damager, stack_count`    | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
-| "onHit"      | `actor, victim, damager, stack_count` | Called whenever an attack damager that can proc hits a target. |
-| "onKill"     | `actor, victim, stack_count`       | Called when this actor kills a target. |
-| "onDamaged"  | `actor, damager, stack_count`      | Called when this actor takes damage. |
-| "onDamageBlocked" | `actor, damager, stack_count` | Called when this actor blocks damage. |
-| "onHeal"     | `actor, amount, stack_count`       | Called when this actor is healed.<br>`amount` is the raw heal value. |
-| "onShieldBreak" | `actor, stack_count`            | Called when this actor loses all their shield. |
-| "onInteract" | `actor, interactable, stack_count` | Called when this actor uses an interactable. |
-| "onEquipmentUse" | `actor, equipment, stack_count` | Called when this actor uses an equipment item. |
-| "onNewStage" | `actor, stack_count`           | Called upon entering a new stage. |
-| "onStep"     | `actor, stack_count`           | Called every frame. |
-| "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
+| **Callback** | **Arguments** | **Description** |
+| ------------ | ------------- | --------------- |
+| "onCreate"   | `inst`        | Called after the instance is created. |
+| "onDestroy"  | `inst`        | Called before the instance is destroyed. |
+| "onStep"     | `inst`        | Called every frame. |
+| "onDraw"     | `inst`        | Called every frame (for drawing). |
 
 <br><br>
 
-<a name="item:set_sprite"></a>
+<a name="get_sprite"></a>
 ```lua
-item:set_sprite(sprite) -> void
+object:get_sprite(sprite) -> sprite
 ```
 
-Sets the sprite of the item and its log (if it exists).
+Returns the sprite of the object.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="set_sprite"></a>
+```lua
+object:set_sprite(sprite) -> void
+```
+
+Sets the sprite of the object.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -171,76 +160,30 @@ Sets the sprite of the item and its log (if it exists).
 
 <br><br>
 
-<a name="item:set_tier"></a>
+<a name="get_depth"></a>
 ```lua
-item:set_tier(tier) -> void
+object:get_depth() -> number
 ```
 
-Sets the tier of the item and performs relevant actions:
-* Adds it to the corresponding loot pool (and removes it from its old one).
-* Positions the log at the end of the correct tier group when viewing in Logs and Unlockables (if applicable).
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `tier`        | number   | The [tier](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TIER) to set it to.
-
-<br><br>
-
-<a name="item:set_loot_tags"></a>
-```lua
-item:set_loot_tags(...) -> void
-```
-
-Sets the loot tags of the item.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `...`         | number(s) | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.LOOT_TAG) to add.
-
-<br><br>
-
-<a name="item:is_unlocked"></a>
-```lua
-item:is_unlocked() -> bool
-```
-
-Returns `true` if the item is unlocked, or has no unlock achievement.
+Returns the depth of the object.  
+RoRR seems to use a separate object depth system than the GameMaker one.  
 
 **Parameters:**  
 None
 
 <br><br>
 
-<a name="item:add_achievement"></a>
+<a name="set_depth"></a>
 ```lua
-item:add_achievement([progress_req], [single_run]) -> void
+object:set_depth(depth) -> void
 ```
 
-Creates an achievement for the item.  
-The item will be locked until it is completed.  
+Sets the depth of the object.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `[progress_req]` | number | The amount of progress required to gain the achievement. <br>`1` by default. |
-| `[single_run]` | bool | If `true`, progress will reset on a new run. <br>`false` by default. |
-
-<br><br>
-
-<a name="item:progress_achievement"></a>
-```lua
-item:progress_achievement([amount]) -> void
-```
-
-Adds progress towards the item's achievement.  
-The item will be unlocked when the progress requirement is reached.  
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `[amount]`    | number | The amount of progress to add. <br>`1` by default. |
+| `depth`       | number   | The depth to set. |
 
 <br><br>
 
@@ -248,26 +191,10 @@ The item will be unlocked when the progress requirement is reached.
 
 ## Callbacks
 
-Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_callback).  
-(`func` parameters can be found there)  
+Alternative to [`object:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#add_callback).  
+(`func` parameters can be found there)    
 
-`all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
-
-`item:onPickup(func)`  
-`item:onRemove(func)`  
-`item:onStatRecalc(func)`  
-`item:onPostStatRecalc(func)`  
-`item:onBasicUse(func)`  
-`item:onAttack(func, all_damage)`  
-`item:onPostAttack(func, all_damage)`  
-`item:onHit(func, all_damage)`  
-`item:onKill(func)`  
-`item:onDamaged(func)`  
-`item:onDamageBlocked(func)`  
-`item:onHeal(func)`  
-`item:onShieldBreak(func)`  
-`item:onInteract(func)`  
-`item:onEquipmentUse(func)`  
-`item:onNewStage(func)`  
-`item:onStep(func)`  
-`item:onDraw(func)`  
+`object:onCreate(func)`  
+`object:onDestroy(func)`  
+`object:onStep(func)`  
+`object:onDraw(func)`  
