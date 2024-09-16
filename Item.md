@@ -1,26 +1,26 @@
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#enums)
-  * [`Item.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.ARRAY)
-  * [`Item.TIER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TIER)
-  * [`Item.LOOT_TAG`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.LOOT_TAG)
-  * [`Item.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TYPE)
+  * [`Item.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#ARRAY)
+  * [`Item.TIER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER)
+  * [`Item.LOOT_TAG`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG)
+  * [`Item.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TYPE)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
-  * [`Item.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.new)
-  * [`Item.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.find)
+  * [`Item.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#new)
+  * [`Item.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#find)
   * `Item.find_all` (not implemented yet)
   * `Item.find_rarity` (not re-implemented yet)
-  * [`Item.get_random`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.get_random)
-  * [`Item.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.wrap)
+  * [`Item.get_random`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#get_random)
+  * [`Item.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#wrap)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
-  * [`item:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:create)
-  * [`item:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_callback)
-  * [`item:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:set_sprite)
-  * [`item:set_tier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:set_tier)
-  * [`item:set_loot_tags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:set_loot_tags)
-  * [`item:is_unlocked`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:is_unlocked)
-  * [`item:add_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_achievement)
-  * [`item:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:progress_achievement)
+  * [`item:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#create)
+  * [`item:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#add_callback)
+  * [`item:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#set_sprite)
+  * [`item:set_tier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#set_tier)
+  * [`item:set_loot_tags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#set_loot_tags)
+  * [`item:is_unlocked`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#is_unlocked)
+  * [`item:add_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#add_achievement)
+  * [`item:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#progress_achievement)
   * `item:toggle_loot` (not re-implemented yet)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks)
@@ -140,7 +140,7 @@ There are no weightings between multiple tiers.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | number   | A variable amount of [tiers](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TIER). <br>If unspecified, picks from all items. |
+| `...`         | number   | A variable amount of [tiers](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER). <br>If unspecified, picks from all items. |
 
 <br><br>
 
@@ -244,7 +244,7 @@ Sets the tier of the item and performs relevant actions:
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `tier`        | number   | The [tier](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TIER) to set it to.
+| `tier`        | number   | The [tier](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER) to set it to.
 
 <br><br>
 
@@ -258,7 +258,7 @@ Sets the loot tags of the item.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | number(s) | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.LOOT_TAG) to add.
+| `...`         | number(s) | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG) to add.
 
 <br><br>
 
@@ -309,7 +309,7 @@ The item will be unlocked when the progress requirement is reached.
 
 ## Callbacks
 
-Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#item:add_callback).  
+Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#add_callback).  
 (`func` parameters can be found there)  
 
 `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
