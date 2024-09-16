@@ -154,7 +154,7 @@ Returns an Item object from the given item ID.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `item_id`     | string   | The item ID.    |
+| `item_id`     | number   | The item ID.    |
 
 <br><br>
 
