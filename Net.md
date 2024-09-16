@@ -13,6 +13,7 @@
 
 ## Enums
 
+<a name="TYPE"></a>
 ```lua
 Net.TYPE = {
     single      = 0,
@@ -21,6 +22,7 @@ Net.TYPE = {
 }
 ```
 
+<a name="TARGET"></a>
 ```lua
 Net.TARGET = {
     all         = 0,
@@ -31,9 +33,14 @@ Net.TARGET = {
 
 <br><br>
 
-## Functions
+---
 
-`Net.get_type() -> number`
+## Static Methods
+
+<a name="get_type"></a>
+```lua
+Net.get_type() -> number
+```
 
 Returns the corresponding `Net.TYPE` based on the current network status.
 
@@ -42,27 +49,33 @@ None
 
 <br><br>
 
-`Net.register(func_id, func, [replace]) -> void`
+<a name="register"></a>
+```lua
+Net.register(func_id, func, [replace]) -> void
+```
 
 Registers a function under a provided identifier.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| func_id       | string   | The identifier to register under. |
-| func          | function | The function to register. |
-| [replace]     | bool     | Whether to replace an existing function with the same identifier. <br>`false` by default. |
+| `func_id`     | string   | The identifier to register under. |
+| `func`        | function | The function to register. |
+| `[replace]`   | bool     | Whether to replace an existing function with the same identifier. <br>`false` by default. |
 
 <br><br>
 
-`Net.send(func_id, target, player_name, ...) -> void`
+<a name="send"></a>
+```lua
+`Net.send(func_id, target, player_name, ...) -> void
+```
 
 Sends a signal to other players to call a function with the given arguments.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| func_id       | string   | The registered function to call. |
-| target        | number   | The `Net.TARGET` for the signal. <br>`all` by default. |
-| player_name   | string   | The name of the player to include/exclude. <br>Provide `nil` if target is `all`. |
-| ...           | bool, number, string, table | A variable amount of arguments to send. <br>These will be passed into the function when called. |
+| `func_id`     | string   | The registered function to call. |
+| `target`      | number   | The `Net.TARGET` for the signal. <br>`all` by default. |
+| `player_name` | string   | The name of the player to include/exclude. <br>Provide `nil` if target is `all`. |
+| `...`         | bool, number, string, table | A variable amount of arguments to send. <br>These will be passed into the function when called. |
