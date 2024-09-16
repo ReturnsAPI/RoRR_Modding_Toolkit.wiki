@@ -213,7 +213,9 @@ By default, the damager cannot proc, cannot land critical hits, and prevents stu
 <br><br>
 
 <a name="actor:heal"></a>
-`actor:heal(amount) -> void`
+```lua
+actor:heal(amount) -> void
+```
 
 Heals the actor.
 
@@ -225,7 +227,9 @@ Heals the actor.
 <br><br>
 
 <a name="actor:add_barrier"></a>
-`actor:add_barrier(amount) -> void`
+```lua
+actor:add_barrier(amount) -> void
+```
 
 Adds to the actor's barrier.
 
@@ -237,7 +241,7 @@ Adds to the actor's barrier.
 <br><br>
 
 <a name="actor:set_barrier"></a>
-`actor:set_barrier(amount) -> void`
+```luaactor:set_barrier(amount) -> void`
 
 Sets the actor's barrier.
 
