@@ -5,5 +5,5 @@ You can also set wrapped values to a variable directly, and they will automatica
 This also applies to wrapped GameMaker Arrays and DS Lists.
 
 Each RMT object also has two immutable values:  
-`value` - Holds the original value that is being wrapped.
-`RMT_object` - The type of this wrapper (string) (e.g., `Instance`, `Actor`, etc.)
+`value` - Holds the original value that is being wrapped.  
+`RMT_object` - The type of this wrapper (string) (e.g., `Instance`, `Actor`, etc.)  
