@@ -1,6 +1,7 @@
 Contains references to the global class arrays.  
 
-Each reference is wrapped as an Array object, so you can get/set to them using lua syntax (e.g., `Class.ITEM[3].sprite_id = new_sprite`.
+Each reference is wrapped as an Array object, so you can get/set to them using lua syntax  
+(e.g., `Class.ITEM[3].sprite_id = new_sprite`).
 
 ```lua
 Class.ACHIEVEMENT
