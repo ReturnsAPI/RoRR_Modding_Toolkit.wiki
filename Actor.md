@@ -9,7 +9,26 @@ wip
   * `Actor.add_callback`
 
 * **Instance Methods**
-  *
+  * `actor:is_grounded`
+  * `actor:recalculate_stats`
+  * `actor:fire_bullet`
+  * `actor:fire_explosion`
+  * `actor:take_damage`
+  * `actor:heal`
+  * `actor:add_barrier`
+  * `actor:set_barrier`
+  * `actor:is_immune`
+  * `actor:set_immune`
+  * `actor:remove_immune`
+  * `actor:apply_knockback`
+  * `actor:kill`
+  * `actor:item_give`
+  * `actor:item_remove`
+  * `actor:item_stack_count`
+  * `actor:buff_apply`
+  * `actor:buff_remove`
+  * `actor:buff_stack_count`
+  * `actor:get_skill`
 
 * **Callbacks**
 
