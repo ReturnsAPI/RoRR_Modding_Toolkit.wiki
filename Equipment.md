@@ -56,11 +56,11 @@ Equipment.ARRAY = {
 
 <a name="Equipment.new"></a>
 ```lua
-Equipment.new(namespace, identifier) -> Equipment wrapper
+Equipment.new(namespace, identifier) -> Equipment object
 ```
 
 Creates a new equipment with the given namespace and identifier if it does not already exist.  
-Returns the Equipment wrapper, or `nil` if the equipment already exists.  
+Returns the Equipment object, or `nil` if the equipment already exists.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -72,10 +72,10 @@ Returns the Equipment wrapper, or `nil` if the equipment already exists.
 
 <a name="Equipment.find"></a>
 ```lua
-Equipment.find(namespace, [identifier]) -> Equipment wrapper
+Equipment.find(namespace, [identifier]) -> Equipment object
 ```
 
-Returns an Equipment wrapper of the equipment to search for.
+Returns an Equipment object of the equipment to search for.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -87,10 +87,10 @@ Returns an Equipment wrapper of the equipment to search for.
 
 <a name="Equipment.get_random"></a>
 ```lua
-Equipment.get_random() -> Equipment wrapper
+Equipment.get_random() -> Equipment object
 ```
 
-Returns a random Equipment wrapper.  
+Returns a random Equipment object.  
 
 **Parameters:**  
 None
@@ -99,10 +99,10 @@ None
 
 <a name="Equipment.wrap"></a>
 ```lua
-Equipment.wrap(equipment_id) -> Equipment wrapper
+Equipment.wrap(equipment_id) -> Equipment object
 ```
 
-Returns an Equipment wrapper from the given equipment ID.
+Returns an Equipment object from the given equipment ID.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -117,7 +117,7 @@ Returns an Equipment wrapper from the given equipment ID.
 
 <a name="item:create"></a>
 ```lua
-item:create(x, y, [target]) -> Instance wrapper
+item:create(x, y, [target]) -> Instance object
 ```
 
 Spawns and returns an item drop. 
