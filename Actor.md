@@ -5,10 +5,10 @@ wip
   * [`Actor.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.KNOCKBACK_DIR)
   * [`Actor.DAMAGER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.DAMAGER)
 
-* **Static Methods**
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#static-methods)
   * `Actor.add_callback`
 
-* **Instance Methods**
+* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#instance-methods)
   * `actor:is_grounded`
   * `actor:recalculate_stats`
   * `actor:fire_bullet`
@@ -30,7 +30,7 @@ wip
   * `actor:buff_stack_count`
   * `actor:get_skill`
 
-* **Callbacks**
+* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks)
 
 <br><br>
 
