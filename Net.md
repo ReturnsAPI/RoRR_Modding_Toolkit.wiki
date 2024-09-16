@@ -1,3 +1,16 @@
+* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#enums)
+  * [`Net.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#TYPE)
+  * [`Net.TARGET`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#TARGET)
+
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#static-methods)
+  * [`Net.get_type`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#get_type)
+  * [`Net.register`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#register)
+  * [`Net.send`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#send)
+
+<br><br>
+
+---
+
 ## Enums
 
 ```lua
