@@ -67,7 +67,7 @@ Registers a function under a provided identifier.
 
 <a name="send"></a>
 ```lua
-`Net.send(func_id, target, player_name, ...) -> void
+Net.send(func_id, target, player_name, ...) -> void
 ```
 
 Sends a signal to other players to call a function with the given arguments.
