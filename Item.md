@@ -91,6 +91,8 @@ Item.TYPE = {
 
 <br><br>
 
+---
+
 ## Static Methods
 
 <a name="Item.new"></a>
@@ -153,6 +155,8 @@ Returns an Item wrapper from the given item ID.
 | `item_id`     | string   | The item ID.    |
 
 <br><br>
+
+---
 
 ## Instance Methods
 
@@ -298,6 +302,8 @@ The item will be unlocked when the progress requirement is reached.
 | `[amount]`    | number | The amount of progress to add. <br>`1` by default. |
 
 <br><br>
+
+---
 
 ## Callbacks
 
