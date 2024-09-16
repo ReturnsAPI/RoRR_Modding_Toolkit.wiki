@@ -97,7 +97,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | ------------- | -------- | --------------- |
 | `callback`    | string   | The type of callback to register (listed below). |
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
-| `skill`       | number or Skill wrapper | The skill to register for. <br>Used by the onSkillUse callback. |
+| `skill`       | number or Skill object | The skill to register for. <br>Used by the onSkillUse callback. |
 | `[all_damage]` | function | Whether or not the callback should also be called by damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
 
 **Callbacks:**  
@@ -212,7 +212,7 @@ By default, the damager cannot proc, cannot land critical hits, and prevents stu
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. <br>Raw damage instead if the `Actor.DAMAGER.raw_damage` flag is active. |
-| `[source]`    | CInstance or Instance wrapper | The source of the damage. <br>If `nil`, `source` will be the actor itself. |
+| `[source]`    | CInstance or Instance object | The source of the damage. <br>If `nil`, `source` will be the actor itself. |
 | `[color]`     | number | The color of the damage number. <br>White by default. |
 | `[stun]`      | number | The amount of stun to apply (in increments of 1.5 seconds). <br>Setting this value will automatically enable the flag `Actor.DAMAGER.allow_stun`. |
 | `[kb_direction]` | number | The [knockback direction](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_DIR) of the stun. <br>Leave as `nil` if no stun. |
@@ -340,7 +340,7 @@ Gives stacks of the specified item to the actor.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `item`        | number or Item wrapper | The item to give. |
+| `item`        | number or Item object | The item to give. |
 | `[count]`     | number   | The amount of stacks to give. <br>`1` by default. |
 | `[temp]`      | bool     | If `true`, temporary items will be given instead. <br>`false` by default. |
 
@@ -356,7 +356,7 @@ Removes stacks of the specified item from the actor.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `item`        | number or Item wrapper | The item to remove. |
+| `item`        | number or Item object | The item to remove. |
 | `[count]`     | number   | The amount of stacks to remove. <br>`1` by default. |
 | `[temp]`      | bool     | If `true`, temporary items will be removed instead. <br>`false` by default. |
 
@@ -372,7 +372,7 @@ Returns the number of stacks of the specified item the actor has.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `item`        | number or Item wrapper | The item to check. |
+| `item`        | number or Item object | The item to check. |
 | `[item_type]` | number   | The [type](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TYPE) of item to check. <br>If `nil`, returns the total sum of real and temporary stacks. |
 
 <br><br>
@@ -387,7 +387,7 @@ Applies stacks of the specified buff on the actor.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `buff`        | number or Buff wrapper | The buff to apply. |
+| `buff`        | number or Buff object | The buff to apply. |
 | `duration`    | number   | The duration of the buff (in frames). |
 | `[count]`     | number   | The amount of stacks to apply. <br>`1` by default. |
 
@@ -403,7 +403,7 @@ Removes stacks of the specified buff from the actor.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `buff`        | number or Buff wrapper | The buff to remove. |
+| `buff`        | number or Buff object | The buff to remove. |
 | `[count]`     | number   | The amount of stacks to remove. <br>`1` by default. |
 
 <br><br>
@@ -418,16 +418,16 @@ Returns the number of stacks of the specified buff the actor has.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `buff`        | number or Buff wrapper | The buff to check. |
+| `buff`        | number or Buff object | The buff to check. |
 
 <br><br>
 
 <a name="actor:"></a>
 ```lua
-actor:get_skill(slot) -> Skill wrapper
+actor:get_skill(slot) -> Skill object
 ```
 
-Returns the Skill wrapper of the currently active skill in the specified slot.
+Returns the Skill object of the currently active skill in the specified slot.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
