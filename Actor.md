@@ -1,34 +1,34 @@
 wip
 
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#enums)
-  * [`Actor.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.KNOCKBACK_KIND)
-  * [`Actor.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.KNOCKBACK_DIR)
-  * [`Actor.DAMAGER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.DAMAGER)
+  * [`Actor.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_KIND)
+  * [`Actor.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_DIR)
+  * [`Actor.DAMAGER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.DAMAGER)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#static-methods)
-  * `Actor.add_callback`
+  * [`Actor.add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.add_callback)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#instance-methods)
-  * `actor:is_grounded`
-  * `actor:recalculate_stats`
-  * `actor:fire_bullet`
-  * `actor:fire_explosion`
-  * `actor:take_damage`
-  * `actor:heal`
-  * `actor:add_barrier`
-  * `actor:set_barrier`
-  * `actor:is_immune`
-  * `actor:set_immune`
-  * `actor:remove_immune`
-  * `actor:apply_knockback`
-  * `actor:kill`
-  * `actor:item_give`
-  * `actor:item_remove`
-  * `actor:item_stack_count`
-  * `actor:buff_apply`
-  * `actor:buff_remove`
-  * `actor:buff_stack_count`
-  * `actor:get_skill`
+  * [`actor:is_grounded`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:is_grounded)
+  * [`actor:recalculate_stats`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:recalculate_stats)
+  * [`actor:fire_bullet`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:fire_bullet)
+  * [`actor:fire_explosion`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:fire_explosion)
+  * [`actor:take_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:take_damage)
+  * [`actor:heal`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:heal)
+  * [`actor:add_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:add_barrier)
+  * [`actor:set_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:set_barrier)
+  * [`actor:is_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:is_immune)
+  * [`actor:set_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:set_immune)
+  * [`actor:remove_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:remove_immune)
+  * [`actor:apply_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:apply_stun)
+  * [`actor:kill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:kill)
+  * [`actor:item_give`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:item_give)
+  * [`actor:item_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:item_remove)
+  * [`actor:item_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:item_stack_count)
+  * [`actor:buff_apply`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:buff_apply)
+  * [`actor:buff_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:buff_remove)
+  * [`actor:buff_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:buff_stack_count)
+  * [`actor:get_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:get_skill)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks)
 
