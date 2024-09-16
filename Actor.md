@@ -67,6 +67,16 @@ Actor.DAMAGER = {
 }
 ```
 
+<a name="Actor.SKILL"></a>
+```lua
+Actor.SKILL = {
+    primary     = 0,
+    secondary   = 1,
+    utility     = 2,
+    special     = 3
+}
+```
+
 <br><br>
 
 ---
@@ -421,7 +431,7 @@ Returns the Skill wrapper of the currently active skill in the specified slot.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| slot          | number   | The [skill slot](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#Skill.SLOT) to check. |
+| slot          | number   | The [skill slot](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.SKILL) to check. |
 
 <br><br>
 
