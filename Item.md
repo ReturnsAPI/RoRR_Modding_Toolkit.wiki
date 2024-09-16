@@ -31,7 +31,7 @@
 
 ## Enums
 
-<a name="Item.ARRAY"></a>
+<a name="ARRAY"></a>
 ```lua
 Item.ARRAY = {
     namespace       = 0,
@@ -53,7 +53,7 @@ Item.ARRAY = {
 }
 ```
 
-<a name="Item.TIER"></a>
+<a name="TIER"></a>
 ```lua
 Item.TIER = {
     common      = 0,
@@ -67,7 +67,7 @@ Item.TIER = {
 }
 ```
 
-<a name="Item.LOOT_TAG"></a>
+<a name="LOOT_TAG"></a>
 ```lua
 Item.LOOT_TAG = {
     category_damage                 = 1 << 0,
@@ -82,7 +82,7 @@ Item.LOOT_TAG = {
 }
 ```
 
-<a name="Item.TYPE"></a>
+<a name="TYPE"></a>
 ```lua
 Item.TYPE = {
     all         = 0,
@@ -97,7 +97,7 @@ Item.TYPE = {
 
 ## Static Methods
 
-<a name="Item.new"></a>
+<a name="new"></a>
 ```lua
 Item.new(namespace, identifier, [no_log]) -> Item object
 ```
@@ -114,7 +114,7 @@ Returns the Item object, or `nil` if the item already exists.
 
 <br><br>
 
-<a name="Item.find"></a>
+<a name="find"></a>
 ```lua
 Item.find(namespace, [identifier]) -> Item object
 ```
@@ -129,7 +129,7 @@ Returns an Item object of the item to search for.
 
 <br><br>
 
-<a name="Item.get_random"></a>
+<a name="get_random"></a>
 ```lua
 Item.get_random(...) -> Item object
 ```
@@ -144,7 +144,7 @@ There are no weightings between multiple tiers.
 
 <br><br>
 
-<a name="Item.wrap"></a>
+<a name="wrap"></a>
 ```lua
 Item.wrap(item_id) -> Item object
 ```
@@ -162,7 +162,7 @@ Returns an Item object from the given item ID.
 
 ## Instance Methods
 
-<a name="item:create"></a>
+<a name="create"></a>
 ```lua
 item:create(x, y, [target]) -> Instance object
 ```
@@ -178,7 +178,7 @@ Spawns and returns an item drop.
 
 <br><br>
 
-<a name="item:add_callback"></a>
+<a name="add_callback"></a>
 ```lua
 item:add_callback(callback, func, [all_damage]) -> void
 ```
@@ -218,7 +218,7 @@ You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/Ro
 
 <br><br>
 
-<a name="item:set_sprite"></a>
+<a name="set_sprite"></a>
 ```lua
 item:set_sprite(sprite) -> void
 ```
@@ -232,7 +232,7 @@ Sets the sprite of the item and its log (if it exists).
 
 <br><br>
 
-<a name="item:set_tier"></a>
+<a name="set_tier"></a>
 ```lua
 item:set_tier(tier) -> void
 ```
@@ -248,7 +248,7 @@ Sets the tier of the item and performs relevant actions:
 
 <br><br>
 
-<a name="item:set_loot_tags"></a>
+<a name="set_loot_tags"></a>
 ```lua
 item:set_loot_tags(...) -> void
 ```
@@ -262,7 +262,7 @@ Sets the loot tags of the item.
 
 <br><br>
 
-<a name="item:is_unlocked"></a>
+<a name="is_unlocked"></a>
 ```lua
 item:is_unlocked() -> bool
 ```
@@ -274,7 +274,7 @@ None
 
 <br><br>
 
-<a name="item:add_achievement"></a>
+<a name="add_achievement"></a>
 ```lua
 item:add_achievement([progress_req], [single_run]) -> void
 ```
@@ -290,7 +290,7 @@ The item will be locked until it is completed.
 
 <br><br>
 
-<a name="item:progress_achievement"></a>
+<a name="progress_achievement"></a>
 ```lua
 item:progress_achievement([amount]) -> void
 ```
