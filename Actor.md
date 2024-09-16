@@ -149,20 +149,65 @@ actor:fire_bullet(x, y, range, direction, damage, pierce_multiplier, stun, color
 ```
 
 Creates and returns a bullet [damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).  
+By default, the damager can proc, land critical hits, and allow stun application.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `x`             | number | The x position of the origin. |
-| `y`             | number | The y position of the origin. |
-| `range`         | number | The range of the bullet (in pixels). |
-| `direction`     | number | The angle to fire the bullet in (in degrees). |
-| `damage`        | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
+| `x`           | number | The x position of the origin. |
+| `y`           | number | The y position of the origin. |
+| `range`       | number | The range of the bullet (in pixels). |
+| `direction`   | number | The angle to fire the bullet in (in degrees). |
+| `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. <br>Raw damage instead if the `Actor.DAMAGER.raw_damage` flag is active. |
 | `[pierce_multiplier]` | number | Remaining damage is multiplied by this value per pierce. <br>Leave as `nil` for no piercing. |
-| `[stun]`        | number | The amount of stun to apply (in increments of 1.5 seconds). |
-| `[color]`       | number | The color of the damage number. <br>White by default. |
-| `[hit_sprite]`  | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
-| `[flags]`       | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.DAMAGER) to apply to the damager. |
+| `[stun]`      | number | The amount of stun to apply (in increments of 1.5 seconds). |
+| `[color]`     | number | The color of the damage number. <br>White by default. |
+| `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.DAMAGER) to apply to the damager. |
+
+<br><br>
+
+<a name="actor:fire_explosion"></a>
+```lua
+actor:fire_explosion(x, y, width, height, damage, stun, color, explosion_sprite, sparks_sprite, flags) -> damager
+```
+
+Creates and returns an explosion [damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).  
+By default, the damager can proc, land critical hits, and allow stun application.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `x`           | number | The x position of the origin. |
+| `y`           | number | The y position of the origin. |
+| `width`       | number | The width of the explosion, centered at `x` (in pixels). |
+| `height`      | number | The height of the explosion, centered at `y` (in pixels). |
+| `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. <br>Raw damage instead if the `Actor.DAMAGER.raw_damage` flag is active. |
+| `[stun]`      | number | The amount of stun to apply (in increments of 1.5 seconds). |
+| `[color]`     | number | The color of the damage number. <br>White by default. |
+| `[explosion_sprite]` | sprite | The sprite to use for each actor hit by the explosion. <br>`nil` by default (no sprite). |
+| `[sparks_sprite]` | sprite | `nil` by default (no sprite). |
+| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.DAMAGER) to apply to the damager. |
+
+<br><br>
+
+<a name="actor:take_damage"></a>
+```lua
+actor:take_damage(damage, source, kb_direction, color, stun, hit_sprite, flags) -> damager
+```
+
+Deals direct damage to the actor from a source, and returns its [damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).  
+By default, the damager cannot proc, cannot land critical hits, and prevents stun application.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. <br>Raw damage instead if the `Actor.DAMAGER.raw_damage` flag is active. |
+| `[source]`    | CInstance or Instance wrapper | The source of the damage. <br>If `nil`, `source` will be the actor itself. |
+| `[stun]`      | number | The amount of stun to apply (in increments of 1.5 seconds). <br>Setting this value will automatically enable the flag `Actor.DAMAGER.allow_stun`. |
+| `[color]`     | number | The color of the damage number. <br>White by default. |
+| `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.DAMAGER) to apply to the damager. |
 
 <br><br>
 
