@@ -241,7 +241,9 @@ Adds to the actor's barrier.
 <br><br>
 
 <a name="actor:set_barrier"></a>
-```luaactor:set_barrier(amount) -> void`
+```lua
+actor:set_barrier(amount) -> void
+```
 
 Sets the actor's barrier.
 
@@ -253,7 +255,9 @@ Sets the actor's barrier.
 <br><br>
 
 <a name="actor:is_immune"></a>
-`actor:is_immune() -> bool`
+```lua
+actor:is_immune() -> bool
+```
 
 Returns `true` if the actor is currently invincible.
 
@@ -263,7 +267,9 @@ None
 <br><br>
 
 <a name="actor:set_immune"></a>
-`actor:set_immune(amount) -> void`
+```lua
+actor:set_immune(amount) -> void
+```
 
 Sets the actor's i-frames.  
 Will not set a lower amount than the actor's current i-frames.  
@@ -276,7 +282,9 @@ Will not set a lower amount than the actor's current i-frames.
 <br><br>
 
 <a name="actor:remove_immune"></a>
-`actor:remove_immune() -> void`
+```lua
+actor:remove_immune() -> void
+```
 
 Removes the actor's invincibility.
 
@@ -286,7 +294,9 @@ None
 <br><br>
 
 <a name="actor:apply_stun"></a>
-`actor:apply_stun(kind, direction, duration) -> void`
+```lua
+actor:apply_stun(kind, direction, duration) -> void
+```
 
 Inflicts stun ("knockback") on the actor.
 
@@ -300,7 +310,9 @@ Inflicts stun ("knockback") on the actor.
 <br><br>
 
 <a name="actor:"></a>
-`actor:() -> void`
+```lua
+actor:() -> void
+```
 
 
 
@@ -312,7 +324,9 @@ Inflicts stun ("knockback") on the actor.
 <br><br>
 
 <a name="actor:"></a>
-`actor:() -> void`
+```lua
+actor:() -> void
+```
 
 
 
@@ -324,7 +338,9 @@ Inflicts stun ("knockback") on the actor.
 <br><br>
 
 <a name="actor:"></a>
-`actor:() -> void`
+```lua
+actor:() -> void
+```
 
 
 
