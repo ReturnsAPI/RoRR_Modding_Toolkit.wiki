@@ -1,5 +1,18 @@
 This class contains several functions involving tables and other miscellaneous uses.
 
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#static-methods)
+  * [`Helper.log_hook`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#log_hook)
+  * [`Helper.log_struct`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#log_struct)
+  * [`Helper.chance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#chance)
+  * [`Helper.ease_in`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#ease_in)
+  * [`Helper.ease_out`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#ease_out)
+  * [`Helper.table_has`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#table_has)
+  * [`Helper.table_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#table_remove)
+  * [`Helper.table_merge`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#table_merge)
+  * [`Helper.table_to_string`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#table_to_string)
+  * [`Helper.string_to_table`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#string_to_table)
+  * [`Helper.mixed_hyperbolic`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#mixed_hyperbolic)
+
 <br><br>
 
 ---
@@ -54,7 +67,7 @@ Returns `true` on success, and `false` otherwise.
 
 <a name="ease_in"></a>
 ```lua
-`Helper.ease_in(x, [n]) -> number`
+Helper.ease_in(x, [n]) -> number
 ```
 
 Returns an ease in value for a given value `x` between 0 and 1.
@@ -94,6 +107,21 @@ Returns `true` if the table contains the value, and `false` otherwise.
 | ------------- | -------- | --------------- |
 | `table`       | table    | The table to search through. |
 | `value`       | any      | The value to search for. |
+
+<br><br>
+
+<a name="table_remove"></a>
+```lua
+Helper.table_remove(table, value) -> void
+```
+
+Removes the first instance of the specified value from the table.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `table`       | table    | The table to remove from. |
+| `value`       | any      | The value to remove. |
 
 <br><br>
 
