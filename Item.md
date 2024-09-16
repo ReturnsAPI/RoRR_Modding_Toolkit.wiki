@@ -9,7 +9,7 @@
   * [Item.find](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.find)
   * Item.find_all (not implemented yet)
   * Item.find_rarity (not re-implemented yet)
-  * Item.get_random (not implemented yet)
+  * [Item.get_random](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.get_random)
   * [Item.wrap](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.wrap)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
@@ -122,6 +122,20 @@ Returns an Item wrapper of the item to search for.
 | ------------- | -------- | --------------- |
 | `namespace`   | string   | The namespace the item is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
 | `[identifier]` | string  | The identifier of the item. <br>Optional if provided in `namespace` already. |
+
+<br><br>
+
+<a name="Item.get_random"></a>
+```lua
+Item.get_random(...) -> Item wrapper
+```
+
+Returns a random Item wrapper from the specified tier(s), or from all tiers if `...` is empty.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `...`         | number   | A variable amount of [tiers](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TIER). <br>If unspecified, picks from all items. |
 
 <br><br>
 
