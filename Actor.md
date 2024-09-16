@@ -323,7 +323,7 @@ None
 
 <a name="actor:item_give"></a>
 ```lua
-actor:item_give(item, count, temp) -> void
+actor:item_give(item, [count], [temp]) -> void
 ```
 
 Gives stacks of the specified item to the actor.
@@ -332,14 +332,14 @@ Gives stacks of the specified item to the actor.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `item`        | number or Item wrapper | The item to give. |
-| `count`       | number   | The amount of stacks to give. <br>`1` by default. |
-| `temp`        | bool     | If `true`, temporary items will be given instead. <br>`false` by default. |
+| `[count]`     | number   | The amount of stacks to give. <br>`1` by default. |
+| `[temp]`      | bool     | If `true`, temporary items will be given instead. <br>`false` by default. |
 
 <br><br>
 
 <a name="actor:item_remove"></a>
 ```lua
-actor:item_remove(item, count, temp) -> void
+actor:item_remove(item, [count], [temp]) -> void
 ```
 
 Removes stacks of the specified item from the actor.
@@ -348,14 +348,14 @@ Removes stacks of the specified item from the actor.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `item`        | number or Item wrapper | The item to remove. |
-| `count`       | number   | The amount of stacks to remove. <br>`1` by default. |
-| `temp`        | bool     | If `true`, temporary items will be removed instead. <br>`false` by default. |
+| `[count]`     | number   | The amount of stacks to remove. <br>`1` by default. |
+| `[temp]`      | bool     | If `true`, temporary items will be removed instead. <br>`false` by default. |
 
 <br><br>
 
 <a name="actor:item_stack_count"></a>
 ```lua
-actor:item_stack_count(item, item_type) -> number
+actor:item_stack_count(item, [item_type]) -> number
 ```
 
 Returns the number of stacks of the specified item the actor has.  
@@ -363,64 +363,67 @@ Returns the number of stacks of the specified item the actor has.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `item`        | number or Item wrapper | The item to remove. |
-| `item_type`   | number   | The [type](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TYPE) of item to check. <br>If `nil`, returns the total sum of real and temporary stacks. |
+| `item`        | number or Item wrapper | The item to check. |
+| `[item_type]` | number   | The [type](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TYPE) of item to check. <br>If `nil`, returns the total sum of real and temporary stacks. |
+
+<br><br>
+
+<a name="actor:buff_apply"></a>
+```lua
+actor:buff_apply(buff, duration, [count]) -> void
+```
+
+Applies stacks of the specified buff on the actor.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `buff`        | number or Buff wrapper | The buff to apply. |
+| `duration`    | number   | The duration of the buff (in frames). |
+| `[count]`     | number   | The amount of stacks to apply. <br>`1` by default. |
+
+<br><br>
+
+<a name="actor:buff_remove"></a>
+```lua
+actor:buff_remove(buff, [count]) -> void
+```
+
+Removes stacks of the specified buff from the actor.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `buff`        | number or Buff wrapper | The buff to remove. |
+| `[count]`     | number   | The amount of stacks to remove. <br>`1` by default. |
+
+<br><br>
+
+<a name="actor:buff_stack_count"></a>
+```lua
+actor:buff_stack_count(buff) -> number
+```
+
+Returns the number of stacks of the specified buff the actor has.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `buff`        | number or Buff wrapper | The buff to check. |
 
 <br><br>
 
 <a name="actor:"></a>
 ```lua
-actor:() -> void
+actor:get_skill(slot) -> Skill wrapper
 ```
 
-
+Returns the Skill wrapper of the currently active skill in the specified slot.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| amount        | number   | The value to set to. |
-
-<br><br>
-
-<a name="actor:"></a>
-```lua
-actor:() -> void
-```
-
-
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| amount        | number   | The value to set to. |
-
-<br><br>
-
-<a name="actor:"></a>
-```lua
-actor:() -> void
-```
-
-
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| amount        | number   | The value to set to. |
-
-<br><br>
-
-<a name="actor:"></a>
-```lua
-actor:() -> void
-```
-
-
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| amount        | number   | The value to set to. |
+| slot          | number   | The [skill slot](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#Skill.SLOT) to check. |
 
 <br><br>
 
