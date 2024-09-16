@@ -222,7 +222,7 @@ Heals the actor.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| amount        | number   | The amount to heal. |
+| `amount`      | number   | The amount to heal. |
 
 <br><br>
 
@@ -236,7 +236,7 @@ Adds to the actor's barrier.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| amount        | number   | The amount to add. |
+| `amount`      | number   | The amount to add. |
 
 <br><br>
 
@@ -250,7 +250,7 @@ Sets the actor's barrier.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| amount        | number   | The value to set to. |
+| `amount`      | number   | The value to set to. |
 
 <br><br>
 
@@ -277,7 +277,7 @@ Will not set a lower amount than the actor's current i-frames.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| amount        | number   | The value to set to. |
+| `amount`      | number   | The value to set to. |
 
 <br><br>
 
@@ -306,6 +306,79 @@ Inflicts stun ("knockback") on the actor.
 | `kind`        | number   | The [`kind`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_KIND) of stun to apply. |
 | `direction` | number | The [knockback direction](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_DIR) of the stun. |
 | `duration` | number | The duration of the stun (in seconds). |
+
+<br><br>
+
+<a name="actor:kill"></a>
+```lua
+actor:kill() -> void
+```
+
+Kills the actor.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="actor:item_give"></a>
+```lua
+actor:item_give(item, count, temp) -> void
+```
+
+Gives stacks of the specified item to the actor.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `item`        | number or Item wrapper | The item to give. |
+| `count`       | number   | The amount of stacks to give. <br>`1` by default. |
+| `temp`        | bool     | If `true`, temporary items will be given instead. <br>`false` by default. |
+
+<br><br>
+
+<a name="actor:item_remove"></a>
+```lua
+actor:item_remove(item, count, temp) -> void
+```
+
+Removes stacks of the specified item from the actor.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `item`        | number or Item wrapper | The item to remove. |
+| `count`       | number   | The amount of stacks to remove. <br>`1` by default. |
+| `temp`        | bool     | If `true`, temporary items will be removed instead. <br>`false` by default. |
+
+<br><br>
+
+<a name="actor:item_stack_count"></a>
+```lua
+actor:item_stack_count(item, item_type) -> number
+```
+
+Returns the number of stacks of the specified item the actor has.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `item`        | number or Item wrapper | The item to remove. |
+| `item_type`   | number   | The [type](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TYPE) of item to check. <br>If `nil`, returns the total sum of real and temporary stacks. |
+
+<br><br>
+
+<a name="actor:"></a>
+```lua
+actor:() -> void
+```
+
+
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| amount        | number   | The value to set to. |
 
 <br><br>
 
