@@ -13,6 +13,13 @@ Example:
             "story" : "I found it on the ground.",
             "priority" : "Standard"
         }
+    },
+
+    "skill" : {
+        "mySkill" : {
+            "name" : "My Skill",
+            "description" : "Pew pew"
+        }
     }
 }
 ```
