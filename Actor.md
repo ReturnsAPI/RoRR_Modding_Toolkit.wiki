@@ -147,7 +147,7 @@ None
 Alternative to [`Actor.add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.add_callback).  
 (`func` parameters can be found there)  
 
-`skill` : The skill to check the usage of.
+`skill` : The skill to check the usage of.  
 `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
 
 `Actor:onStatRecalc(func)`  
