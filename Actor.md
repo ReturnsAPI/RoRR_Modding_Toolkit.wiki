@@ -1,33 +1,33 @@
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#enums)
-  * [`Actor.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_KIND)
-  * [`Actor.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_DIR)
-  * [`Actor.DAMAGER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.DAMAGER)
-  * [`Actor.SKILL`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.SKILL)
+  * [`Actor.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_KIND)
+  * [`Actor.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_DIR)
+  * [`Actor.DAMAGER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#DAMAGER)
+  * [`Actor.SKILL`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#SKILL)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#static-methods)
-  * [`Actor.add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.add_callback)
+  * [`Actor.add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_callback)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#instance-methods)
-  * [`actor:is_grounded`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:is_grounded)
-  * [`actor:recalculate_stats`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:recalculate_stats)
-  * [`actor:fire_bullet`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:fire_bullet)
-  * [`actor:fire_explosion`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:fire_explosion)
-  * [`actor:take_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:take_damage)
-  * [`actor:kill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:kill)
-  * [`actor:heal`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:heal)
-  * [`actor:add_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:add_barrier)
-  * [`actor:set_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:set_barrier)
-  * [`actor:is_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:is_immune)
-  * [`actor:set_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:set_immune)
-  * [`actor:remove_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:remove_immune)
-  * [`actor:apply_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:apply_stun)
-  * [`actor:item_give`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:item_give)
-  * [`actor:item_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:item_remove)
-  * [`actor:item_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:item_stack_count)
-  * [`actor:buff_apply`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:buff_apply)
-  * [`actor:buff_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:buff_remove)
-  * [`actor:buff_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:buff_stack_count)
-  * [`actor:get_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#actor:get_skill)
+  * [`actor:is_grounded`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#is_grounded)
+  * [`actor:recalculate_stats`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#recalculate_stats)
+  * [`actor:fire_bullet`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_bullet)
+  * [`actor:fire_explosion`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_explosion)
+  * [`actor:take_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#take_damage)
+  * [`actor:kill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#kill)
+  * [`actor:heal`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#heal)
+  * [`actor:add_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_barrier)
+  * [`actor:set_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#set_barrier)
+  * [`actor:is_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#is_immune)
+  * [`actor:set_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#set_immune)
+  * [`actor:remove_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#remove_immune)
+  * [`actor:apply_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#apply_stun)
+  * [`actor:item_give`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#item_give)
+  * [`actor:item_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#item_remove)
+  * [`actor:item_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#item_stack_count)
+  * [`actor:buff_apply`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_apply)
+  * [`actor:buff_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_remove)
+  * [`actor:buff_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_stack_count)
+  * [`actor:get_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_skill)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks)
 
@@ -37,7 +37,7 @@
 
 ## Enums
 
-<a name="Actor.KNOCKBACK_KIND"></a>
+<a name="KNOCKBACK_KIND"></a>
 ```lua
 Actor.KNOCKBACK_KIND = {
     none        = 0,
@@ -48,7 +48,7 @@ Actor.KNOCKBACK_KIND = {
 }
 ```
 
-<a name="Actor.KNOCKBACK_DIR"></a>
+<a name="KNOCKBACK_DIR"></a>
 ```lua
 Actor.KNOCKBACK_DIR = {
     left    = -1,
@@ -56,7 +56,7 @@ Actor.KNOCKBACK_DIR = {
 }
 ```
 
-<a name="Actor.DAMAGER"></a>
+<a name="DAMAGER"></a>
 ```lua
 Actor.DAMAGER = {
     no_proc     = 0,
@@ -68,7 +68,7 @@ Actor.DAMAGER = {
 }
 ```
 
-<a name="Actor.SKILL"></a>
+<a name="SKILL"></a>
 ```lua
 Actor.SKILL = {
     primary     = 0,
@@ -84,7 +84,7 @@ Actor.SKILL = {
 
 ## Static Methods
 
-<a name="Actor.add_callback"></a>
+<a name="add_callback"></a>
 ```lua
 Actor.add_callback(callback, func, [skill], [all_damage]) -> void
 ```
@@ -128,7 +128,7 @@ You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/Ro
 
 ## Instance Methods
 
-<a name="actor:is_grounded"></a>
+<a name="is_grounded"></a>
 ```lua
 actor:is_grounded() -> bool
 ```
@@ -140,7 +140,7 @@ None
 
 <br><br>
 
-<a name="actor:recalculate_stats"></a>
+<a name="recalculate_stats"></a>
 ```lua
 actor:recalculate_stats() -> void
 ```
@@ -152,7 +152,7 @@ None
 
 <br><br>
 
-<a name="actor:fire_bullet"></a>
+<a name="fire_bullet"></a>
 ```lua
 actor:fire_bullet(x, y, range, direction, damage, pierce_multiplier, stun, color, hit_sprite, flags) -> damager
 ```
@@ -172,11 +172,11 @@ By default, the damager can proc, land critical hits, and allow stun application
 | `[stun]`      | number | The amount of stun to apply (in increments of 1.5 seconds). |
 | `[color]`     | number | The color of the damage number. <br>White by default. |
 | `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
-| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.DAMAGER) to apply to the damager. |
+| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#DAMAGER) to apply to the damager. |
 
 <br><br>
 
-<a name="actor:fire_explosion"></a>
+<a name="fire_explosion"></a>
 ```lua
 actor:fire_explosion(x, y, width, height, damage, stun, color, explosion_sprite, sparks_sprite, flags) -> damager
 ```
@@ -196,11 +196,11 @@ By default, the damager can proc, land critical hits, and allow stun application
 | `[color]`     | number | The color of the damage number. <br>White by default. |
 | `[explosion_sprite]` | sprite | The sprite to use for each actor hit by the explosion. <br>`nil` by default (no sprite). |
 | `[sparks_sprite]` | sprite | `nil` by default (no sprite). |
-| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.DAMAGER) to apply to the damager. |
+| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#DAMAGER) to apply to the damager. |
 
 <br><br>
 
-<a name="actor:take_damage"></a>
+<a name="take_damage"></a>
 ```lua
 actor:take_damage(damage, source, color, stun, kb_direction, hit_sprite, flags) -> damager
 ```
@@ -215,13 +215,13 @@ By default, the damager cannot proc, cannot land critical hits, and prevents stu
 | `[source]`    | CInstance or Instance object | The source of the damage. <br>If `nil`, `source` will be the actor itself. |
 | `[color]`     | number | The color of the damage number. <br>White by default. |
 | `[stun]`      | number | The amount of stun to apply (in increments of 1.5 seconds). <br>Setting this value will automatically enable the flag `Actor.DAMAGER.allow_stun`. |
-| `[kb_direction]` | number | The [knockback direction](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_DIR) of the stun. <br>Leave as `nil` if no stun. |
+| `[kb_direction]` | number | The [knockback direction](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_DIR) of the stun. <br>Leave as `nil` if no stun. |
 | `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
-| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.DAMAGER) to apply to the damager. |
+| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#DAMAGER) to apply to the damager. |
 
 <br><br>
 
-<a name="actor:kill"></a>
+<a name="kill"></a>
 ```lua
 actor:kill() -> void
 ```
@@ -233,7 +233,7 @@ None
 
 <br><br>
 
-<a name="actor:heal"></a>
+<a name="heal"></a>
 ```lua
 actor:heal(amount) -> void
 ```
@@ -247,7 +247,7 @@ Heals the actor.
 
 <br><br>
 
-<a name="actor:add_barrier"></a>
+<a name="add_barrier"></a>
 ```lua
 actor:add_barrier(amount) -> void
 ```
@@ -261,7 +261,7 @@ Adds to the actor's barrier.
 
 <br><br>
 
-<a name="actor:set_barrier"></a>
+<a name="set_barrier"></a>
 ```lua
 actor:set_barrier(amount) -> void
 ```
@@ -275,7 +275,7 @@ Sets the actor's barrier.
 
 <br><br>
 
-<a name="actor:is_immune"></a>
+<a name="is_immune"></a>
 ```lua
 actor:is_immune() -> bool
 ```
@@ -287,7 +287,7 @@ None
 
 <br><br>
 
-<a name="actor:set_immune"></a>
+<a name="set_immune"></a>
 ```lua
 actor:set_immune(amount) -> void
 ```
@@ -302,7 +302,7 @@ Will not set a lower amount than the actor's current i-frames.
 
 <br><br>
 
-<a name="actor:remove_immune"></a>
+<a name="remove_immune"></a>
 ```lua
 actor:remove_immune() -> void
 ```
@@ -314,7 +314,7 @@ None
 
 <br><br>
 
-<a name="actor:apply_stun"></a>
+<a name="apply_stun"></a>
 ```lua
 actor:apply_stun(kind, direction, duration) -> void
 ```
@@ -324,13 +324,13 @@ Inflicts stun ("knockback") on the actor.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `kind`        | number   | The [`kind`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_KIND) of stun to apply. |
-| `direction` | number | The [knockback direction](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_DIR) of the stun. |
+| `kind`        | number   | The [`kind`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_KIND) of stun to apply. |
+| `direction` | number | The [knockback direction](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_DIR) of the stun. |
 | `duration` | number | The duration of the stun (in seconds). |
 
 <br><br>
 
-<a name="actor:item_give"></a>
+<a name="item_give"></a>
 ```lua
 actor:item_give(item, [count], [temp]) -> void
 ```
@@ -346,7 +346,7 @@ Gives stacks of the specified item to the actor.
 
 <br><br>
 
-<a name="actor:item_remove"></a>
+<a name="item_remove"></a>
 ```lua
 actor:item_remove(item, [count], [temp]) -> void
 ```
@@ -362,7 +362,7 @@ Removes stacks of the specified item from the actor.
 
 <br><br>
 
-<a name="actor:item_stack_count"></a>
+<a name="item_stack_count"></a>
 ```lua
 actor:item_stack_count(item, [item_type]) -> number
 ```
@@ -377,7 +377,7 @@ Returns the number of stacks of the specified item the actor has.
 
 <br><br>
 
-<a name="actor:buff_apply"></a>
+<a name="buff_apply"></a>
 ```lua
 actor:buff_apply(buff, duration, [count]) -> void
 ```
@@ -393,7 +393,7 @@ Applies stacks of the specified buff on the actor.
 
 <br><br>
 
-<a name="actor:buff_remove"></a>
+<a name="buff_remove"></a>
 ```lua
 actor:buff_remove(buff, [count]) -> void
 ```
@@ -408,7 +408,7 @@ Removes stacks of the specified buff from the actor.
 
 <br><br>
 
-<a name="actor:buff_stack_count"></a>
+<a name="buff_stack_count"></a>
 ```lua
 actor:buff_stack_count(buff) -> number
 ```
@@ -422,7 +422,7 @@ Returns the number of stacks of the specified buff the actor has.
 
 <br><br>
 
-<a name="actor:"></a>
+<a name=""></a>
 ```lua
 actor:get_skill(slot) -> Skill object
 ```
@@ -432,7 +432,7 @@ Returns the Skill object of the currently active skill in the specified slot.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| slot          | number   | The [skill slot](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.SKILL) to check. |
+| slot          | number   | The [skill slot](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#SKILL) to check. |
 
 <br><br>
 
@@ -440,7 +440,7 @@ Returns the Skill object of the currently active skill in the specified slot.
 
 ## Callbacks
 
-Alternative to [`Actor.add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.add_callback).  
+Alternative to [`Actor.add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_callback).  
 (`func` parameters can be found there)  
 
 `skill` : The skill to check the usage of.  
