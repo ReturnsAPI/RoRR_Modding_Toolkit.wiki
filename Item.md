@@ -130,7 +130,8 @@ Returns an Item wrapper of the item to search for.
 Item.get_random(...) -> Item wrapper
 ```
 
-Returns a random Item wrapper from the specified tier(s), or from all tiers if `...` is empty.
+Returns a random Item wrapper from the specified tier(s), or from all tiers if `...` is empty.  
+There are no weightings between multiple tiers.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
