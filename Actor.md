@@ -69,15 +69,6 @@ Actor.DAMAGER = {
 }
 ```
 
-<a name="Item.TYPE"></a>
-```lua
-Item.TYPE = {
-    all         = 0,
-    real        = 1,
-    temporary   = 2
-}
-```
-
 <br><br>
 
 ---
