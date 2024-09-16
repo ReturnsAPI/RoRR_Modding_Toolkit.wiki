@@ -164,5 +164,6 @@ Alternative to [`Actor.add_callback()`](https://github.com/RoRRModdingToolkit/Ro
 `Actor:onShieldBreak(func)`  
 `Actor:onInteract(func)`  
 `Actor:onEquipmentUse(func)`  
-`Actor:onStep(func)`  
+`Actor:onPreStep(func)`  
+`Actor:onPostStep(func)`  
 `Actor:onDraw(func)`  
