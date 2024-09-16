@@ -163,7 +163,7 @@ By default, the damager can proc, land critical hits, and allow stun application
 | `[stun]`      | number | The amount of stun to apply (in increments of 1.5 seconds). |
 | `[color]`     | number | The color of the damage number. <br>White by default. |
 | `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
-| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.DAMAGER) to apply to the damager. |
+| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.DAMAGER) to apply to the damager. |
 
 <br><br>
 
@@ -187,13 +187,13 @@ By default, the damager can proc, land critical hits, and allow stun application
 | `[color]`     | number | The color of the damage number. <br>White by default. |
 | `[explosion_sprite]` | sprite | The sprite to use for each actor hit by the explosion. <br>`nil` by default (no sprite). |
 | `[sparks_sprite]` | sprite | `nil` by default (no sprite). |
-| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.DAMAGER) to apply to the damager. |
+| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.DAMAGER) to apply to the damager. |
 
 <br><br>
 
 <a name="actor:take_damage"></a>
 ```lua
-actor:take_damage(damage, source, kb_direction, color, stun, hit_sprite, flags) -> damager
+actor:take_damage(damage, source, color, stun, kb_direction, hit_sprite, flags) -> damager
 ```
 
 Deals direct damage to the actor from a source, and returns its [damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).  
@@ -204,10 +204,130 @@ By default, the damager cannot proc, cannot land critical hits, and prevents stu
 | ------------- | -------- | --------------- |
 | `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. <br>Raw damage instead if the `Actor.DAMAGER.raw_damage` flag is active. |
 | `[source]`    | CInstance or Instance wrapper | The source of the damage. <br>If `nil`, `source` will be the actor itself. |
-| `[stun]`      | number | The amount of stun to apply (in increments of 1.5 seconds). <br>Setting this value will automatically enable the flag `Actor.DAMAGER.allow_stun`. |
 | `[color]`     | number | The color of the damage number. <br>White by default. |
+| `[stun]`      | number | The amount of stun to apply (in increments of 1.5 seconds). <br>Setting this value will automatically enable the flag `Actor.DAMAGER.allow_stun`. |
+| `[kb_direction]` | number | The [knockback direction](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_DIR) of the stun. <br>Leave as `nil` if no stun. |
 | `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
-| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Actor.DAMAGER) to apply to the damager. |
+| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.DAMAGER) to apply to the damager. |
+
+<br><br>
+
+<a name="actor:heal"></a>
+`actor:heal(amount) -> void`
+
+Heals the actor.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| amount        | number   | The amount to heal. |
+
+<br><br>
+
+<a name="actor:add_barrier"></a>
+`actor:add_barrier(amount) -> void`
+
+Adds to the actor's barrier.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| amount        | number   | The amount to add. |
+
+<br><br>
+
+<a name="actor:set_barrier"></a>
+`actor:set_barrier(amount) -> void`
+
+Sets the actor's barrier.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| amount        | number   | The value to set to. |
+
+<br><br>
+
+<a name="actor:is_immune"></a>
+`actor:is_immune() -> bool`
+
+Returns `true` if the actor is currently invincible.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="actor:set_immune"></a>
+`actor:set_immune(amount) -> void`
+
+Sets the actor's i-frames.  
+Will not set a lower amount than the actor's current i-frames.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| amount        | number   | The value to set to. |
+
+<br><br>
+
+<a name="actor:remove_immune"></a>
+`actor:remove_immune() -> void`
+
+Removes the actor's invincibility.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="actor:apply_stun"></a>
+`actor:apply_stun(kind, direction, duration) -> void`
+
+Inflicts stun ("knockback") on the actor.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `kind`        | number   | The [`kind`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_KIND) of stun to apply. |
+| `direction` | number | The [knockback direction](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#Actor.KNOCKBACK_DIR) of the stun. |
+| `duration` | number | The duration of the stun (in seconds). |
+
+<br><br>
+
+<a name="actor:"></a>
+`actor:() -> void`
+
+
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| amount        | number   | The value to set to. |
+
+<br><br>
+
+<a name="actor:"></a>
+`actor:() -> void`
+
+
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| amount        | number   | The value to set to. |
+
+<br><br>
+
+<a name="actor:"></a>
+`actor:() -> void`
+
+
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| amount        | number   | The value to set to. |
 
 <br><br>
 
