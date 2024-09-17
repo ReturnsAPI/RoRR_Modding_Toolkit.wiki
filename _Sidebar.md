@@ -4,5 +4,5 @@
 
 [home]: https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki
 [Survivor]: 
-* https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor
-* https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor_Log
+* [https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor](Survivor)
+* [https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor_Log](Survivor Log)
