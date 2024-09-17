@@ -1,5 +1,3 @@
-# Survivor_log
-
 Utility for creating custom Survivor Logs.
 
 ## Survivor_Log Methods
