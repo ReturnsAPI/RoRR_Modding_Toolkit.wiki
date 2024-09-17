@@ -1,6 +1,13 @@
 - ### [Home](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki)
 
     <details>
+    <summary><i>RMT Details<i></summary>
+
+    - [RMT Objects (Wrappers)](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/RMT-Objects-(Wrappers))
+    - [Class](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Class)
+
+    </details>
+    <details>
     <summary><i>Survivor Creation<i></summary>
 
     - [Survivor](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor)
@@ -51,12 +58,5 @@
 
     - [Array](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array)
     - [List](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List)
-
-    </details>
-    <details>
-    <summary><i>RMT Details<i></summary>
-
-    - [RMT Objects (Wrappers)](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/RMT-Objects-(Wrappers))
-    - [Class](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Class)
 
     </details>
