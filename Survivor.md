@@ -180,8 +180,7 @@ my_survivor:set_animations({idle = idle_sprite,
 			    climb = climb_sprite, climb_hurt = climb_hurt_sprite,
 			    death = death_sprite, 
 			    decoy = decoy_sprite,
-			    drone_idle = drone_idle_sprite, drone_shoot = drone_shoot_sprite,
-			    palette = palette_sprite})
+			    drone_idle = drone_idle_sprite, drone_shoot = drone_shoot_sprite})
 
 -- setting only a few animations
 my_survivor:set_animations({idle = idle_sprite, walk = walk_sprite, jump = jump_sprite})
