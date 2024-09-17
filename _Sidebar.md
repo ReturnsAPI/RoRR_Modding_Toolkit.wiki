@@ -47,6 +47,12 @@
 
     </details>
     <details>
+    <summary><i>Data Structures<i></summary>
+
+    - [Array](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array)
+
+    </details>
+    <details>
     <summary><i>RMT Details<i></summary>
 
     - [Class](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Class)
