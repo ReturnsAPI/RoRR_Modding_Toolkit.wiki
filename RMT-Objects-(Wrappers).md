@@ -6,4 +6,4 @@ This also applies to wrapped GameMaker Arrays and DS Lists.
 
 Each RMT object also has two immutable variables (can only get, not set):  
 `value` - Holds the original value that is being wrapped.  
-`RMT_object` - The type of this wrapper (string) (e.g., `Instance`, `Actor`, etc.)  
+`RMT_object` - The type of this wrapper (as a string) (e.g., `Instance`, `Actor`, etc.)  
