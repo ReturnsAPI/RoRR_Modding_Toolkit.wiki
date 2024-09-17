@@ -1,10 +1,11 @@
 # Sidebar
-- ## [Home](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki)
+- ### [Home](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki)
 
-- ### [Survivor Creation](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor)
-    - [Survivor Log](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor_Log)
-    - [Skill](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill)
-    - [State](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/State)
+    <details>
+     <summary href="https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor"><i>Survivor Creation<i></summary>
+      <a href="https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor"> Survivor </a>
+<a href="https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor"> Survivor </a>
+<a href="https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor"> Survivor </a>
 
 - ### Other Creation
     - [Item](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item)
