@@ -112,7 +112,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 **Callbacks:**  
 | **Callback** |            **Arguments**           | **Description** |
 | ------------ | ---------------------------------- | --------------- |
-| "onPickup"   | `actor, stack_count`               | Called when stack(s) are applied. <br>`stack_count` is the amount after application. |
+| "onApply"    | `actor, stack_count`               | Called when stack(s) are applied. <br>`stack_count` is the amount after application. |
 | "onRemove"   | `actor, stack_count`               | Called when the buff is removed _completely_. <br>`stack_count` is the amount before removal. |
 | "onStatRecalc" | `actor, stack_count`             | Called when this actor's stats are recalculated. <br>Use this for buffs that modify stats. |
 | "onPostStatRecalc" | `actor, stack_count`         | Called after `onStatRecalc` has been called for all items. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
