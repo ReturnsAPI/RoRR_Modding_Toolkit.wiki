@@ -1,84 +1,74 @@
 wip
 
-Actor RMT objects are children of [Instance]() objects, and can use their instance methods.
+* [**Tables**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#tables)
+  * [`Instance.chests`]()
+  * [`Instance.shops`]()
+  * [`Instance.teleporters`]()
+  * [`Instance.projectiles`]()
 
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#enums)
-  * [`Actor.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_KIND)
-  * [`Actor.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_DIR)
-  * [`Actor.DAMAGER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#DAMAGER)
-  * [`Actor.SKILL`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#SKILL)
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-methods)
+  * [`Instance.exists()`]()
+  * [`Instance.destroy()`]()
+  * [`Instance.find()`]()
+  * [`Instance.find_all()`]()
+  * [`Instance.count()`]()
+  * [`Instance.wrap()`]()
+  * [`Instance.wrap_invalid()`]()
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#static-methods)
-  * [`Actor.add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_callback)
-
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#instance-methods)
-  * [`actor:is_grounded`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#is_grounded)
-  * [`actor:recalculate_stats`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#recalculate_stats)
-  * [`actor:fire_bullet`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_bullet)
-  * [`actor:fire_explosion`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_explosion)
-  * [`actor:take_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#take_damage)
-  * [`actor:kill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#kill)
-  * [`actor:heal`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#heal)
-  * [`actor:add_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_barrier)
-  * [`actor:set_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#set_barrier)
-  * [`actor:is_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#is_immune)
-  * [`actor:set_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#set_immune)
-  * [`actor:remove_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#remove_immune)
-  * [`actor:apply_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#apply_stun)
-  * [`actor:item_give`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#item_give)
-  * [`actor:item_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#item_remove)
-  * [`actor:item_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#item_stack_count)
-  * [`actor:buff_apply`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_apply)
-  * [`actor:buff_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_remove)
-  * [`actor:buff_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_stack_count)
-  * [`actor:get_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_skill)
-
-* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks)
+* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#instance-methods)
+  * [`instance:exists()`]()
+  * [`instance:destroy()`]()
+  * [`instance:same()`]()
+  * [`instance:get_data()`]()
+  * [`instance:is_colliding()`]()
+  * [`instance:get_collisions()`]()
+  * [`instance:draw_collision()`]()
 
 <br><br>
 
 ---
 
-## Enums
+## Tables
 
-<a name="KNOCKBACK_KIND"></a>
+<a name="chests"></a>
 ```lua
-Actor.KNOCKBACK_KIND = {
-    none        = 0,
-    standard    = 1,
-    freeze      = 2,
-    deepfreeze  = 3,
-    pull        = 4
+Instance.chests = {
+    gm.constants.oChest1, gm.constants.oChest2, gm.constants.oChest5,
+    gm.constants.oChestHealing1, gm.constants.oChestDamage1, gm.constants.oChestUtility1,
+    gm.constants.oChestHealing2, gm.constants.oChestDamage2, gm.constants.oChestUtility2,
+    gm.constants.oGunchest
 }
 ```
 
-<a name="KNOCKBACK_DIR"></a>
+<a name="shops"></a>
 ```lua
-Actor.KNOCKBACK_DIR = {
-    left    = -1,
-    right   = 1
+Instance.shops = {
+    gm.constants.oShop1, gm.constants.oShop2
 }
 ```
 
-<a name="DAMAGER"></a>
+<a name="teleporters"></a>
 ```lua
-Actor.DAMAGER = {
-    no_proc     = 0,
-    no_crit     = 1,
-    can_proc    = 2,
-    can_crit    = 3,
-    allow_stun  = 4,
-    raw_damage  = 5
+Instance.teleporters = {
+    gm.constants.oTeleporter, gm.constants.oTeleporterEpic
 }
 ```
 
-<a name="SKILL"></a>
+<a name="projectiles"></a>
 ```lua
-Actor.SKILL = {
-    primary     = 0,
-    secondary   = 1,
-    utility     = 2,
-    special     = 3
+-- Hostile projectiles*
+Instance.projectiles = {
+    gm.constants.oJellyMissile,
+    gm.constants.oWurmMissile,
+    gm.constants.oShamBMissile,
+    gm.constants.oTurtleMissile,
+    gm.constants.oBrambleBullet,
+    gm.constants.oLizardRSpear,
+    gm.constants.oEfMissileEnemy,
+    gm.constants.oSpiderBulletNoSync, gm.constants.oSpiderBullet,
+    gm.constants.oGuardBulletNoSync, gm.constants.oGuardBullet,
+    gm.constants.oBugBulletNoSync, gm.constants.oBugBullet,
+    gm.constants.oScavengerBulletNoSync, gm.constants.oScavengerBullet
 }
 ```
 
