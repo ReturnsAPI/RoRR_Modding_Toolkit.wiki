@@ -22,7 +22,7 @@ wip
   * [`instance:get_data()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#get_data)
   * [`instance:is_colliding()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#is_colliding)
   * [`instance:get_collisions()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#get_collisions)
-  * [`instance:draw_collision()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#draw_collisions)
+  * [`instance:draw_collision()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#draw_collision)
 
 <br><br>
 
