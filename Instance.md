@@ -78,43 +78,102 @@ Instance.projectiles = {
 
 ## Static Methods
 
-<a name="add_callback"></a>
+<a name="static-exists"></a>
 ```lua
-Actor.add_callback(callback, func, [skill], [all_damage]) -> void
+Instance.exists(inst) -> bool
 ```
 
-Registers a callback for all actors.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks).
+Returns `true` if the instance exists, and `false` otherwise.  
+Also exists as an instance method.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `callback`    | string   | The type of callback to register (listed below). |
-| `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
-| `skill`       | number or Skill object | The skill to register for. <br>Used by the onSkillUse callback. |
-| `[all_damage]` | function | Whether or not the callback should also be called by damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
+| `inst`        | Instance or Instance object | The instance to check. |
 
-**Callbacks:**  
-You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
-| **Callback** |        **Arguments**       | **Description** |
-| ------------ | ---------------------------------- | --------------- |
-| "onStatRecalc" | `actor, stack_count`     | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
-| "onPostStatRecalc" | `actor, stack_count` | Called after `onStatRecalc` has been called for all actors. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
-| "onSkillUse" | `actor`                    | Called whenever the skill passed in `skill_id` is used. |
-| "onBasicUse" | `actor`                    | Called whenever the primary skill is used. |
-| "onAttack"   | `actor, damager`           | Called whenever an attack damager that can proc is created. |
-| "onPostAttack" | `actor, damager`         | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
-| "onHit"      | `actor, victim, damager`   | Called whenever an attack damager that can proc hits a target. |
-| "onKill"     | `actor, victim`            | Called when this actor kills a target. |
-| "onDamaged"  | `actor, damager`           | Called when this actor takes damage. |
-| "onDamageBlocked" | `actor, damager`      | Called when this actor blocks damage. |
-| "onHeal"     | `actor, amount`            | Called when this actor is healed.<br>`amount` is the raw heal value. |
-| "onShieldBreak" | `actor`                 | Called when this actor loses all their shield. |
-| "onInteract" | `actor, interactable`      | Called when this actor uses an interactable. |
-| "onEquipmentUse" | `actor, equipment`     | Called when this actor uses an equipment item. |
-| "onPreStep"  | `actor`                    | Called every frame (pre-step). |
-| "onPostStep" | `actor`                    | Called every frame (post-step). |
-| "onDraw"     | `actor`                    | Called every frame (for drawing). |
+<br><br>
+
+<a name="static-destroy"></a>
+```lua
+Instance.destroy(inst) -> void
+```
+
+Destroys the specified instance.  
+Also exists as an instance method.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `inst`        | Instance or Instance object | The instance to destroy. |
+
+<br><br>
+
+<a name="find"></a>
+```lua
+Instance.find(...) -> Instance object or nil
+```
+
+Returns the first Instance object of the specified object_index(es), or `nil` if none exist. 
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `...`         | number(s), Object object(s), or table | A variable amount of GameMaker object IDs to check. <br>Alternatively, a table containing them can be provided. |
+
+<br><br>
+
+<a name="find_all"></a>
+```lua
+Instance.find_all(...) -> table, bool
+```
+
+Returns a table of all Instance objects of the specified object_index(es),  
+and a boolean that is `true` if the table is _not_ empty.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `...`         | number(s), Object object(s), or table | A variable amount of GameMaker object IDs to check. <br>Alternatively, a table containing them can be provided. |
+
+<br><br>
+
+<a name="count"></a>
+```lua
+Instance.count(obj) -> table, bool
+```
+
+Returns the instance count of the specified object_index.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `obj`         | number or Object object | The object to check. |
+
+<br><br>
+
+<a name="wrap"></a>
+```lua
+Instance.wrap(inst) -> Instance object
+```
+
+Returns an Instance object from the given instance reference.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `inst`        | number   | The instance to wrap. |
+
+<br><br>
+
+<a name="wrap_invalid"></a>
+```lua
+Instance.wrap_invalid() -> Instance object
+```
+
+Returns an Instance object containing a non-existent instance.
+
+**Parameters:**  
+None
 
 <br><br>
 
