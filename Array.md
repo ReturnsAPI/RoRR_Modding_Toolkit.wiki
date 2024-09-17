@@ -28,7 +28,7 @@ This object type allows for easier manipulation of GameMaker arrays.
 Array.new([size], [value]) -> Array object
 ```
 
-Returns a newly created GameMaker array.  
+Returns an Array object of a newly created GameMaker array.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
