@@ -59,7 +59,8 @@ Returns an Array object from the given GameMaker array.
 array:get(index) -> any
 ```
 
-Returns the value at the specified index, starting at `0`.
+Returns the value at the specified index, starting at `0`.  
+You can also use lua syntax (e.g., `array[4]`), which starts at `1`.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -73,7 +74,8 @@ Returns the value at the specified index, starting at `0`.
 array:set(index, value) -> void
 ```
 
-Sets the value at the specified index, starting at `0`.
+Sets the value at the specified index, starting at `0`.  
+You can also use lua syntax (e.g., `array[4] = 56`), which starts at `1`.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -88,7 +90,8 @@ Sets the value at the specified index, starting at `0`.
 array:size() -> number
 ```
 
-Returns the size (length) of the array.
+Returns the size (length) of the array.  
+You can also use lua syntax (i.e., `#array`).
 
 **Parameters:**  
 None
