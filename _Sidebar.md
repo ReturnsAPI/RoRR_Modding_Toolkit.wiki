@@ -50,6 +50,7 @@
     <summary><i>Data Structures<i></summary>
 
     - [Array](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array)
+    - [List](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List)
 
     </details>
     <details>
