@@ -31,6 +31,7 @@ Example usage :
 
 ```lua
 my_colour = Color.from_hex(0xff00ff) --magenta
+my_colour_2 = Color(0xff0000) --red
 ```
 <br>
 
