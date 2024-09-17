@@ -15,7 +15,7 @@ You will need 3 static sprites :
 ## Static Methods
 
 ```lua
-Survivor.new(namespace, identifier)  -> survivor object
+Survivor.new(namespace, identifier) -> survivor object
 ```
 
 Creates a new survivor object with the specified namespace and identifier, or returns it if it already exists.
