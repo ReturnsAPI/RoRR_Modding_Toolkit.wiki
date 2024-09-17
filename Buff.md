@@ -1,5 +1,3 @@
-wip
-
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#enums)
   * [`Buff.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#ARRAY)
 
