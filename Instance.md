@@ -233,7 +233,7 @@ It is automatically deleted upon the instance's destruction.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `[subtable]`  | string   | If specified, returns a table within the main table using `subtable` as an ID. <br>Useful for organization. |
+| `[subtable]`  | string   | If specified, returns a table within the main table using `subtable` as an ID. <br>Useful for organization and preventing variable name conflicts within a mod itself. |
 | `[mod_id]`    | string   | If specified, pulls tables from another mod with the ID `mod_id`. |
 
 <br><br>
