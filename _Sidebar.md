@@ -16,7 +16,7 @@
     - [Equipment](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment)
     - [Artifact](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Artifact)
     - [Object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object)
-    - [Buff](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/%5Bv1.0.16%5D-Buff)
+    - [Buff](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff)
 
     </details>
     <details>
