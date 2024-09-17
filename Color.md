@@ -19,6 +19,7 @@ Returns a Gamemaker color from rgb values.
 
 ```lua
 Color.from_hex(hex) -> number
+Color(hex) -> number
 ```
 Returns a Gamemaker color from a lua hexadecimal number.
 
