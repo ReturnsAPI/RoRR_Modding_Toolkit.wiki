@@ -56,6 +56,30 @@ Returns a List object from the given GameMaker DS List.
 
 <a name="get"></a>
 ```lua
+list:exists() -> bool
+```
+
+Returns `true` if the DS List exists.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="destroy"></a>
+```lua
+list:destroy() -> void
+```
+
+Destroys the DS List.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="get"></a>
+```lua
 list:get(index) -> any
 ```
 
