@@ -1,0 +1,96 @@
+Player RMT objects are children of both [Instance](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#instance-methods) and [Actor](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#instance-methods) objects, and can use their instance methods.
+
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#static-methods)
+  * [`Player.get_client()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_client)
+  * [`Player.get_host()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_host)
+  * [`Player.get_from_name()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_from_name)
+
+* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#instance-methods)
+  * [`player:get_equipment()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_equipment)
+  * [`player:get_equipment_cooldown()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_equipment_cooldown)
+  * [`player:reduce_equipment_cooldown()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#reduce_equipment_cooldown)
+
+<br><br>
+
+---
+
+## Static Methods
+
+<a name="get_client"></a>
+```lua
+Player.get_client() -> Player object or nil
+```
+
+Returns the Player object of this game client, or `nil` if it does not exist.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="get_host"></a>
+```lua
+Player.get_host() -> Player object or nil
+```
+
+Returns the Player object of the lobby host, or `nil` if it does not exist.  
+Returns `nil` if not online.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="get_from_name"></a>
+```lua
+Player.get_from_name(name) -> Player object or nil
+```
+
+Returns the Player object with the given name (for `oP` instances, the variable is `user_name`), or `nil` if they do not exist.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `name`        | string   | The name of the player to get. |
+
+<br><br>
+
+---
+
+## Instance Methods
+
+<a name="get_equipment"></a>
+```lua
+player:get_equipment() -> Equipment object
+```
+
+Returns the [Equipment object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment) of the player's current equipment.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="get_equipment_cooldown"></a>
+```lua
+player:get_equipment_cooldown() -> number
+```
+
+Returns the cooldown of the player's current equipment.  
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="reduce_equipment_cooldown"></a>
+```lua
+player:reduce_equipment_cooldown(other) -> void
+```
+
+Reduces the cooldown of the player's current equipment by the specified amount.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `amount`      | number   | The amount to reduce by (in frames). |
