@@ -118,7 +118,7 @@ Returns the first Instance object of the specified object_index(es), or `nil` if
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | number(s), Object object(s), or table | A variable amount of GameMaker object IDs to check. <br>Alternatively, a table containing them can be provided. |
+| `...`         | number(s), Object object(s), or table | A variable amount of objects to check. <br>Alternatively, a table containing them can be provided. |
 
 <br><br>
 
@@ -133,7 +133,7 @@ and a boolean that is `true` if the table is _not_ empty.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | number(s), Object object(s), or table | A variable amount of GameMaker object IDs to check. <br>Alternatively, a table containing them can be provided. |
+| `...`         | number(s), Object object(s), or table | A variable amount of objects to check. <br>Alternatively, a table containing them can be provided. |
 
 <br><br>
 
@@ -239,3 +239,45 @@ It is automatically deleted upon the instance's destruction.
 | `[mod_id]`    | string   | If specified, pulls tables from another mod with the ID `mod_id`. |
 
 <br><br>
+
+<a name="is_colliding"></a>
+```lua
+instance:is_colliding(obj, x, y) -> bool
+```
+
+Returns `true` if the instance is colliding with _any_ instance of the specified object_index.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `obj`         | number or Object object | The object to check. |
+| `x`           | number   | The x position to check at. <br>Uses the instances current position by default. |
+| `y`           | number   | The y position to check at. <br>Uses the instances current position by default. |
+
+<br><br>
+
+<a name="get_collisions"></a>
+```lua
+instance:get_collisions(...) -> table, bool
+```
+
+Returns a table of all Instance objects of the specified object_index(es) that this instance is colliding with,  
+and a boolean that is `true` if the table is _not_ empty.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `...`         | number(s) or Object object(s) | A variable amount of objects to check. <br>Alternatively, a table containing them can be provided. |
+
+<br><br>
+
+<a name="draw_collision"></a>
+```lua
+instance:draw_collision() -> void
+```
+
+Draws this instance's collision box.  
+You must place this within a Draw event to work.  
+
+**Parameters:**  
+None
