@@ -85,7 +85,7 @@ None
 
 <a name="reduce_equipment_cooldown"></a>
 ```lua
-player:reduce_equipment_cooldown(other) -> void
+player:reduce_equipment_cooldown(amount) -> void
 ```
 
 Reduces the cooldown of the player's current equipment by the specified amount.
