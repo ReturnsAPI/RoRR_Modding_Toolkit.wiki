@@ -17,8 +17,6 @@ wip
   * [`array:contains`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#contains)
   * [`array:sort`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#sort)
 
-* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#callbacks)
-
 <br><br>
 
 ---
@@ -27,62 +25,30 @@ wip
 
 <a name="new"></a>
 ```lua
-Array.new(namespace, identifier, [no_log]) -> Item object
+Array.new([size], [value]) -> Array object
 ```
 
-Creates a new item with the given namespace and identifier if it does not already exist.  
-Returns the Item object, or `nil` if the item already exists.  
+Returns a newly created GameMaker array.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `namespace`   | string   | The namespace for the item. |
-| `identifier`  | string   | The identifier for the item. |
-| `[no_log]`    | bool     | If `true`, an item log will not be created. <br>`false` by default. |
-
-<br><br>
-
-<a name="find"></a>
-```lua
-Array.find(namespace, [identifier]) -> Item object
-```
-
-Returns an Item object of the item to search for.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `namespace`   | string   | The namespace the item is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
-| `[identifier]` | string  | The identifier of the item. <br>Optional if provided in `namespace` already. |
-
-<br><br>
-
-<a name="get_random"></a>
-```lua
-Array.get_random(...) -> Item object
-```
-
-Returns a random Item object from the specified tier(s), or from all tiers if `...` is empty.  
-There are no weightings between multiple tiers.  
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `...`         | number   | A variable amount of [tiers](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#TIER). <br>If unspecified, picks from all items. |
+| `[size]`      | number   | The size of the array. <br>`0` by default. |
+| `[value]`     | any      | The value to populate the array with. <br>`0` by default. |
 
 <br><br>
 
 <a name="wrap"></a>
 ```lua
-Array.wrap(item_id) -> Item object
+Array.wrap(array) -> Array object
 ```
 
-Returns an Item object from the given item ID.
+Returns an Array object from the given GameMaker array.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `item_id`     | number   | The item ID.    |
+| `array`       | GM array | The array to wrap. |
 
 <br><br>
 
