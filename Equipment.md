@@ -79,7 +79,7 @@ Returns an Equipment object of the equipment to search for.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `namespace`   | string   | The namespace the equipment is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-foreignFruit`). |
+| `namespace`   | string   | The namespace the equipment is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-snowglobe`). |
 | `[identifier]` | string  | The identifier of the equipment. <br>Optional if provided in `namespace` already. |
 
 <br><br>
