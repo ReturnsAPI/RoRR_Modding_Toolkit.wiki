@@ -56,146 +56,140 @@ Returns an Array object from the given GameMaker array.
 
 ## Instance Methods
 
-<a name="create"></a>
+<a name="get"></a>
 ```lua
-array:create(x, y, [target]) -> Instance object
+array:get(index) -> any
 ```
 
-Spawns and returns an item drop. 
+Returns the value at the specified index, starting at `0`.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `x`           | number   | The x spawn coordinate. |
-| `y`           | number   | The y spawn coordinate. |
-| `[target]`    | Instance | The target instance's position to move the drop towards. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around spawn location. |
+| `index`       | number   | The position to get at. |
 
 <br><br>
 
-<a name="add_callback"></a>
+<a name="set"></a>
 ```lua
-array:add_callback(callback, func, [all_damage]) -> void
+array:set(index, value) -> void
 ```
 
-Registers a callback for the item.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#callbacks).
+Sets the value at the specified index, starting at `0`.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `callback`    | string   | The type of callback to register (listed below). |
-| `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
-| `[all_damage]` | function | Whether or not the callback should also be called by damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
-
-**Callbacks:**  
-You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
-| **Callback** |            **Arguments**           | **Description** |
-| ------------ | ---------------------------------- | --------------- |
-| "onPickup"   | `actor, stack_count`               | Called when a stack is added. <br>`stack_count` is the amount after pickup. |
-| "onRemove"   | `actor, stack_count`               | Called when a stack is removed. <br>`stack_count` is the amount before removal. |
-| "onStatRecalc" | `actor, stack_count`             | Called when this actor's stats are recalculated. <br>Use this for items that modify stats. |
-| "onPostStatRecalc" | `actor, stack_count`         | Called after `onStatRecalc` has been called for all items. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
-| "onBasicUse" | `actor, stack_count`               | Called whenever the primary skill is used. |
-| "onAttack"   | `actor, damager, stack_count`      | Called whenever an attack damager that can proc is created. |
-| "onPostAttack" | `actor, damager, stack_count`    | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
-| "onHit"      | `actor, victim, damager, stack_count` | Called whenever an attack damager that can proc hits a target. |
-| "onKill"     | `actor, victim, stack_count`       | Called when this actor kills a target. |
-| "onDamaged"  | `actor, damager, stack_count`      | Called when this actor takes damage. |
-| "onDamageBlocked" | `actor, damager, stack_count` | Called when this actor blocks damage. |
-| "onHeal"     | `actor, amount, stack_count`       | Called when this actor is healed.<br>`amount` is the raw heal value. |
-| "onShieldBreak" | `actor, stack_count`            | Called when this actor loses all their shield. |
-| "onInteract" | `actor, interactable, stack_count` | Called when this actor uses an interactable. |
-| "onEquipmentUse" | `actor, equipment, stack_count` | Called when this actor uses an equipment item. |
-| "onNewStage" | `actor, stack_count`           | Called upon entering a new stage. |
-| "onStep"     | `actor, stack_count`           | Called every frame. |
-| "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
+| `index`       | number   | The position to set at. |
+| `value`       | any      | The value to set. |
 
 <br><br>
 
-<a name="set_sprite"></a>
+<a name="size"></a>
 ```lua
-array:set_sprite(sprite) -> void
+array:size() -> number
 ```
 
-Sets the sprite of the item and its log (if it exists).
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `sprite`      | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Resources).
-
-<br><br>
-
-<a name="set_tier"></a>
-```lua
-array:set_tier(tier) -> void
-```
-
-Sets the tier of the item and performs relevant actions:
-* Adds it to the corresponding loot pool (and removes it from its old one).
-* Positions the log at the end of the correct tier group when viewing in Logs and Unlockables (if applicable).
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `tier`        | number   | The [tier](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#TIER) to set it to.
-
-<br><br>
-
-<a name="set_loot_tags"></a>
-```lua
-array:set_loot_tags(...) -> void
-```
-
-Sets the loot tags of the item.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `...`         | number(s) | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#LOOT_TAG) to add.
-
-<br><br>
-
-<a name="is_unlocked"></a>
-```lua
-array:is_unlocked() -> bool
-```
-
-Returns `true` if the item is unlocked, or has no unlock achievement.
+Returns the size (length) of the array.
 
 **Parameters:**  
 None
 
 <br><br>
 
-<a name="add_achievement"></a>
+<a name="resize"></a>
 ```lua
-array:add_achievement([progress_req], [single_run]) -> void
+array:resize(size) -> void
 ```
 
-Creates an achievement for the item.  
-The item will be locked until it is completed.  
+Resizes the array.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `[progress_req]` | number | The amount of progress required to gain the achievement. <br>`1` by default. |
-| `[single_run]` | bool | If `true`, progress will reset on a new run. <br>`false` by default. |
+| `size`        | number   | The new size of the array. |
 
 <br><br>
 
-<a name="progress_achievement"></a>
+<a name="push"></a>
 ```lua
-array:progress_achievement([amount]) -> void
+array:push(...) -> void
 ```
 
-Adds progress towards the item's achievement.  
-The item will be unlocked when the progress requirement is reached.  
+Appends values to the end of the array.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `[amount]`    | number | The amount of progress to add. <br>`1` by default. |
+| `...`         | any      | A variable amount of values to push. |
+
+<br><br>
+
+<a name="pop"></a>
+```lua
+array:pop() -> any
+```
+
+Removes and returns the last element of the array.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="insert"></a>
+```lua
+array:insert(index, value) -> void
+```
+
+Inserts a value at the specified index, starting at `0`.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `index`       | number   | The position to insert at. |
+| `value`       | any      | The value to insert. |
+
+<br><br>
+
+<a name="delete"></a>
+```lua
+array:delete(index) -> void
+```
+
+Deletes the value at the specified index, starting at `0`.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `index`       | number   | The position to delete at. |
+
+<br><br>
+
+<a name="clear"></a>
+```lua
+array:clear() -> void
+```
+
+Deletes all elements of the array and resizes it to 0.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="contains"></a>
+```lua
+array:contains(value, [offset], [length]) -> bool
+```
+
+Returns `true` if the array contains the specified value.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `value`       | number   | The value to search for. |
+| `value`       | number   | The value to search for. |
 
 <br><br>
 
