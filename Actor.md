@@ -1,4 +1,4 @@
-Actor RMT objects are a child of [Instance]() objects, and can use their instance methods.
+Actor RMT objects are children of [Instance]() objects, and can use their instance methods.
 
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#enums)
   * [`Actor.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_KIND)
