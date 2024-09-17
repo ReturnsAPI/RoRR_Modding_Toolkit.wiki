@@ -189,34 +189,19 @@ Returns `true` if the array contains the specified value.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `value`       | number   | The value to search for. |
-| `value`       | number   | The value to search for. |
+| `[offset]`    | number   | The starting index of a subset to search in (`0`-based). |
+| `[length]`    | number   | The length of a subset to search in. |
 
 <br><br>
 
----
+<a name="sort"></a>
+```lua
+array:sort([descending]) -> void
+```
 
-## Callbacks
+Sorts the array.
 
-Alternative to [`array:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#add_callback).  
-(`func` parameters can be found there)  
-
-`all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
-
-`array:onPickup(func)`  
-`array:onRemove(func)`  
-`array:onStatRecalc(func)`  
-`array:onPostStatRecalc(func)`  
-`array:onBasicUse(func)`  
-`array:onAttack(func, all_damage)`  
-`array:onPostAttack(func, all_damage)`  
-`array:onHit(func, all_damage)`  
-`array:onKill(func)`  
-`array:onDamaged(func)`  
-`array:onDamageBlocked(func)`  
-`array:onHeal(func)`  
-`array:onShieldBreak(func)`  
-`array:onInteract(func)`  
-`array:onEquipmentUse(func)`  
-`array:onNewStage(func)`  
-`array:onStep(func)`  
-`array:onDraw(func)`  
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `[descending]` | bool    | If `true`, will sort in descending order. |
