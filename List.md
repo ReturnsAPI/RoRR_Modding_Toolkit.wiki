@@ -1,4 +1,5 @@
-This object type allows for easier manipulation of GameMaker DS Lists.
+This object type allows for easier manipulation of GameMaker DS Lists.  
+DS Lists should always be destroyed once they are no longer in use.  
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#static-methods)
   * [`List.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#new)
