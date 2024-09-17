@@ -1,5 +1,3 @@
-wip
-
 * [**Tables**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#tables)
   * [`Instance.chests`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#chests)
   * [`Instance.shops`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#shops)
