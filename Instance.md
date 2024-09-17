@@ -84,7 +84,7 @@ Instance.exists(inst) -> bool
 ```
 
 Returns `true` if the instance exists, and `false` otherwise.  
-Also exists as an instance method.  
+Also exists as an [instance method](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#exists).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -99,7 +99,7 @@ Instance.destroy(inst) -> void
 ```
 
 Destroys the specified instance.  
-Also exists as an instance method.  
+Also exists as an [instance method](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#destroy).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -187,7 +187,7 @@ instance:exists() -> bool
 ```
 
 Returns `true` if the instance exists, and `false` otherwise.  
-Also exists as a static method.  
+Also exists as a [static method](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-exists).  
 
 **Parameters:**  
 None
@@ -200,7 +200,7 @@ instance:destroy() -> void
 ```
 
 Destroys the instance.  
-Also exists as a static method.  
+Also exists as a [static method](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-destroy).  
 
 **Parameters:**  
 None
