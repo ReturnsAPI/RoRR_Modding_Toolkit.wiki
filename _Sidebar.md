@@ -1,4 +1,3 @@
-# Sidebar
 - ### [Home](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki)
 
     <details>
