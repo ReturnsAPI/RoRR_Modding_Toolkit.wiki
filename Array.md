@@ -191,7 +191,7 @@ Returns `true` if the array contains the specified value.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `value`       | number   | The value to search for. |
+| `value`       | any      | The value to search for. |
 | `[offset]`    | number   | The starting index of a subset to search in (`0`-based). |
 | `[length]`    | number   | The length of a subset to search in. |
 
