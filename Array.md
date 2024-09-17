@@ -1,0 +1,318 @@
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#static-methods)
+  * [`Array.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#new)
+  * [`Array.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#wrap)
+
+* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#instance-methods)
+  * [`array:`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#)
+  * [`array:`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#)
+  * [`array:`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#)
+
+* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#callbacks)
+
+<br><br>
+
+---
+
+## Enums
+
+<a name="ARRAY"></a>
+```lua
+Array.ARRAY = {
+    namespace       = 0,
+    identifier      = 1,
+    token_name      = 2,
+    token_text      = 3,
+    on_acquired     = 4,
+    on_removed      = 5,
+    tier            = 6,
+    sprite_id       = 7,
+    object_id       = 8,
+    item_log_id     = 9,
+    achievement_id  = 10,
+    is_hidden       = 11,
+    effect_display  = 12,
+    actor_component = 13,
+    loot_tags       = 14,
+    is_new_item     = 15
+}
+```
+
+<a name="TIER"></a>
+```lua
+Array.TIER = {
+    common      = 0,
+    uncommon    = 1,
+    rare        = 2,
+    equipment   = 3,
+    boss        = 4,
+    special     = 5,
+    food        = 6,
+    notier      = 7
+}
+```
+
+<a name="LOOT_TAG"></a>
+```lua
+Array.LOOT_TAG = {
+    category_damage                 = 1 << 0,
+    category_healing                = 1 << 1,
+    category_utility                = 1 << 2,
+    equipment_blacklist_enigma      = 1 << 3,
+    equipment_blacklist_chaos       = 1 << 4,
+    equipment_blacklist_activator   = 1 << 5,
+    item_blacklist_engi_turrets     = 1 << 6,
+    item_blacklist_vendor           = 1 << 7,
+    item_blacklist_infuser          = 1 << 8
+}
+```
+
+<a name="TYPE"></a>
+```lua
+Array.TYPE = {
+    all         = 0,
+    real        = 1,
+    temporary   = 2
+}
+```
+
+<br><br>
+
+---
+
+## Static Methods
+
+<a name="new"></a>
+```lua
+Array.new(namespace, identifier, [no_log]) -> Item object
+```
+
+Creates a new item with the given namespace and identifier if it does not already exist.  
+Returns the Item object, or `nil` if the item already exists.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `namespace`   | string   | The namespace for the item. |
+| `identifier`  | string   | The identifier for the item. |
+| `[no_log]`    | bool     | If `true`, an item log will not be created. <br>`false` by default. |
+
+<br><br>
+
+<a name="find"></a>
+```lua
+Array.find(namespace, [identifier]) -> Item object
+```
+
+Returns an Item object of the item to search for.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `namespace`   | string   | The namespace the item is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
+| `[identifier]` | string  | The identifier of the item. <br>Optional if provided in `namespace` already. |
+
+<br><br>
+
+<a name="get_random"></a>
+```lua
+Array.get_random(...) -> Item object
+```
+
+Returns a random Item object from the specified tier(s), or from all tiers if `...` is empty.  
+There are no weightings between multiple tiers.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `...`         | number   | A variable amount of [tiers](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#TIER). <br>If unspecified, picks from all items. |
+
+<br><br>
+
+<a name="wrap"></a>
+```lua
+Array.wrap(item_id) -> Item object
+```
+
+Returns an Item object from the given item ID.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `item_id`     | number   | The item ID.    |
+
+<br><br>
+
+---
+
+## Instance Methods
+
+<a name="create"></a>
+```lua
+array:create(x, y, [target]) -> Instance object
+```
+
+Spawns and returns an item drop. 
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `x`           | number   | The x spawn coordinate. |
+| `y`           | number   | The y spawn coordinate. |
+| `[target]`    | Instance | The target instance's position to move the drop towards. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around spawn location. |
+
+<br><br>
+
+<a name="add_callback"></a>
+```lua
+array:add_callback(callback, func, [all_damage]) -> void
+```
+
+Registers a callback for the item.  
+Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#callbacks).
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `callback`    | string   | The type of callback to register (listed below). |
+| `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
+| `[all_damage]` | function | Whether or not the callback should also be called by damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
+
+**Callbacks:**  
+You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
+| **Callback** |            **Arguments**           | **Description** |
+| ------------ | ---------------------------------- | --------------- |
+| "onPickup"   | `actor, stack_count`               | Called when a stack is added. <br>`stack_count` is the amount after pickup. |
+| "onRemove"   | `actor, stack_count`               | Called when a stack is removed. <br>`stack_count` is the amount before removal. |
+| "onStatRecalc" | `actor, stack_count`             | Called when this actor's stats are recalculated. <br>Use this for items that modify stats. |
+| "onPostStatRecalc" | `actor, stack_count`         | Called after `onStatRecalc` has been called for all items. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
+| "onBasicUse" | `actor, stack_count`               | Called whenever the primary skill is used. |
+| "onAttack"   | `actor, damager, stack_count`      | Called whenever an attack damager that can proc is created. |
+| "onPostAttack" | `actor, damager, stack_count`    | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
+| "onHit"      | `actor, victim, damager, stack_count` | Called whenever an attack damager that can proc hits a target. |
+| "onKill"     | `actor, victim, stack_count`       | Called when this actor kills a target. |
+| "onDamaged"  | `actor, damager, stack_count`      | Called when this actor takes damage. |
+| "onDamageBlocked" | `actor, damager, stack_count` | Called when this actor blocks damage. |
+| "onHeal"     | `actor, amount, stack_count`       | Called when this actor is healed.<br>`amount` is the raw heal value. |
+| "onShieldBreak" | `actor, stack_count`            | Called when this actor loses all their shield. |
+| "onInteract" | `actor, interactable, stack_count` | Called when this actor uses an interactable. |
+| "onEquipmentUse" | `actor, equipment, stack_count` | Called when this actor uses an equipment item. |
+| "onNewStage" | `actor, stack_count`           | Called upon entering a new stage. |
+| "onStep"     | `actor, stack_count`           | Called every frame. |
+| "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
+
+<br><br>
+
+<a name="set_sprite"></a>
+```lua
+array:set_sprite(sprite) -> void
+```
+
+Sets the sprite of the item and its log (if it exists).
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `sprite`      | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Resources).
+
+<br><br>
+
+<a name="set_tier"></a>
+```lua
+array:set_tier(tier) -> void
+```
+
+Sets the tier of the item and performs relevant actions:
+* Adds it to the corresponding loot pool (and removes it from its old one).
+* Positions the log at the end of the correct tier group when viewing in Logs and Unlockables (if applicable).
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `tier`        | number   | The [tier](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#TIER) to set it to.
+
+<br><br>
+
+<a name="set_loot_tags"></a>
+```lua
+array:set_loot_tags(...) -> void
+```
+
+Sets the loot tags of the item.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `...`         | number(s) | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#LOOT_TAG) to add.
+
+<br><br>
+
+<a name="is_unlocked"></a>
+```lua
+array:is_unlocked() -> bool
+```
+
+Returns `true` if the item is unlocked, or has no unlock achievement.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="add_achievement"></a>
+```lua
+array:add_achievement([progress_req], [single_run]) -> void
+```
+
+Creates an achievement for the item.  
+The item will be locked until it is completed.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `[progress_req]` | number | The amount of progress required to gain the achievement. <br>`1` by default. |
+| `[single_run]` | bool | If `true`, progress will reset on a new run. <br>`false` by default. |
+
+<br><br>
+
+<a name="progress_achievement"></a>
+```lua
+array:progress_achievement([amount]) -> void
+```
+
+Adds progress towards the item's achievement.  
+The item will be unlocked when the progress requirement is reached.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `[amount]`    | number | The amount of progress to add. <br>`1` by default. |
+
+<br><br>
+
+---
+
+## Callbacks
+
+Alternative to [`array:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#add_callback).  
+(`func` parameters can be found there)  
+
+`all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
+
+`array:onPickup(func)`  
+`array:onRemove(func)`  
+`array:onStatRecalc(func)`  
+`array:onPostStatRecalc(func)`  
+`array:onBasicUse(func)`  
+`array:onAttack(func, all_damage)`  
+`array:onPostAttack(func, all_damage)`  
+`array:onHit(func, all_damage)`  
+`array:onKill(func)`  
+`array:onDamaged(func)`  
+`array:onDamageBlocked(func)`  
+`array:onHeal(func)`  
+`array:onShieldBreak(func)`  
+`array:onInteract(func)`  
+`array:onEquipmentUse(func)`  
+`array:onNewStage(func)`  
+`array:onStep(func)`  
+`array:onDraw(func)`  
