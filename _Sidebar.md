@@ -2,34 +2,55 @@
 - ### [Home](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki)
 
     <details>
-     <summary href="https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor"><i>Survivor Creation<i></summary>
-      <a href="https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor"> Survivor </a>
-<a href="https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor"> Survivor </a>
-<a href="https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor"> Survivor </a>
+    <summary><i>Survivor Creation<i></summary>
 
-- ### Other Creation
+    - [Survivor](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor)
+    - [Survivor Log](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor_Log)
+    - [Skill](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill)
+    - [State](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/State)
+
+    </details>
+    <details>
+    <summary><i>Other Creation<i></summary>
+
     - [Item](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item)
     - [Equipment](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment)
     - [Artifact](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Artifact)
     - [Object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object)
     - [Buff](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/%5Bv1.0.16%5D-Buff)
 
-- ### [Instance](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance)
-    - [Actor](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor)
-        - [Damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager) 
-    - [Player](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player)
+    </details>
+    <details>
+    <summary><i>Instance<i></summary>
 
-- ### Ressources
+    - [Instance](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance)
+    - [Actor](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor)
+    - [Player](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player)
+    - [Damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager) 
+
+    </details>
+    <details>
+    <summary><i>Resource<i></summary>
+
     - [Language](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Language)
     - [Color](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color)
     - [Resources](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/%5Bv1.0.16%5D-Resources)
 
-- ### [Helper](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper)
+    </details>
+    <details>
+    <summary><i>Helpers<i></summary>
+
+    - [Helper](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper)
     - [Alarm](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/%5Bv1.0.16%5D-Alarm)
     - [Net](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net)
     - [Initialize](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Initialize)
     - [Callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/%5Bv1.0.16%5D-Callback)
 
-- ### RMT Stuff
+    </details>
+    <details>
+    <summary><i>RMT Details<i></summary>
+
     - [Class](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Class)
     - [RMT Objects (Wrappers)](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/RMT-Objects-(Wrappers))
+
+    </details>
