@@ -48,7 +48,7 @@ Returns an Array object from the given GameMaker array.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `array`       | GM array | The array to wrap. |
+| `array`       | array    | The array to wrap. |
 
 <br><br>
 
