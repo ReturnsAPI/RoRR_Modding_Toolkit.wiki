@@ -9,6 +9,7 @@ Player RMT objects are children of both [Instance](https://github.com/RoRRModdin
   * [`player:get_equipment()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_equipment)
   * [`player:get_equipment_cooldown()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_equipment_cooldown)
   * [`player:reduce_equipment_cooldown()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#reduce_equipment_cooldown)
+  * [`player:get_equipment_use_direction()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_equipment_use_direction)
 
 <br><br>
 
@@ -94,3 +95,17 @@ Reduces the cooldown of the player's current equipment by the specified amount.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `amount`      | number   | The amount to reduce by (in frames). |
+
+<br><br>
+
+<a name="get_equipment_use_direction"></a>
+```lua
+player:get_equipment_use_direction() -> number, bool
+```
+
+Returns the direction to use the equipment in.  
+The first return value is either `1.0` (right) or `-1.0` (left).  
+The second return value is either `true` (right) or `false` (left).
+
+**Parameters:**  
+None
