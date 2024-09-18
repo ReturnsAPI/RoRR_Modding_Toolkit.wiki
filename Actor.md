@@ -425,7 +425,7 @@ Returns the number of stacks of the specified buff the actor has.
 
 <br><br>
 
-<a name=""></a>
+<a name="get_skill"></a>
 ```lua
 actor:get_skill(slot) -> Skill object
 ```
@@ -439,7 +439,7 @@ Returns the Skill object of the currently active skill in the specified slot.
 
 <br><br>
 
-<a name=""></a>
+<a name="enter_state"></a>
 ```lua
 actor:enter_state(state) -> void
 ```
