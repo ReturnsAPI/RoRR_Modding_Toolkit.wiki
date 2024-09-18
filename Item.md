@@ -133,7 +133,7 @@ Returns an Item object of the item to search for.
 Item.find_all(filter) -> table, bool
 ```
 
-Returns a table of Item objects matching the specified filter,
+Returns a table of Item objects matching the specified filter,  
 and a boolean that is `true` if the table is not empty.
 
 **Parameters:**  
