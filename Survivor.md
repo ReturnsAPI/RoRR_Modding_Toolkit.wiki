@@ -77,15 +77,15 @@ Example use
 ```lua
 my_survivor = Survivor.new("RMT", "my_survivor")
 
-my_survivor:OnInit(function (inst)
+my_survivor:onInit(function (inst)
 	-- this code will execute when the player instance is initiliased
 	-- inst is the player instance
 end)
-my_survivor:OnStep(function (inst)
+my_survivor:onStep(function (inst)
 	-- this code will execute every frame
 	-- inst is the player instance
 end)
-my_survivor:OnRemove(function (inst)
+my_survivor:onRemove(function (inst)
 	-- no idea what it does (probably when your survivor is removed)
 	-- inst is the player instance
 end)
