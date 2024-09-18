@@ -8,7 +8,7 @@
   * [`Item.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#new)
   * [`Item.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#find)
   * `Item.find_all` (not implemented yet)
-  * `Item.find_rarity` (not re-implemented yet)
+  * `Item.find_tier` (not re-implemented yet)
   * [`Item.get_random`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#get_random)
   * [`Item.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#wrap)
 
