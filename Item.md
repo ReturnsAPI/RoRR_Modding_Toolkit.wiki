@@ -7,8 +7,7 @@
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
   * [`Item.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#new)
   * [`Item.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#find)
-  * `Item.find_all` (not implemented yet)
-  * `Item.find_tier` (not re-implemented yet)
+  * [`Item.find_all`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#find_all)
   * [`Item.get_random`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#get_random)
   * [`Item.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#wrap)
 
@@ -126,6 +125,21 @@ Returns an Item object of the item to search for.
 | ------------- | -------- | --------------- |
 | `namespace`   | string   | The namespace the item is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
 | `[identifier]` | string  | The identifier of the item. <br>Optional if provided in `namespace` already. |
+
+<br><br>
+
+<a name="find_all"></a>
+```lua
+Item.find_all(filter) -> table, bool
+```
+
+Returns a table of Item objects matching the specified filter,
+and a boolean that is `true` if the table is not empty.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `filter`      | string or number | Namespace (e.g., `ror`) or [Item.TIER](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG) |
 
 <br><br>
 
