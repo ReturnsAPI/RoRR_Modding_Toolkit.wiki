@@ -50,7 +50,7 @@ Creates a new skill object with the specified namespace and identifier, or retur
 | ------------- | -------- | --------------- |
 | namespace     | string   | The `namespace of your skill`, should be unique to your modding team. |
 | identifier    | string   | The `identifier of your skill`. `namespace-identifier` pairs should be unique. |
-| cooldown      | number   | The cooldown of your skill. |
+| cooldown      | number   | The cooldown of your skill (in frames). |
 | damage        | number   | The damage of your skill. This is multiplicative with base survivor damage. |
 | sprite_id     | number   | The sprite_id of your sprite containing your skill icons. |
 |sprite_subimage| number   | The sub_image index for this specific skill's icon. |
@@ -117,7 +117,7 @@ Sets the base properties of the skill.
 | sprite        | number   | The sprite_id of your sprite containing your skill icons. |
 | subimage      | number   | The sub_image index for this specific skill's icon. |
 | damage        | number   | The damage multiplier of the skill. |
-| cooldown      | number   | The cooldown of the skill in frames |
+| cooldown      | number   | The cooldown of the skill (in frames). |
 
 These next 2 function let you set skill properties separately
 
