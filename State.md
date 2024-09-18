@@ -75,4 +75,4 @@ state:onGetInterruptPriority(func) -> nil
 Adds a function call to the specific callback.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| func          | function | The function that will get called on callback|
+| func          | function | The function that will get called on callback. <br>The arguments for the function are `actor, data`. |
