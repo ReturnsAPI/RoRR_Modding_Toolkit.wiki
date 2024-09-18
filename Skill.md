@@ -100,7 +100,7 @@ skill:onUnequipped(func) -> nil
 Adds a function to  the specific callback of the skill.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| func          | function | This function will be called when the callback is triggered. |
+| func          | function | This function will be called when the callback is triggered. <br>The arguments for the function are `actor, skill, index`. |
 
 <br>
 
