@@ -17,7 +17,7 @@
   * [`equipment:is_unlocked`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#is_unlocked)
   * [`equipment:add_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#add_achievement)
   * [`equipment:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#progress_achievement)
-  * `equipment:toggle_loot` (not re-implemented yet)
+  * [`equipment:toggle_loot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#toggle_loot)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#callbacks)
 
@@ -253,6 +253,21 @@ The equipment will be unlocked when the progress requirement is reached.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `[amount]`    | number | The amount of progress to add. <br>`1` by default. |
+
+<br><br>
+
+<a name="toggle_loot"></a>
+```lua
+equipment:toggle_loot(enabled) -> void
+```
+
+Toggles whether or not the equipment can drop as loot.  
+It does so by adding/removing from its loot pools.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `enabled`     | bool     | `true` - The equipment can appear as loot. <br>`false` - The equipment cannot appear as loot. |
 
 <br><br>
 
