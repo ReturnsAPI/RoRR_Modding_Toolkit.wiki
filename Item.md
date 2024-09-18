@@ -139,7 +139,7 @@ and a boolean that is `true` if the table is not empty.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `filter`      | string or number | Namespace (e.g., `ror`) or [Item.TIER](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG) |
+| `filter`      | string or number | Namespace (e.g., `ror`) or [`Item.TIER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER) |
 
 <br><br>
 
