@@ -20,7 +20,7 @@
   * [`item:is_unlocked`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#is_unlocked)
   * [`item:add_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#add_achievement)
   * [`item:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#progress_achievement)
-  * `item:toggle_loot` (not re-implemented yet)
+  * [`item:toggle_loot](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#toggle_loot)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks)
 
@@ -316,6 +316,21 @@ The item will be unlocked when the progress requirement is reached.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `[amount]`    | number | The amount of progress to add. <br>`1` by default. |
+
+<br><br>
+
+<a name="toggle_loot"></a>
+```lua
+item:toggle_loot(enabled) -> void
+```
+
+Toggles whether or not the item can drop as loot.  
+It does so by adding/removing from its loot pools.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `enabled`     | bool     | `true` - The item can appear as loot. <br>`false` - The item cannot appear as loot. |
 
 <br><br>
 
