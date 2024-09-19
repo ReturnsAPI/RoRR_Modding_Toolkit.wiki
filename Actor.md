@@ -452,7 +452,7 @@ Returns the struct of the active skill in the specified slot.
 | ------------- | -------- | --------------- |
 | `slot`        | number   | The [skill slot](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#SKILL) to check. |
 
-**Fields:**
+**Struct fields:**
 |       **Field**       | **Type** | **Description** |
 | --------------------- | -------- | --------------- |
 | animation             | number   | 
