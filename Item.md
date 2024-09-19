@@ -9,6 +9,7 @@
   * [`Item.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#find)
   * [`Item.find_all`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#find_all)
   * [`Item.get_random`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#get_random)
+  * [`Item.spawn_crate`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#spawn_crate)
   * [`Item.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#wrap)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
@@ -155,6 +156,24 @@ There are no weightings between multiple tiers.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `...`         | number   | A variable amount of [tiers](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER). <br>If unspecified, picks from all items. |
+
+<br><br>
+
+<a name="spawn_crate"></a>
+```lua
+Item.spawn_crate(x, y, tier, [items]) -> Instance object
+```
+
+Spawns a command crate on the ground below the given position.
+The contents of the crate can be replaced with an array of Item IDs/Item objects.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `x`           | number   | The x position to spawn at.
+| `y`           | number   | The y position to spawn at.
+| `tier`        | number   | The [`Item.TIER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER) of the crate. <br>Determines appearance and default contents.
+| `[items]`     | table    | The contents to replace the base item pool with.
 
 <br><br>
 
