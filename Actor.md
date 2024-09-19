@@ -456,19 +456,19 @@ Returns the struct of the active skill in the specified slot.
 |       **Field**       | **Type** | **Description** |
 | --------------------- | -------- | --------------- |
 | animation             | number   | 
-| cooldown              | number   | 
-| cooldown_base         | number   | 
+| cooldown              | number   | The current cooldown of the skill. <br>Recalculated `onStatRecalc` (presumably).
+| cooldown_base         | number   | The original cooldown (before items, etc).
 | cooldown_reset_frame  | number   | 
-| damage                | number   | 
-| description           | string   | 
-| disable_stock_regen   | bool     | 
-| max_stock             | number   | 
-| name                  | string   | 
-| skill_id              | number   | 
-| slot_index            | number   | 
-| sprite                | sprite   | 
-| stock                 | number   | 
-| subimage              | number   | 
+| damage                | number   | The damage coefficient of the skill.
+| description           | string   | The translation string for the description (e.g., `skill.banditX.description`).
+| disable_stock_regen   | bool     | If `true`, stocks will not regenerate.
+| max_stock             | number   | The maximum stock.
+| name                  | string   | The translation string for the name (e.g., `skill.banditX.name`).
+| skill_id              | number   | The ID of the skill.
+| slot_index            | number   | The current [slot](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#SKILL) of the skill.
+| sprite                | sprite   | The sprite to use for the skill icon.
+| stock                 | number   | The current stock.
+| subimage              | number   | The image_index of the sprite to use.
 | use_next_frame        | number   | 
 
 <br><br>
