@@ -30,6 +30,7 @@ Actor RMT objects are children of [Instance](https://github.com/RoRRModdingToolk
   * [`actor:buff_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_remove)
   * [`actor:buff_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_stack_count)
   * [`actor:get_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_skill)
+  * [`actor:get_active_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_active_skill)
   * [`actor:enter_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#enter_state)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks)
@@ -436,6 +437,25 @@ Returns the Skill object of the currently active skill in the specified slot.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `slot`        | number   | The [skill slot](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#SKILL) to check. |
+
+<br><br>
+
+<a name="get_active_skill"></a>
+```lua
+actor:get_active_skill(slot) -> struct
+```
+
+Returns the struct of the active skill in the specified slot.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `slot`        | number   | The [skill slot](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#SKILL) to check. |
+
+**Fields:**
+|   **Field**   | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| todo
 
 <br><br>
 
