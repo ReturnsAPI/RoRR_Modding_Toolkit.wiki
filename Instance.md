@@ -3,6 +3,7 @@
   * [`Instance.shops`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#shops)
   * [`Instance.teleporters`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#teleporters)
   * [`Instance.projectiles`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#projectiles)
+  * [`Instance.worm_bodies`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#worm_bodies)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-methods)
   * [`Instance.exists()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-exists)
@@ -67,6 +68,14 @@ Instance.projectiles = {
     gm.constants.oGuardBulletNoSync, gm.constants.oGuardBullet,
     gm.constants.oBugBulletNoSync, gm.constants.oBugBullet,
     gm.constants.oScavengerBulletNoSync, gm.constants.oScavengerBullet
+}
+```
+
+<a name="worm_bodies"></a>
+```lua
+Instance.worm_bodies = {
+    gm.constants.oWormBody,
+    gm.constants.oWurmBody
 }
 ```
 
