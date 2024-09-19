@@ -23,3 +23,17 @@ Example:
     }
 }
 ```
+
+<br><br>
+
+<a name="translate_token"></a>
+```lua
+Language.translate_token(token) -> string or nil
+```
+
+Returns the actual text of the localization token in the current language.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `token`       | string   | The localization token (e.g., `item.barbedWire.name`)
