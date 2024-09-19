@@ -453,9 +453,23 @@ Returns the struct of the active skill in the specified slot.
 | `slot`        | number   | The [skill slot](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#SKILL) to check. |
 
 **Fields:**
-|   **Field**   | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| todo
+|       **Field**       | **Type** | **Description** |
+| --------------------- | -------- | --------------- |
+| animation             | number   | 
+| cooldown              | number   | 
+| cooldown_base         | number   | 
+| cooldown_reset_frame  | number   | 
+| damage                | number   | 
+| description           | string   | 
+| disable_stock_regen   | bool     | 
+| max_stock             | number   | 
+| name                  | string   | 
+| skill_id              | number   | 
+| slot_index            | number   | 
+| sprite                | sprite   | 
+| stock                 | number   | 
+| subimage              | number   | 
+| use_next_frame        | number   | 
 
 <br><br>
 
