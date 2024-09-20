@@ -14,7 +14,7 @@ Interactable RMT objects are children of [Object](https://github.com/RoRRModding
   * [`interactable:get_card`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#get_card)
   * [`interactable:add_to_stage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#add_to_stage)
 
-* [**Instance Methods (Interactable Instance)**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#instance-methods)
+* [**Instance Methods (Interactable Instance)**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#instance-methods-interactable-instance)
   * [`interactable:get_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#get_state)
   * [`interactable:set_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#set_state)
 
