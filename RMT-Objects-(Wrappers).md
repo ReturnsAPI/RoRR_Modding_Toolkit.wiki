@@ -1,12 +1,19 @@
 Many RMT methods will wrap values in a lua table, allowing methods to be called on them through the `:` syntax (e.g., `item:create()`). These wrappers will be referred to as "objects"/"RMT objects" throughout the docs.
 
+<br>
+
 For Instance objects, getting variables that hold an Instance or GameMaker Array (e.g., `instance.parent`) will automatically wrap them.  
 You can also set wrapped values to a variable directly, and they will automatically unwrap.  
 This also applies to wrapped GameMaker Arrays and DS Lists.
+
+<br>
 
 Each RMT object also has two immutable variables (can only get, not set):  
 `value` - Holds the original value that is being wrapped.  
 `RMT_object` - The type of this wrapper (as a string) (e.g., `Instance`, `Actor`, etc.)  
 
+<br>
+
 If you have a value that you wish to convert into an RMT object, you can call its respective `.wrap()` method.  
-(e.g., `Item.wrap(item_id)`)
+(e.g., `Item.wrap(item_id)`)  
+Calling `gm.` functions will require you to do this, since they will not recognize RMT objects.
