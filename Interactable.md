@@ -143,6 +143,8 @@ These are for spawned versions of interactables, which are children of [`Instanc
 
 The "state" referred to below is called `.active` in the GameMaker instance's variables.
 
+<br>
+
 <a name="get_state"></a>
 ```lua
 interactable:get_state() -> number
