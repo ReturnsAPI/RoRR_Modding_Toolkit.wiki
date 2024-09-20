@@ -21,9 +21,10 @@
 
     - [Item](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item)
     - [Equipment](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment)
+    - [Buff](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff)
     - [Artifact](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Artifact)
     - [Object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object)
-    - [Buff](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff)
+    - [Interactable](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable)
 
     </details>
     <details>
