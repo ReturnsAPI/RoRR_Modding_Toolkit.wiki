@@ -1,6 +1,7 @@
 wip
 
-Interactable RMT objects are children of [Object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#instance-methods) objects, and can use their instance methods, as well as getting and setting [`Object.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#ARRAY) values.
+Interactable RMT objects are children of [Object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#instance-methods) objects, and can use their instance methods,  
+as well as getting and setting [`Object.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#ARRAY) values.
 
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#enums)
   * [`Interactable.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#ARRAY)
