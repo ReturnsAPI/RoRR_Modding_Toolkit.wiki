@@ -1,4 +1,4 @@
-- ### [Home](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki)
+- ### [Home (v1.1.0)](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki)
 
     <details>
     <summary><i>RMT Details (please read)<i></summary>
