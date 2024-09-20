@@ -16,4 +16,4 @@ Each RMT object also has two immutable variables (can only get, not set):
 
 If you have a value that you wish to convert into an RMT object, you can call its respective `.wrap()` method.  
 (e.g., `Item.wrap(item_id)`)  
-Calling `gm.` functions will require you to do this, since they will not recognize RMT objects.
+Calling `gm` functions will require you to do this, since they will not recognize RMT objects.
