@@ -14,6 +14,10 @@ Interactable RMT objects are children of [Object](https://github.com/RoRRModding
   * [`interactable:get_card`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#get_card)
   * [`interactable:add_to_stage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#add_to_stage)
 
+* [**Instance Methods (Interactable Instance)**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#instance-methods)
+  * [`interactable:get_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#get_state)
+  * [`interactable:set_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#set_state)
+
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#callbacks)
 
 <br><br>
@@ -127,6 +131,42 @@ Adds the interactable's card to a stage's card pool.
 | ------------- | -------- | --------------- |
 | `namespace`   | string   | The namespace of the stage. <br>Alternatively, you can provide both arguments as one (e.g., `ror-desolateForest`). |
 | `[identifier]` | string  | The identifier of the stage. <br>Optional if provided in `namespace` already. |
+
+<br><br>
+
+---
+
+## Instance Methods (Interactable Instance)
+
+These are for spawned versions of interactables, which are children of [`Instance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#instance-methods) and can use their instance methods.  
+
+The "state" referred to below is called `.active` in the GameMaker instance's variables.
+
+<a name="get_state"></a>
+```lua
+interactable:get_state() -> number
+```
+
+Returns the current state of the interactable.  
+The interactable can only be activated if state is `0`.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="set_state"></a>
+```lua
+interactable:set_state(state) -> void
+```
+
+Sets the state of the interactable.  
+The interactable can only be activated if state is `0`.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `state`       | number   | The state to set. |
 
 <br><br>
 
