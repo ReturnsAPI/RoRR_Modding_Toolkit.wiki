@@ -16,7 +16,7 @@ TODO
 
 ## Changelog
 ### Next Release (v1.1.0)
-* Rewrite of most of the code base
+* Rewrote most of the code base
 *  Rewrote the Survivor module
     * Added Skill, State, Survivor Log modules for Survivor creation
 * Added Color module
