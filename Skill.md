@@ -38,6 +38,15 @@ Skill Object fields {
 }
 ```
 
+```lua
+Skill.SLOT = {
+    primary     = 0,
+    secondary   = 1,
+    utility     = 2,
+    special     = 3
+}
+```
+
 ## Static Methods
 
 
