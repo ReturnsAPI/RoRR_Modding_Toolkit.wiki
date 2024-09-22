@@ -425,7 +425,7 @@ Returns the Skill object of the currently active skill in the specified slot.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `slot`        | number   | The [Skill.SLOT](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to check. |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to check. |
 
 <br><br>
 
@@ -454,7 +454,7 @@ Returns the struct of the active skill in the specified slot.
 | max_stock             | number   | The maximum stock.
 | name                  | string   | The translation string for the name (e.g., `skill.banditX.name`).
 | skill_id              | number   | The ID of the skill.
-| slot_index            | number   | The current [Skill.SLOT](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#SKILL) of the skill.
+| slot_index            | number   | The current [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) of the skill.
 | sprite                | sprite   | The sprite to use for the skill icon.
 | stock                 | number   | The current stock.
 | subimage              | number   | The image_index of the sprite to use.
