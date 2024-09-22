@@ -7,6 +7,7 @@ Player RMT objects are children of both [`Instance`](https://github.com/RoRRModd
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#instance-methods)
   * [`player:get_equipment()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_equipment)
+  * [`player:set_equipment()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#set_equipment)
   * [`player:get_equipment_cooldown()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_equipment_cooldown)
   * [`player:reduce_equipment_cooldown()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#reduce_equipment_cooldown)
   * [`player:get_equipment_use_direction()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_equipment_use_direction)
@@ -69,6 +70,20 @@ Returns the [Equipment object](https://github.com/RoRRModdingToolkit/RoRR_Moddin
 
 **Parameters:**  
 None
+
+<br><br>
+
+<a name="set_equipment"></a>
+```lua
+player:set_equipment(equipment) -> Equipment object
+```
+
+Sets the player's current equipment.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `equipment`   | number or Equipment object | The new equipment to set. |
 
 <br><br>
 
