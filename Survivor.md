@@ -103,7 +103,7 @@ Adds the specified `Skill Object` as the next skill for the specified skill fami
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | skill         |skill object| A primary skill |
-| skill_family_index|number| The [`Actor.SKILL`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#SKILL) slot to add it to. |
+| skill_family_index|number| The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) slot to add it to. |
 | achievement   |achievement object| The achievement which will unlock this skill. |
 
 <br>
@@ -114,7 +114,7 @@ survivor:get_skill(skill_family_index, family_index) -> skill object
 Returns the primary skill at the specified index inside of the skill family for the specified index.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| skill_family_index|number| The [`Actor.SKILL`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#SKILL) slot to get from. |
+| skill_family_index|number| The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) slot to get from. |
 | family_index  | number   | The index of the skill inside of the `primary skill family` |
 
 <br>
