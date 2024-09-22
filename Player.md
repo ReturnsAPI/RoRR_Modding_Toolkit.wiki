@@ -75,7 +75,7 @@ None
 
 <a name="set_equipment"></a>
 ```lua
-player:set_equipment(equipment) -> Equipment object
+player:set_equipment(equipment) -> void
 ```
 
 Sets the player's current equipment.
