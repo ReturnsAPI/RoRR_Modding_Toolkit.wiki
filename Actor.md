@@ -4,7 +4,6 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
   * [`Actor.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_KIND)
   * [`Actor.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_DIR)
   * [`Actor.DAMAGER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#DAMAGER)
-  * [`Actor.SKILL`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#SKILL)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#static-methods)
   * [`Actor.add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_callback)
@@ -69,16 +68,6 @@ Actor.DAMAGER = {
     can_crit    = 3,
     allow_stun  = 4,
     raw_damage  = 5
-}
-```
-
-<a name="SKILL"></a>
-```lua
-Actor.SKILL = {
-    primary     = 0,
-    secondary   = 1,
-    utility     = 2,
-    special     = 3
 }
 ```
 
