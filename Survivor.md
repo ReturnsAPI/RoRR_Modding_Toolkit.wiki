@@ -8,7 +8,8 @@ This page is a work in progress. If you have any questions about using this, ple
 
 These can be imported from the mod's local files or taken directly from the game. You can use the `Resource` module for this. <br>
 You will need 3 static sprites :
-* A portrait sprite : `68x68` pixels
+* A portrait sprite : `204x68` pixels, with a `68x68` portrait, a `41x40` cropped version and a `68x68` locked portrait, like this: <br>
+![example sprite from FishMonger](https://github.com/BananaMoray/Fishmonger/blob/main/Sprites/sFishmongerPortrait.png)
 * A small portrait sprite : `27x27` pixels
 * A sprite for each skill (or a sprite sheet) : `24x24` pixels
 
