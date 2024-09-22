@@ -1,13 +1,13 @@
 - ### [Home (for upcoming v1.1.0)](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki)
 
-    <details>
+    <details open>
     <summary><i>RMT Details (please read)<i></summary>
 
     - [RMT Objects (Wrappers)](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/RMT-Objects-(Wrappers))
     - [Class](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Class)
 
     </details>
-    <details>
+    <details open>
     <summary><i>Survivor Creation<i></summary>
 
     - [Survivor](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor)
@@ -16,7 +16,7 @@
     - [State](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/State)
 
     </details>
-    <details>
+    <details open>
     <summary><i>Other Creation<i></summary>
 
     - [Item](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item)
@@ -27,7 +27,7 @@
     - [Interactable](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable)
 
     </details>
-    <details>
+    <details open>
     <summary><i>Instance<i></summary>
 
     - [Instance](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance)
@@ -36,7 +36,7 @@
     - [Damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager) 
 
     </details>
-    <details>
+    <details open>
     <summary><i>Resource<i></summary>
 
     - [Language](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Language)
@@ -44,7 +44,7 @@
     - [Resources](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/%5Bv1.0.16%5D-Resources)
 
     </details>
-    <details>
+    <details open>
     <summary><i>Helpers<i></summary>
 
     - [Helper](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper)
@@ -54,7 +54,7 @@
     - [Callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback)
 
     </details>
-    <details>
+    <details open>
     <summary><i>Data Structures<i></summary>
 
     - [Array](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array)
