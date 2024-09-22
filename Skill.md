@@ -38,6 +38,7 @@ Skill Object fields {
 }
 ```
 
+<a name="SLOT"></a>
 ```lua
 Skill.SLOT = {
     primary     = 0,
