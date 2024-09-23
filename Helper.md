@@ -148,7 +148,7 @@ Helper.table_to_string(table) -> string
 ```
 
 Returns a string encoding of a table.  
-The table should contain only Lua types (bool, number, string, table).
+The table should contain only Lua types (bool, number, string, table, nil).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
