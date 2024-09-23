@@ -92,7 +92,7 @@ Sets the player's current equipment.
 player:get_equipment_cooldown() -> number
 ```
 
-Returns the cooldown of the player's current equipment.  
+Returns the cooldown of the player's current equipment (in frames).  
 
 **Parameters:**  
 None
@@ -104,7 +104,7 @@ None
 player:reduce_equipment_cooldown(amount) -> void
 ```
 
-Reduces the cooldown of the player's current equipment by the specified amount.
+Reduces the cooldown of the player's current equipment by the specified amount (in frames).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
