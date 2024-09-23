@@ -2,6 +2,11 @@ Many RMT methods will wrap values in a lua table, allowing methods to be called 
 
 <br>
 
+Many of these objects have properties, which you can see in the `ARRAY` enums on their documentation pages.  
+You can get and set these properties directly (e.g., `Skill.max_stock = 3`).  
+
+<br>
+
 For Instance objects, getting variables that hold an Instance or GameMaker Array (e.g., `instance.parent`) will automatically wrap them.  
 You can also set wrapped values to a variable directly, and they will automatically unwrap.  
 This also applies to wrapped GameMaker Arrays and DS Lists.
