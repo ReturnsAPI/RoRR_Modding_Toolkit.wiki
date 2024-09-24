@@ -1,5 +1,4 @@
 Documentation for RoRR Modding Toolkit.  
-**For the current version, expand the Pages dropdown and select pages labelled [v1.0.16].**
 
 To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.0` as a dependency, and place the following line in your code:  
 ```lua
