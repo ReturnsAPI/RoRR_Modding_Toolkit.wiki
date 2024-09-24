@@ -49,6 +49,21 @@ Object.new(namespace, identifier, [parent]) -> Object object
 ```
 
 Creates a new custom object with the given namespace and identifier if it does not already exist.  
+The parent object can be `nil` or one of the following: (use either `Object.find` or index `gm.constants`)
+* `pActor`
+* `pEnemyClassic`
+* `pEnemyFlying`
+* `pBoss`
+* `pBossClassic`
+* `pPickupItem`
+* `pPickupEquipment`
+* `pDrone`
+* `pMapObjects`
+* `pInteractable`
+* `pInteractableChest`
+* `pInteractableCrate`
+* `pInteractableDrone`
+
 Returns the Object object, or `nil` if the custom object already exists.  
 
 **Parameters:**  
@@ -56,7 +71,7 @@ Returns the Object object, or `nil` if the custom object already exists.
 | ------------- | -------- | --------------- |
 | `namespace`   | string   | The namespace for the custom object. |
 | `identifier`  | string   | The identifier for the custom object. |
-| `[parent]`    | bool     | The parent object for the custom object. <br>Leave `nil` to create a blank object. |
+| `[parent]`    | number   | The parent object for the custom object. <br>Leave `nil` to create a blank object. |
 
 <br><br>
 
