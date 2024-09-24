@@ -48,7 +48,7 @@
     <summary><i>Helpers<i></summary>
 
     - [Helper](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper)
-    - [Alarm](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/%5Bv1.0.16%5D-Alarm)
+    - [Alarm](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Alarm)
     - [Net](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net)
     - [Initialize](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Initialize)
     - [Callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback)
