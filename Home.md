@@ -7,8 +7,6 @@ mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "tab
 
 ```
 
-```
-
 <br>
 
 TODO
@@ -17,7 +15,7 @@ TODO
 <br>
 
 ## Changelog
-### Next Release (v1.1.0)
+### v1.1.0
 * Rewrote most of the code base
 *  Rewrote the Survivor module
     * Added Skill, State, Survivor Log modules for Survivor creation
