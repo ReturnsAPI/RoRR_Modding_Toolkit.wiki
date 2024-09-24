@@ -41,7 +41,7 @@
 
     - [Language](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Language)
     - [Color](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color)
-    - [Resources](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/%5Bv1.0.16%5D-Resources)
+    - [Resources](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Resources)
 
     </details>
     <details open>
