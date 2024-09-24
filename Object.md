@@ -176,7 +176,8 @@ None
 object:set_depth(depth) -> void
 ```
 
-Sets the depth of the object.
+Sets the depth of the object.  
+Does not retroactively apply to already created instances.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
