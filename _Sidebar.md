@@ -33,7 +33,7 @@
     - [Instance](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance)
     - [Actor](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor)
     - [Player](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player)
-    - [Damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager) 
+    - [Damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager) 
 
     </details>
     <details open>
