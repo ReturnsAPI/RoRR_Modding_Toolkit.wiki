@@ -1,3 +1,169 @@
+* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#enums)
+  * [`Damager.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND)
+  * [`Damager.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_DIR)
+
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#static-methods)
+  * [`Damager.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#wrap)
+
+* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#instance-methods)
+  * [`damager:use_raw_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#use_raw_damage)
+  * [`damager:set_color`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_color)
+  * [`damager:set_critical`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_critical)
+  * [`damager:set_proc`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_proc)
+  * [`damager:allow_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#allow_stun)
+  * [`damager:get_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#get_stun)
+  * [`damager:set_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_stun)
+
+* [**Variables**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#variables)
+
+<br><br>
+
+---
+
+## Enums
+
+<a name="KNOCKBACK_KIND"></a>
+```lua
+Damager.KNOCKBACK_KIND = {
+    none        = 0,
+    standard    = 1,
+    freeze      = 2,
+    deepfreeze  = 3,
+    pull        = 4
+}
+```
+
+<a name="KNOCKBACK_DIR"></a>
+```lua
+Damager.KNOCKBACK_DIR = {
+    left    = -1,
+    right   = 1
+}
+```
+
+<br><br>
+
+---
+
+## Static Methods
+
+<a name="wrap"></a>
+```lua
+Damager.wrap(damager) -> Damager object
+```
+
+Returns a Damager object from the given damager struct.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `damager`     | struct   | The damager ("attack_info") to wrap. |
+
+<br><br>
+
+---
+
+## Instance Methods
+
+<a name="use_raw_damage"></a>
+```lua
+damager:use_raw_damage() -> Instance object
+```
+
+If called, the damager's damage will be treated as a raw value, and not as a damage coefficient of the actor.  
+(e.g., `1.0` damage will literally deal 1 damage, and not 100% damage.)
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="set_color"></a>
+```lua
+damager:set_color(col) -> void
+damager:set_colour(col) -> void
+```
+
+Sets the color for the damage number.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `col`         | number   | The color to set. |
+
+<br><br>
+
+<a name="set_critical"></a>
+```lua
+damager:set_critical(bool) -> void
+```
+
+Sets the critical hit state of the damager.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `bool`        | bool     | `true` - The attack will be a critical hit. <br>`false` - The attack will not be a critical hit. |
+
+<br><br>
+
+<a name="set_proc"></a>
+```lua
+damager:set_proc(bool) -> void
+```
+
+Sets whether or not the damager can proc items.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `bool`        | bool     | Allows proc or not. |
+
+<br><br>
+
+<a name="allow_stun"></a>
+```lua
+damager:allow_stun() -> void
+```
+
+If called, the damager will be able to inflict stun even if `proc` is `false`.  
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="get_stun"></a>
+```lua
+damager:get_stun() -> number
+```
+
+Returns the stun duration of the damager (in seconds).
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="set_stun"></a>
+```lua
+damager:set_stun(seconds, [knockback_dir], [knockback_kind]) -> void
+```
+
+Sets the stun duration of the damager (in seconds).
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `seconds`     | number   | The duration to set (in seconds). |
+| `[knockback_dir]` | number | The [`Damager.KNOCKBACK_DIR`ection](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_DIR) of the stun. |
+| `[knockback_kind]` | number | The [`Damager.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND) for the stun. |
+
+<br><br>
+
+---
+
+<a name="variables"></a>
 List of variables for attack damagers.
 
 <br>
