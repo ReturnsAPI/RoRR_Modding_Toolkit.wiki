@@ -1,5 +1,6 @@
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#enums)
   * [`Object.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#ARRAY)
+  * [`Object.PARENT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#PARENT)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#static-methods)
   * [`Object.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#new)
@@ -37,6 +38,25 @@ Object.ARRAY = {
 }
 ```
 
+<a name="PARENT"></a>
+```lua
+Object.PARENT = {
+    actor               = gm.constants.pActor,
+    enemyClassic        = gm.constants.pEnemyClassic,
+    enemyFlying         = gm.constants.pEnemyFlying,
+    boss                = gm.constants.pBoss,
+    bossClassic         = gm.constants.pBossClassic,
+    pickupItem          = gm.constants.pPickupItem,
+    pickupEquipment     = gm.constants.pPickupEquipment,
+    drone               = gm.constants.pDrone,
+    mapObjects          = gm.constants.pMapObjects,
+    interactable        = gm.constants.pInteractable,
+    interactableChest   = gm.constants.pInteractableChest,
+    interactableCrate   = gm.constants.pInteractableCrate,
+    interactableDrone   = gm.constants.pInteractableDrone
+}
+```
+
 <br><br>
 
 ---
@@ -49,20 +69,6 @@ Object.new(namespace, identifier, [parent]) -> Object object
 ```
 
 Creates a new custom object with the given namespace and identifier if it does not already exist.  
-The parent object can be `nil` or one of the following: (use either `Object.find` or index `gm.constants`)
-* `pActor`
-* `pEnemyClassic`
-* `pEnemyFlying`
-* `pBoss`
-* `pBossClassic`
-* `pPickupItem`
-* `pPickupEquipment`
-* `pDrone`
-* `pMapObjects`
-* `pInteractable`
-* `pInteractableChest`
-* `pInteractableCrate`
-* `pInteractableDrone`
 
 Returns the Object object, or `nil` if the custom object already exists.  
 
@@ -71,7 +77,7 @@ Returns the Object object, or `nil` if the custom object already exists.
 | ------------- | -------- | --------------- |
 | `namespace`   | string   | The namespace for the custom object. |
 | `identifier`  | string   | The identifier for the custom object. |
-| `[parent]`    | number   | The parent object for the custom object. <br>Leave `nil` to create a blank object. |
+| `[parent]`    | number   | The [`Object.PARENT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#PARENT) of the custom object. |
 
 <br><br>
 
