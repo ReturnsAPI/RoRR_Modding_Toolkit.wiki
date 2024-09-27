@@ -53,7 +53,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | `[all_damage]` | function | Whether or not the callback should also be called by damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
 
 **Callbacks:**  
-You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
+`damager` is a [`Damager object`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).
 | **Callback** |        **Arguments**       | **Description** |
 | ------------ | ---------------------------------- | --------------- |
 | "onStatRecalc" | `actor, stack_count`     | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
