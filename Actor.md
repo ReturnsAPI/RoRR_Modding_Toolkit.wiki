@@ -1,10 +1,5 @@
 Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#instance-methods) objects, and can use their instance methods.
 
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#enums)
-  * [`Actor.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_KIND)
-  * [`Actor.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_DIR)
-  * [`Actor.DAMAGER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#DAMAGER)
-
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#static-methods)
   * [`Actor.add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_callback)
 
@@ -13,7 +8,7 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
   * [`actor:recalculate_stats`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#recalculate_stats)
   * [`actor:fire_bullet`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_bullet)
   * [`actor:fire_explosion`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_explosion)
-  * [`actor:take_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#take_damage)
+  * [`actor:fire_direct`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_direct)
   * [`actor:kill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#kill)
   * [`actor:heal`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#heal)
   * [`actor:add_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_barrier)
@@ -34,43 +29,6 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
   * [`actor:enter_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#enter_state)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks)
-
-<br><br>
-
----
-
-## Enums
-
-<a name="KNOCKBACK_KIND"></a>
-```lua
-Actor.KNOCKBACK_KIND = {
-    none        = 0,
-    standard    = 1,
-    freeze      = 2,
-    deepfreeze  = 3,
-    pull        = 4
-}
-```
-
-<a name="KNOCKBACK_DIR"></a>
-```lua
-Actor.KNOCKBACK_DIR = {
-    left    = -1,
-    right   = 1
-}
-```
-
-<a name="DAMAGER"></a>
-```lua
-Actor.DAMAGER = {
-    no_proc     = 0,
-    no_crit     = 1,
-    can_proc    = 2,
-    can_crit    = 3,
-    allow_stun  = 4,
-    raw_damage  = 5
-}
-```
 
 <br><br>
 
@@ -148,11 +106,10 @@ None
 
 <a name="fire_bullet"></a>
 ```lua
-actor:fire_bullet(x, y, range, direction, damage, pierce_multiplier, stun, color, hit_sprite, flags) -> damager
+actor:fire_bullet(x, y, range, direction, damage, [pierce_multiplier], [hit_sprite]) -> Damager object
 ```
 
-Creates and returns a bullet [damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).  
-By default, the damager can proc, land critical hits, and allow stun application.  
+Creates and returns a bullet [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -161,22 +118,18 @@ By default, the damager can proc, land critical hits, and allow stun application
 | `y`           | number | The y position of the origin. |
 | `range`       | number | The range of the bullet (in pixels). |
 | `direction`   | number | The angle to fire the bullet in (in degrees). |
-| `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. <br>Raw damage instead if the `Actor.DAMAGER.raw_damage` flag is active. |
+| `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[pierce_multiplier]` | number | Remaining damage is multiplied by this value per pierce. <br>Leave as `nil` for no piercing. |
-| `[stun]`      | number | The amount of stun to apply (in increments of 1.5 seconds). |
-| `[color]`     | number | The color of the damage number. <br>White by default. |
 | `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
-| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#DAMAGER) to apply to the damager. |
 
 <br><br>
 
 <a name="fire_explosion"></a>
 ```lua
-actor:fire_explosion(x, y, width, height, damage, stun, color, explosion_sprite, sparks_sprite, flags) -> damager
+actor:fire_explosion(x, y, width, height, damage, [explosion_sprite], [sparks_sprite]) -> Damager object
 ```
 
-Creates and returns an explosion [damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).  
-By default, the damager can proc, land critical hits, and allow stun application.  
+Creates and returns an explosion [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -185,33 +138,25 @@ By default, the damager can proc, land critical hits, and allow stun application
 | `y`           | number | The y position of the origin. |
 | `width`       | number | The width of the explosion, centered at `x` (in pixels). |
 | `height`      | number | The height of the explosion, centered at `y` (in pixels). |
-| `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. <br>Raw damage instead if the `Actor.DAMAGER.raw_damage` flag is active. |
-| `[stun]`      | number | The amount of stun to apply (in increments of 1.5 seconds). |
-| `[color]`     | number | The color of the damage number. <br>White by default. |
+| `damage`      | number | The damage value of the explosion. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[explosion_sprite]` | sprite | The sprite to use for each actor hit by the explosion. <br>`nil` by default (no sprite). |
 | `[sparks_sprite]` | sprite | `nil` by default (no sprite). |
-| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#DAMAGER) to apply to the damager. |
 
 <br><br>
 
-<a name="take_damage"></a>
+<a name="fire_direct"></a>
 ```lua
-actor:take_damage(damage, source, color, stun, kb_direction, hit_sprite, flags) -> damager
+actor:fire_direct(target, damage, [hit_sprite]) -> Damager object
 ```
 
-Deals direct damage to the actor from a source, and returns its [damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).  
-By default, the damager cannot proc, cannot land critical hits, and prevents stun application.  
+Deals direct damage to the actor from a source, and returns its [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. <br>Raw damage instead if the `Actor.DAMAGER.raw_damage` flag is active. |
-| `[source]`    | CInstance or Instance object | The source of the damage. <br>If `nil`, `source` will be the actor itself. |
-| `[color]`     | number | The color of the damage number. <br>White by default. |
-| `[stun]`      | number | The amount of stun to apply (in increments of 1.5 seconds). <br>Setting this value will automatically enable the flag `Actor.DAMAGER.allow_stun`. |
-| `[kb_direction]` | number | The [knockback direction](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#KNOCKBACK_DIR) of the stun. <br>Leave as `nil` if no stun. |
+| `target`      | CInstance or Instance object | The actor to damage. |
+| `damage`      | number | The damage value. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
-| `[flags]`     | table  | A table containing [damager properties](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#DAMAGER) to apply to the damager. |
 
 <br><br>
 
