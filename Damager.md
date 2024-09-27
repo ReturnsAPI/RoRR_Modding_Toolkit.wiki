@@ -67,7 +67,7 @@ Returns a Damager object from the given damager struct.
 
 <a name="use_raw_damage"></a>
 ```lua
-damager:use_raw_damage() -> Instance object
+damager:use_raw_damage() -> void
 ```
 
 If called, the damager's damage will be treated as a raw value, and not as a damage coefficient of the actor.  
