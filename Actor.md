@@ -149,7 +149,7 @@ Creates and returns an explosion [Damager object](https://github.com/RoRRModding
 actor:fire_direct(target, damage, [hit_sprite]) -> Damager object
 ```
 
-Deals direct damage to the actor from a source, and returns its [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
+Deals direct damage to a target, and returns the [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
