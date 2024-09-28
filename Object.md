@@ -70,8 +70,7 @@ Object.new(namespace, identifier, [parent]) -> Object object
 ```
 
 Creates a new custom object with the given namespace and identifier if it does not already exist.  
-
-Returns the Object object, or `nil` if the custom object already exists.  
+Returns the new Object object, or the existing one if it already exists.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
