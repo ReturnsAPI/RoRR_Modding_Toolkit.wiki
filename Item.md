@@ -104,7 +104,7 @@ Item.new(namespace, identifier, [no_log]) -> Item object
 ```
 
 Creates a new item with the given namespace and identifier if it does not already exist.  
-Returns the Item object, or `nil` if the item already exists.  
+Returns the new Item object, or the existing one if it already exists.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
