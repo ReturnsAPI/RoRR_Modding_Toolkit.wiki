@@ -8,6 +8,7 @@
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#instance-methods)
   * [`buff:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#add_callback)
+  * [`buff:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#clear_callbacks)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#callbacks)
 
@@ -119,6 +120,18 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | "onStep"     | `actor, stack_count`               | Called every frame. |
 | "onDraw"     | `actor, stack_count`               | Called every frame (for drawing). |
 | "onChange"   | `actor, to, stack_count`           | Called when the actor is transformed into a new actor instance. <br>(e.g., Lemurian rider being dismounted). <br>`to` is the new actor instance. |
+
+<br><br>
+
+<a name="clear_callbacks"></a>
+```lua
+buff:clear_callbacks() -> void
+```
+
+Removes all callbacks associated with the buff. 
+
+**Parameters:**  
+None
 
 <br><br>
 
