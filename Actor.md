@@ -2,6 +2,7 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#static-methods)
   * [`Actor.add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_callback)
+  * [`Actor.remove_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#remove_callback)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#instance-methods)
   * [`actor:is_grounded`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#is_grounded)
@@ -74,6 +75,20 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | "onPreStep"  | `actor`                    | Called every frame (pre-step). |
 | "onPostStep" | `actor`                    | Called every frame (post-step). |
 | "onDraw"     | `actor`                    | Called every frame (for drawing). |
+
+<br><br>
+
+<a name="remove_callback"></a>
+```lua
+Actor.remove_callback(id) -> void
+```
+
+Removes the callback with the given ID.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `id`          | string   | The identifier of the callback to remove. |
 
 <br><br>
 
