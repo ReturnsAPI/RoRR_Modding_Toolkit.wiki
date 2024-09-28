@@ -52,7 +52,6 @@ This callback executes in a `pre_script_hook`.
 
 <br><br>
 
-<a name="remove_callback"></a>
 ```lua
 Callback.remove(id) -> void
 ```
