@@ -114,6 +114,15 @@ Adds a function to  the specific callback of the skill.
 
 <br>
 
+<a name="clear_callbacks"></a>
+```lua
+skill:clear_callbacks() -> nil
+```
+
+Removes all callbacks associated with the skill. 
+
+<br>
+
 ### Skill properties
 
 ```lua
