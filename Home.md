@@ -6,8 +6,6 @@ mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "tab
 
 ```
 
-**v1.1.3 changes documentation are WIP**
-
 <br>
 
 TODO
@@ -16,6 +14,21 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.3
+* Actor class
+    * fire_direct now has a direction argument.
+    * Callbacks now require an ID, and can be removed.
+    * Fixed onSkillUse not seeming to work properly (idk if this was issue previously or not).
+* Added clear_callbacks method to:
+    * Item
+    * Equipment
+    * Buff
+    * Object
+    * Survivor
+    * Skill
+    * State
+* General Callbacks can now be removed.
 
 ### v1.1.2
 * Changed RMT's required line of code so that manually updating is no longer required.
