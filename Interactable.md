@@ -51,7 +51,7 @@ Interactable.new(namespace, identifier) -> Interactable object
 ```
 
 Creates a new interactable with the given namespace and identifier if it does not already exist.  
-Returns the Interactable object, or `nil` if the interactable already exists.  
+Returns the new Interactable object, or the existing one if it already exists.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
