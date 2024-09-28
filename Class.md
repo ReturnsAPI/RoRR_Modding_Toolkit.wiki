@@ -1,6 +1,6 @@
 Contains references to the global class arrays.  
 
-Each reference is wrapped as an Array object, so you can get/set to them using lua syntax  
+Each reference is wrapped as an [Array object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array), so you can get/set to them using lua syntax  
 (e.g., `Class.ITEM[3].sprite_id = new_sprite` or `Class.ITEM:get(2).sprite_id = new_sprite`).
 
 <br>
