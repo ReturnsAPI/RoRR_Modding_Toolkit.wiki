@@ -73,6 +73,12 @@ Registers a function under the OnRemove callback of the Survivor.
 | ------------- | -------- | --------------- |
 | func          | function | The function you want to be called |
 
+```lua
+survivor:clear_callbacks() -> nil
+```
+
+Removes all callbacks associated with the Survivor. 
+
 
 Example use
 ```lua
