@@ -1,10 +1,12 @@
 Documentation for RoRR Modding Toolkit.  
 
-To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.2` as a dependency, and place the following line in your code:  
+To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.3` as a dependency, and place the following line in your code:  
 ```lua
 mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then for _, c in ipairs(m.Classes) do if m[c] then _G[c] = m[c] end end end end end)
 
 ```
+
+**v1.1.3 changes are WIP**
 
 <br>
 
