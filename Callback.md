@@ -49,3 +49,17 @@ This callback executes in a `pre_script_hook`.
 | `id`          | string   | The identifier to register under. |
 | `func`        | function | The function to register. <br>The arguments for it should be `(self, other, result, args)`. |
 | `[replace]`   | bool     | Whether to replace an existing function with the same identifier. <br>`false` by default. |
+
+<br><br>
+
+<a name="remove_callback"></a>
+```lua
+Callback.remove(id) -> void
+```
+
+Removes the callback (from both post and pre, if applicable) with the given ID.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `id`          | string   | The identifier of the callback(s) to remove. |
