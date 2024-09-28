@@ -10,6 +10,7 @@
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#instance-methods)
   * [`object:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#create)
   * [`object:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#add_callback)
+  * [`object:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#clear_callbacks)
   * [`object:get_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#get_sprite)
   * [`object:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#set_sprite)
   * [`object:get_depth`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#get_depth)
@@ -150,6 +151,18 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | "onDestroy"  | `inst`        | Called before the instance is destroyed. |
 | "onStep"     | `inst`        | Called every frame. |
 | "onDraw"     | `inst`        | Called every frame (for drawing). |
+
+<br><br>
+
+<a name="clear_callbacks"></a>
+```lua
+object:clear_callbacks() -> void
+```
+
+Removes all callbacks associated with the custom object. 
+
+**Parameters:**  
+None
 
 <br><br>
 
