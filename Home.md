@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.3` as a dependency, and place the following line in your code:  
+To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.4` as a dependency, and place the following line in your code:  
 ```lua
 mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then for _, c in ipairs(m.Classes) do if m[c] then _G[c] = m[c] end end end end end)
 
@@ -15,11 +15,16 @@ TODO
 
 ## Changelog
 
+### v1.1.4
+* Fixed some internal stuff in Actor.
+    * fire_direct now has optional x and y arguments.
+* All `.new()` methods (that didn't already do this) will now return the existing custom content if they already exist, instead of nil.
+
 ### v1.1.3
 * Actor class
-    * fire_direct now has a direction argument.
+    * fire_direct now has an optional direction argument.
     * Callbacks now require an ID, and can be removed.
-    * Fixed onSkillUse not seeming to work properly (idk if this was issue previously or not).
+    * Fixed onSkillUse not seeming to work properly (idk if this was an issue previously or not).
 * Added clear_callbacks method to:
     * Item
     * Equipment
