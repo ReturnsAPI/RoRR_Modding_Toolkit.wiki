@@ -162,7 +162,7 @@ Creates and returns an explosion [Damager object](https://github.com/RoRRModding
 
 <a name="fire_direct"></a>
 ```lua
-actor:fire_direct(target, damage, [direction], [hit_sprite]) -> Damager object
+actor:fire_direct(target, damage, [direction], [x], [y], [hit_sprite]) -> Damager object
 ```
 
 Deals direct damage to a target, and returns the [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
@@ -171,9 +171,11 @@ Deals direct damage to a target, and returns the [Damager object](https://github
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `target`      | CInstance or Instance object | The actor to damage. |
-| `damage`      | number | The damage value. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
-| `[direction]` | number | The angle of the damager (in degrees). <br>`0` by default (pointing right). |
-| `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `damage`      | number   | The damage value. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
+| `[direction]` | number   | The angle of the damager (in degrees). <br>`0` by default (pointing right). |
+| `[x]`         | number   | The x position. <br>`target.x` by default. |
+| `[y]`         | number   | The y position. <br>`target.y` by default. |
+| `[hit_sprite]` | sprite  | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
 
 <br><br>
 
