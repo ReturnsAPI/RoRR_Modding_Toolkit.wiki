@@ -331,7 +331,7 @@ Returns the number of stacks of the specified item the actor has.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `item`        | number or Item object | The item to check. |
-| `[item_type]` | number   | The [type](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.TYPE) of item to check. <br>If `nil`, returns the total sum of real and temporary stacks. |
+| `[item_type]` | number   | The [Item.TYPE](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TYPE) to check. <br>If `nil`, returns the total sum of real and temporary stacks. |
 
 <br><br>
 
