@@ -60,7 +60,7 @@ Equipment.new(namespace, identifier) -> Equipment object
 ```
 
 Creates a new equipment with the given namespace and identifier if it does not already exist.  
-Returns the Equipment object, or `nil` if the equipment already exists.  
+Returns the new Equipment object, or the existing one if it already exists.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
