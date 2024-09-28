@@ -10,6 +10,7 @@
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#instance-methods)
   * [`equipment:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#create)
   * [`equipment:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#add_callback)
+  * [`equipment:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#clear_callbacks)
   * [`equipment:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#set_sprite)
   * [`equipment:set_loot_tags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#set_loot_tags)
   * [`equipment:set_cooldown`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#set_cooldown)
@@ -154,6 +155,18 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | "onPostStatRecalc" | `actor`                      | Called after `onStatRecalc` has been called for all items. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
 | "onStep"     | `actor`                            | Called every frame. |
 | "onDraw"     | `actor`                            | Called every frame (for drawing). |
+
+<br><br>
+
+<a name="clear_callbacks"></a>
+```lua
+equipment:clear_callbacks() -> void
+```
+
+Removes all callbacks associated with the equipment. 
+
+**Parameters:**  
+None
 
 <br><br>
 
