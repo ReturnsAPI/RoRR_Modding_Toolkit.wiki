@@ -38,7 +38,7 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
 
 <a name="add_callback"></a>
 ```lua
-Actor.add_callback(callback, func, [skill], [all_damage]) -> void
+Actor.add_callback(callback, id, func, [skill], [all_damage]) -> void
 ```
 
 Registers a callback for all actors.  
@@ -48,6 +48,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `callback`    | string   | The type of callback to register (listed below). |
+| `id`          | string   | The identifier to register under. |
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
 | `skill`       | number or Skill object | The skill to register for. <br>Used by the onSkillUse callback. |
 | `[all_damage]` | function | Whether or not the callback should also be called by damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
@@ -447,20 +448,20 @@ Alternative to [`Actor.add_callback()`](https://github.com/RoRRModdingToolkit/Ro
 `skill` : The skill to check the usage of.  
 `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
 
-`Actor:onStatRecalc(func)`  
-`Actor:onPostStatRecalc(func)`  
-`Actor:onSkillUse(func, skill)`  
-`Actor:onBasicUse(func)`  
-`Actor:onAttack(func, all_damage)`  
-`Actor:onPostAttack(func, all_damage)`  
-`Actor:onHit(func, all_damage)`  
-`Actor:onKill(func)`  
-`Actor:onDamaged(func)`  
-`Actor:onDamageBlocked(func)`  
-`Actor:onHeal(func)`  
-`Actor:onShieldBreak(func)`  
-`Actor:onInteract(func)`  
-`Actor:onEquipmentUse(func)`  
-`Actor:onPreStep(func)`  
-`Actor:onPostStep(func)`  
-`Actor:onDraw(func)`  
+`Actor:onStatRecalc(id, func)`  
+`Actor:onPostStatRecalc(id, func)`  
+`Actor:onSkillUse(id, func, skill)`  
+`Actor:onBasicUse(id, func)`  
+`Actor:onAttack(id, func, all_damage)`  
+`Actor:onPostAttack(id, func, all_damage)`  
+`Actor:onHit(id, func, all_damage)`  
+`Actor:onKill(id, func)`  
+`Actor:onDamaged(id, func)`  
+`Actor:onDamageBlocked(id, func)`  
+`Actor:onHeal(id, func)`  
+`Actor:onShieldBreak(id, func)`  
+`Actor:onInteract(id, func)`  
+`Actor:onEquipmentUse(id, func)`  
+`Actor:onPreStep(id, func)`  
+`Actor:onPostStep(id, func)`  
+`Actor:onDraw(id, func)`  
