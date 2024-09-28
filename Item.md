@@ -15,6 +15,7 @@
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
   * [`item:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#create)
   * [`item:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#add_callback)
+  * [`item:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#clear_callbacks)
   * [`item:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#set_sprite)
   * [`item:set_tier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#set_tier)
   * [`item:set_loot_tags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#set_loot_tags)
@@ -248,6 +249,18 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | "onNewStage" | `actor, stack_count`           | Called upon entering a new stage. |
 | "onStep"     | `actor, stack_count`           | Called every frame. |
 | "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
+
+<br><br>
+
+<a name="clear_callbacks"></a>
+```lua
+item:clear_callbacks() -> void
+```
+
+Removes all callbacks associated with the item. 
+
+**Parameters:**  
+None
 
 <br><br>
 
