@@ -53,7 +53,7 @@ Buff.new(namespace, identifier) -> Buff object
 ```
 
 Creates a new buff with the given namespace and identifier if it does not already exist.  
-Returns the Buff object, or `nil` if the buff already exists.  
+Returns the new Buff object, or the existing one if it already exists.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
