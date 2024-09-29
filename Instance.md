@@ -380,7 +380,7 @@ end
 instance:draw_collision() -> void
 ```
 
-Draws this instance's collision box.  
+Draws this instance's collision box as a white rectangular outline.  
 You must place this within a Draw event to work.  
 
 **Parameters:**  
