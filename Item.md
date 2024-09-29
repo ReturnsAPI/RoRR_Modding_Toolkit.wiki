@@ -275,6 +275,21 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | "onStep"     | `actor, stack_count`           | Called every frame. |
 | "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
 
+**Example(s):**
+```lua
+local item = Item.new("myMod", "myItem")
+
+item:add_callback("onPickup", function(actor, stack)
+    -- Heals the actor by 10 health on pickup
+    actor:heal(10)
+end)
+
+item:add_callback("onAttack", function(actor, damager, stack)
+    -- Increases the attack's damage by a flat 10
+    damager.damage = damager.damage + 10
+end)
+```
+
 <br><br>
 
 <a name="clear_callbacks"></a>
@@ -418,3 +433,18 @@ Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoR
 `item:onNewStage(func)`  
 `item:onStep(func)`  
 `item:onDraw(func)`  
+
+**Example(s):**
+```lua
+local item = Item.new("myMod", "myItem")
+
+item:onPickup(function(actor, stack)
+    -- Heals the actor by 10 health on pickup
+    actor:heal(10)
+end)
+
+item:onAttack(function(actor, damager, stack)
+    -- Increases the attack's damage by a flat 10
+    damager.damage = damager.damage + 10
+end)
+```
