@@ -331,8 +331,8 @@ Returns `true` if the instance is colliding with _any_ instance of the specified
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `obj`         | number or Object object | The object to check. |
-| `[x]`         | number   | The x position to check at. <br>Uses the instances current position by default. |
-| `[y]`         | number   | The y position to check at. <br>Uses the instances current position by default. |
+| `[x]`         | number   | The x position to check at. <br>Uses the instance's current position by default. |
+| `[y]`         | number   | The y position to check at. <br>Uses the instance's current position by default. |
 
 **Example(s):**
 ```lua
