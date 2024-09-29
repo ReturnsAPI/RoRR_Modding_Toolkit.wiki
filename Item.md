@@ -113,6 +113,11 @@ Returns the new Item object, or the existing one if it already exists.
 | `identifier`  | string   | The identifier for the item. |
 | `[no_log]`    | bool     | If `true`, an item log will not be created. <br>`false` by default. |
 
+**Example(s):**
+```lua
+local item = Item.new("myMod", "myItem")    -- Creates a new item
+```
+
 <br><br>
 
 <a name="find"></a>
@@ -128,6 +133,12 @@ Returns an Item object of the item to search for.
 | `namespace`   | string   | The namespace the item is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
 | `[identifier]` | string  | The identifier of the item. <br>Optional if provided in `namespace` already. |
 
+**Example(s):**
+```lua
+local item = Item.find("ror", "barbedWire")    -- Returns an Item object of Barbed Wire
+local item2 = Item.find("ror-barbedWire")
+```
+
 <br><br>
 
 <a name="find_all"></a>
@@ -142,6 +153,12 @@ and a boolean that is `true` if the table is not empty.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `filter`      | string or number | Namespace (e.g., `ror`) or [`Item.TIER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER) |
+
+**Example(s):**
+```lua
+local common = Item.find_all(Item.TIER.common)    -- Returns a table of Item objects of all common (white) items
+local ror = Item.find_all("ror")                  -- Returns a table of Item objects of all vanilla items
+```
 
 <br><br>
 
@@ -209,6 +226,14 @@ Spawns and returns an item drop.
 | `x`           | number   | The x spawn coordinate. |
 | `y`           | number   | The y spawn coordinate. |
 | `[target]`    | Instance | The target instance's position to move the drop towards. <br>The position is determined on spawn, and does not follow the instance if they move. <br>If `nil`, will drop in a random direction around spawn location. |
+
+**Example(s):**
+```lua
+local player = Player.get_client()
+local item = Item.find("ror-meatNugget")
+
+item:create(100, 100, player)    -- Spawns a Meat Nugget item drop at position (100, 100) that flies towards the local player
+```
 
 <br><br>
 
