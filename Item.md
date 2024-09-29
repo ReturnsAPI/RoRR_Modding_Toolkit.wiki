@@ -232,7 +232,7 @@ Spawns and returns an item drop.
 local player = Player.get_client()
 local item = Item.find("ror-meatNugget")
 
-item:create(100, 100, player)    -- Spawns a Meat Nugget item drop at position (100, 100) that flies towards the local player
+local drop = item:create(100, 100, player)    -- Spawns a Meat Nugget item drop at position (100, 100) that flies towards the local player
 ```
 
 <br><br>
