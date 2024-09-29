@@ -117,10 +117,10 @@ Also exists as an [instance method](https://github.com/RoRRModdingToolkit/RoRR_M
 
 <a name="find"></a>
 ```lua
-Instance.find(...) -> Instance object or nil
+Instance.find(...) -> Instance object
 ```
 
-Returns the first Instance object of the specified object_index(es), or `nil` if none exist. 
+Returns the first Instance object of the specified object_index(es), or an invalid Instance object. 
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
