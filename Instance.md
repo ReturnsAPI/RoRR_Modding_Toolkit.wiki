@@ -127,6 +127,15 @@ Returns the first Instance object of the specified object_index(es), or an inval
 | ------------- | -------- | --------------- |
 | `...`         | number(s), Object object(s), or table | A variable amount of objects to check. <br>Alternatively, a table containing them can be provided. |
 
+**Example(s):**
+```lua
+local lem = Instance.find(Object.find("ror-lizard")    -- Returns an Instance object of the first Lemurian found
+local chest = Instance.find(Instance.chests)           -- Returns an Instance object of the first chest found (checks all object_indexes in Instance.chests)
+
+-- If no Lemurian exists:
+local lem = Instance.find(Object.find("ror-lizard")    -- Returns an invalid Instance object
+```
+
 <br><br>
 
 <a name="find_all"></a>
