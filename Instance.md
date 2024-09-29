@@ -148,6 +148,7 @@ local chest = Instance.find(Instance.chests)            -- Returns an Instance o
 
 -- If no Lemurian exists
 local lem = Instance.find(Object.find("ror-lizard"))    -- Returns an invalid Instance object
+log.info(lem:exists())                                  -- false
 ```
 
 <br><br>
