@@ -316,6 +316,15 @@ Sets the sprite of the item and its log (if it exists).
 | ------------- | -------- | --------------- |
 | `sprite`      | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Resources).
 
+**Example(s):**
+```lua
+local item = Item.new("myMod", "myItem")
+
+-- Set the item's sprite to a newly added one
+local sprite = Resources.sprite_load("myMod", "myItem", <insert file_path here>, 1, 16, 16)
+item:set_sprite(sprite)
+```
+
 <br><br>
 
 <a name="set_tier"></a>
@@ -332,6 +341,14 @@ Sets the tier of the item and performs relevant actions:
 | ------------- | -------- | --------------- |
 | `tier`        | number   | The [tier](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER) to set it to.
 
+**Example(s):**
+```lua
+local item = Item.new("myMod", "myItem")
+
+-- Set the item's tier to uncommon (green)
+item:set_tier(Item.TIER.uncommon)
+```
+
 <br><br>
 
 <a name="set_loot_tags"></a>
@@ -345,6 +362,14 @@ Sets the loot tags of the item.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `...`         | number(s) | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG) to add.
+
+**Example(s):**
+```lua
+local item = Item.new("myMod", "myItem")
+
+-- Allows the item to spawn from both healing and utility chests
+item:set_loot_tags(Item.LOOT_TAG.category_healing, Item.LOOT_TAG.category_utility)
+```
 
 <br><br>
 
