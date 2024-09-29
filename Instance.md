@@ -296,11 +296,23 @@ It is automatically deleted upon the instance's destruction.
 | `[subtable]`  | string   | If specified, returns a table within the main table using `subtable` as an ID. <br>Useful for organization and preventing variable name conflicts within a mod itself. |
 | `[mod_id]`    | string   | If specified, pulls tables from another mod with the ID `mod_id`. |
 
+**Example(s):**
+```lua
+local player = Player.get_client()
+if player:exists() then
+    local playerData = player:get_data()
+    playerData.some_variable = 123                -- This variable will remain in the get_data table until the player instance is destroyed
+    playerData.some_variable_2 = {1, 2, "three"}
+
+    local pData2 = player:get_data("subtable")    -- This is a different table from playerData; useful for organization
+end
+```
+
 <br><br>
 
 <a name="is_colliding"></a>
 ```lua
-instance:is_colliding(obj, x, y) -> bool
+instance:is_colliding(obj, [x], [y]) -> bool
 ```
 
 Returns `true` if the instance is colliding with _any_ instance of the specified object_index.
@@ -309,8 +321,22 @@ Returns `true` if the instance is colliding with _any_ instance of the specified
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `obj`         | number or Object object | The object to check. |
-| `x`           | number   | The x position to check at. <br>Uses the instances current position by default. |
-| `y`           | number   | The y position to check at. <br>Uses the instances current position by default. |
+| `[x]`         | number   | The x position to check at. <br>Uses the instances current position by default. |
+| `[y]`         | number   | The y position to check at. <br>Uses the instances current position by default. |
+
+**Example(s):**
+```lua
+local player = Player.get_client()
+local obj_lem = Object.find("ror-lizard")
+
+if player:is_colliding(obj_lem) then
+    -- Run code if the local player is colliding with any Lemurian
+end
+
+if player:is_colliding(obj_lem, 100, 100) then
+    -- Run code if the local player is colliding with any Lemurian at position (100, 100)
+end
+```
 
 <br><br>
 
@@ -326,6 +352,17 @@ and a boolean that is `true` if the table is _not_ empty.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `...`         | number(s) or Object object(s) | A variable amount of objects to check. <br>Alternatively, a table containing them can be provided. |
+
+**Example(s):**
+```lua
+local player = Player.get_client()
+local obj_lem = Object.find("ror-lizard")
+
+local lems, bool = player:get_collisions(obj_lem)    -- Returns a table of all Lemurians the local player is currently colliding with
+if bool then
+    -- Run code if colliding with at least one Lemurian
+end
+```
 
 <br><br>
 
