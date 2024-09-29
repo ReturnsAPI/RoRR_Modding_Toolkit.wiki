@@ -98,6 +98,14 @@ Also exists as an [instance method](https://github.com/RoRRModdingToolkit/RoRR_M
 | ------------- | -------- | --------------- |
 | `inst`        | Instance or Instance object | The instance to check. |
 
+**Example(s):**
+```lua
+local player = Player.get_client()
+if Instance.exists(player) then
+    -- Run code if the local player exists
+end
+```
+
 <br><br>
 
 <a name="static-destroy"></a>
@@ -112,6 +120,12 @@ Also exists as an [instance method](https://github.com/RoRRModdingToolkit/RoRR_M
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `inst`        | Instance or Instance object | The instance to destroy. |
+
+**Example(s):**
+```lua
+local tp = Instance.find(Object.find("ror-teleporter"))
+Instance.destroy(tp)    -- Destroys the teleporter
+```
 
 <br><br>
 
@@ -129,11 +143,11 @@ Returns the first Instance object of the specified object_index(es), or an inval
 
 **Example(s):**
 ```lua
-local lem = Instance.find(Object.find("ror-lizard")    -- Returns an Instance object of the first Lemurian found
-local chest = Instance.find(Instance.chests)           -- Returns an Instance object of the first chest found (checks all object_indexes in Instance.chests)
+local lem = Instance.find(Object.find("ror-lizard"))    -- Returns an Instance object of the first Lemurian found
+local chest = Instance.find(Instance.chests)            -- Returns an Instance object of the first chest found (checks all object_indexes in Instance.chests)
 
 -- If no Lemurian exists
-local lem = Instance.find(Object.find("ror-lizard")    -- Returns an invalid Instance object
+local lem = Instance.find(Object.find("ror-lizard"))    -- Returns an invalid Instance object
 ```
 
 <br><br>
@@ -173,6 +187,12 @@ Returns the instance count of the specified object_index.
 | ------------- | -------- | --------------- |
 | `obj`         | number or Object object | The object to check. |
 
+**Example(s):**
+```lua
+local count = Instance.find(Object.find("ror-golem"))
+log.info(count)    -- Prints the number of existing Rock Golems to the terminal
+```
+
 <br><br>
 
 <a name="wrap"></a>
@@ -194,7 +214,7 @@ Returns an Instance object from the given instance reference.
 Instance.wrap_invalid() -> Instance object
 ```
 
-Returns an Instance object containing a non-existent instance.
+Returns an Instance object containing a non-existent instance (specifically, the value `-4`).
 
 **Parameters:**  
 None
@@ -216,6 +236,14 @@ Also exists as a [static method](https://github.com/RoRRModdingToolkit/RoRR_Modd
 **Parameters:**  
 None
 
+**Example(s):**
+```lua
+local player = Player.get_client()
+if player:exists() then
+    -- Run code if the local player exists
+end
+```
+
 <br><br>
 
 <a name="destroy"></a>
@@ -228,6 +256,12 @@ Also exists as a [static method](https://github.com/RoRRModdingToolkit/RoRR_Modd
 
 **Parameters:**  
 None
+
+**Example(s):**
+```lua
+local tp = Instance.find(Object.find("ror-teleporter"))
+tp:destroy()    -- Destroys the teleporter
+```
 
 <br><br>
 
