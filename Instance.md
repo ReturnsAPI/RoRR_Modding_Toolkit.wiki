@@ -190,7 +190,7 @@ Returns the instance count of the specified object_index.
 
 **Example(s):**
 ```lua
-local count = Instance.find(Object.find("ror-golem"))
+local count = Instance.count(Object.find("ror-golem"))
 log.info(count)    -- Prints the number of existing Rock Golems to the terminal
 ```
 
