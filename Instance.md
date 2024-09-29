@@ -303,7 +303,7 @@ It is automatically deleted upon the instance's destruction.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `[subtable]`  | string   | If specified, returns a table within the main table using `subtable` as an ID. <br>Useful for organization and preventing variable name conflicts within a mod itself. |
+| `[subtable]`  | string   | If specified, returns a table within the main table using `subtable` as an ID. <br>Useful for organization and preventing variable name conflicts within a mod itself. <br>This string can be whatever you wish. |
 | `[mod_id]`    | string   | If specified, pulls tables from another mod with the ID `mod_id`. |
 
 **Example(s):**
