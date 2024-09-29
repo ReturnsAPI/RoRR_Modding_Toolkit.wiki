@@ -20,10 +20,10 @@ Player RMT objects are children of both [`Instance`](https://github.com/RoRRModd
 
 <a name="get_client"></a>
 ```lua
-Player.get_client() -> Player object or nil
+Player.get_client() -> Player object
 ```
 
-Returns the Player object of this game client, or `nil` if it does not exist.
+Returns the Player object of this game client, or an invalid Instance object.
 
 **Parameters:**  
 None
@@ -32,10 +32,10 @@ None
 
 <a name="get_host"></a>
 ```lua
-Player.get_host() -> Player object or nil
+Player.get_host() -> Player object
 ```
 
-Returns the Player object of the lobby host, or `nil` if it does not exist.  
+Returns the Player object of the lobby host, or an invalid Instance object.
 Returns `nil` if not online.
 
 **Parameters:**  
@@ -45,10 +45,10 @@ None
 
 <a name="get_from_name"></a>
 ```lua
-Player.get_from_name(name) -> Player object or nil
+Player.get_from_name(name) -> Player object
 ```
 
-Returns the Player object with the given name (for `oP` instances, the variable is `user_name`), or `nil` if they do not exist.
+Returns the Player object with the given name (for `oP` instances, the variable is `user_name`), or an invalid Instance object..
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
