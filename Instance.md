@@ -277,6 +277,15 @@ Returns `true` if this instance is the same one as `other`, and `false` otherwis
 | ------------- | -------- | --------------- |
 | `other`       | Instance or Instance object | The other instance to check. |
 
+**Example(s):**
+```lua
+local player = Player.get_client()
+local small_chest = Instance.find(Object.find("ror-chest1"))
+
+log.info(player:same(player))         -- true
+log.info(player:same(small_chest))    -- false
+```
+
 <br><br>
 
 <a name="get_data"></a>
