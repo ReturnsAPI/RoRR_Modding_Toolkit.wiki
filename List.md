@@ -69,7 +69,7 @@ None
 
 <a name="destroy"></a>
 ```lua
-list:destroy() -> void
+list:destroy() -> nil
 ```
 
 Destroys the DS List.
@@ -96,7 +96,7 @@ You can also use lua syntax (e.g., `list[4]`), which starts at `1`.
 
 <a name="set"></a>
 ```lua
-list:set(index, value) -> void
+list:set(index, value) -> nil
 ```
 
 Sets the value at the specified index, starting at `0`.  
@@ -125,7 +125,7 @@ None
 
 <a name="add"></a>
 ```lua
-list:add(...) -> void
+list:add(...) -> nil
 ```
 
 Appends values to the end of the list.
@@ -139,7 +139,7 @@ Appends values to the end of the list.
 
 <a name="insert"></a>
 ```lua
-list:insert(index, value) -> void
+list:insert(index, value) -> nil
 ```
 
 Inserts a value at the specified index, starting at `0`.
@@ -154,7 +154,7 @@ Inserts a value at the specified index, starting at `0`.
 
 <a name="delete"></a>
 ```lua
-list:delete(index) -> void
+list:delete(index) -> nil
 ```
 
 Deletes the value at the specified index, starting at `0`.
@@ -168,7 +168,7 @@ Deletes the value at the specified index, starting at `0`.
 
 <a name="clear"></a>
 ```lua
-list:clear() -> void
+list:clear() -> nil
 ```
 
 Deletes all elements in the list.
@@ -208,7 +208,7 @@ Returns the position of the first instance of the specified value.
 
 <a name="sort"></a>
 ```lua
-list:sort([descending]) -> void
+list:sort([descending]) -> nil
 ```
 
 Sorts the list.
