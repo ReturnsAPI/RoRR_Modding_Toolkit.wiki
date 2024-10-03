@@ -239,7 +239,7 @@ local drop = item:create(100, 100, player)    -- Spawns a Meat Nugget item drop 
 
 <a name="add_callback"></a>
 ```lua
-item:add_callback(callback, func, [all_damage]) -> void
+item:add_callback(callback, func, [all_damage]) -> nil
 ```
 
 Registers a callback for the item.  
@@ -294,7 +294,7 @@ end)
 
 <a name="clear_callbacks"></a>
 ```lua
-item:clear_callbacks() -> void
+item:clear_callbacks() -> nil
 ```
 
 Removes all callbacks associated with the item. 
@@ -306,7 +306,7 @@ None
 
 <a name="set_sprite"></a>
 ```lua
-item:set_sprite(sprite) -> void
+item:set_sprite(sprite) -> nil
 ```
 
 Sets the sprite of the item and its log (if it exists).
@@ -329,7 +329,7 @@ item:set_sprite(sprite)
 
 <a name="set_tier"></a>
 ```lua
-item:set_tier(tier) -> void
+item:set_tier(tier) -> nil
 ```
 
 Sets the tier of the item and performs relevant actions:
@@ -353,7 +353,7 @@ item:set_tier(Item.TIER.uncommon)
 
 <a name="set_loot_tags"></a>
 ```lua
-item:set_loot_tags(...) -> void
+item:set_loot_tags(...) -> nil
 ```
 
 Sets the loot tags of the item.
@@ -387,7 +387,7 @@ None
 
 <a name="add_achievement"></a>
 ```lua
-item:add_achievement([progress_req], [single_run]) -> void
+item:add_achievement([progress_req], [single_run]) -> nil
 ```
 
 Creates an achievement for the item.  
@@ -403,7 +403,7 @@ The item will be locked until it is completed.
 
 <a name="progress_achievement"></a>
 ```lua
-item:progress_achievement([amount]) -> void
+item:progress_achievement([amount]) -> nil
 ```
 
 Adds progress towards the item's achievement.  
@@ -418,7 +418,7 @@ The item will be unlocked when the progress requirement is reached.
 
 <a name="toggle_loot"></a>
 ```lua
-item:toggle_loot(enabled) -> void
+item:toggle_loot(enabled) -> nil
 ```
 
 Toggles whether or not the item can drop as loot.  
