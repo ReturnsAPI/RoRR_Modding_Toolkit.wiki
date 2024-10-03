@@ -81,7 +81,7 @@ Returns an Interactable object from the given interactable ID.
 
 <a name="add_callback"></a>
 ```lua
-interactable:add_callback(callback, func, [state]) -> void
+interactable:add_callback(callback, func, [state]) -> nil
 ```
 
 Registers a callback for the interactable.  
@@ -120,7 +120,7 @@ None
 
 <a name="add_to_stage"></a>
 ```lua
-interactable:add_to_stage(namespace, [identifier]) -> void
+interactable:add_to_stage(namespace, [identifier]) -> nil
 ```
 
 Adds the interactable's card to a stage's card pool.
@@ -158,7 +158,7 @@ None
 
 <a name="set_state"></a>
 ```lua
-interactable:set_state(state) -> void
+interactable:set_state(state) -> nil
 ```
 
 Sets the state of the interactable.  
