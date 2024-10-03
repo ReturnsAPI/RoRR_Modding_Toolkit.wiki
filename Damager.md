@@ -185,6 +185,7 @@ List of variables for attack damagers.
 | proc | bool | Whether or not this damager can proc items. |
 | stun | number | The stun value of the damager (in seconds?). <br>Only seems to work for `explosion` damagers, not `bullet`s. <br>Additionally, only works if `proc` is true (for some reason). |
 | team | number | The team the damager belongs to. |
+| tracer_kind | number | The tracer to use (for bullets; see table below). |
 | x | number | The x coordinate of the starting position. |
 | y | number | The y coordinate of the starting position. |
 | add more here later
@@ -224,3 +225,37 @@ List of variables for attack damagers.
 | 1 << 27  | Artificer burn (Chakram) / `inflict_arti_flame_dot`
 | 1 << 28  | `sawmerang`
 | 1 << 29  | `force_proc`
+
+<br>
+
+**`tracer_kind`:**  
+| **Number** | **Effect** |
+| ---------- | ---------- |
+| 0 | None
+| 1 | wispg
+| 2 | wispg2
+| 3 | pilot_raid
+| 4 | pilot_raid_boosted
+| 5 | pilot_primary
+| 6 | pilot_primary_strong
+| 7 | pilot_primary_alt
+| 8 | commando1
+| 9 | commando2
+| 10 | commando3
+| 11 | commando3_r
+| 12 | sniper1
+| 13 | sniper2
+| 14 | engi_turret
+| 15 | enforcer1
+| 16 | robomando1
+| 17 | robomando2
+| 18 | bandit1
+| 19 | bandit2
+| 20 | bandit2_r
+| 21 | bandit3
+| 22 | bandit3_r
+| 23 | acrid
+| 24 | no_sparks_on_miss
+| 25 | end_sparks_on_pierce
+| 26 | drill
+| 27 | player_drone
