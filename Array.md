@@ -73,7 +73,7 @@ You can also use lua syntax (e.g., `array[4]`), which starts at `1`.
 
 <a name="set"></a>
 ```lua
-array:set(index, value) -> void
+array:set(index, value) -> nil
 ```
 
 Sets the value at the specified index, starting at `0`.  
@@ -102,7 +102,7 @@ None
 
 <a name="resize"></a>
 ```lua
-array:resize(size) -> void
+array:resize(size) -> nil
 ```
 
 Resizes the array.
@@ -116,7 +116,7 @@ Resizes the array.
 
 <a name="push"></a>
 ```lua
-array:push(...) -> void
+array:push(...) -> nil
 ```
 
 Appends values to the end of the array.
@@ -142,7 +142,7 @@ None
 
 <a name="insert"></a>
 ```lua
-array:insert(index, value) -> void
+array:insert(index, value) -> nil
 ```
 
 Inserts a value at the specified index, starting at `0`.
@@ -157,7 +157,7 @@ Inserts a value at the specified index, starting at `0`.
 
 <a name="delete"></a>
 ```lua
-array:delete(index) -> void
+array:delete(index) -> nil
 ```
 
 Deletes the value at the specified index, starting at `0`.
@@ -171,7 +171,7 @@ Deletes the value at the specified index, starting at `0`.
 
 <a name="clear"></a>
 ```lua
-array:clear() -> void
+array:clear() -> nil
 ```
 
 Deletes all elements of the array and resizes it to 0.
@@ -199,7 +199,7 @@ Returns `true` if the array contains the specified value.
 
 <a name="sort"></a>
 ```lua
-array:sort([descending]) -> void
+array:sort([descending]) -> nil
 ```
 
 Sorts the array.
