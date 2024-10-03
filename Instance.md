@@ -110,7 +110,7 @@ end
 
 <a name="static-destroy"></a>
 ```lua
-Instance.destroy(inst) -> void
+Instance.destroy(inst) -> nil
 ```
 
 Destroys the specified instance.  
@@ -249,7 +249,7 @@ end
 
 <a name="destroy"></a>
 ```lua
-instance:destroy() -> void
+instance:destroy() -> nil
 ```
 
 Destroys the instance.  
@@ -378,7 +378,7 @@ end
 
 <a name="draw_collision"></a>
 ```lua
-instance:draw_collision() -> void
+instance:draw_collision() -> nil
 ```
 
 Draws this instance's collision box as a white rectangular outline.  
