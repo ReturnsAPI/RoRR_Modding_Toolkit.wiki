@@ -133,7 +133,7 @@ Spawns and returns an equipment drop.
 
 <a name="add_callback"></a>
 ```lua
-equipment:add_callback(callback, func, [all_damage]) -> void
+equipment:add_callback(callback, func, [all_damage]) -> nil
 ```
 
 Registers a callback for the equipment.  
@@ -160,7 +160,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 
 <a name="clear_callbacks"></a>
 ```lua
-equipment:clear_callbacks() -> void
+equipment:clear_callbacks() -> nil
 ```
 
 Removes all callbacks associated with the equipment. 
@@ -172,7 +172,7 @@ None
 
 <a name="set_sprite"></a>
 ```lua
-equipment:set_sprite(sprite) -> void
+equipment:set_sprite(sprite) -> nil
 ```
 
 Sets the sprite of the equipment and its log (if it exists).
@@ -186,7 +186,7 @@ Sets the sprite of the equipment and its log (if it exists).
 
 <a name="set_loot_tags"></a>
 ```lua
-equipment:set_loot_tags(...) -> void
+equipment:set_loot_tags(...) -> nil
 ```
 
 Sets the loot tags of the equipment.
@@ -200,7 +200,7 @@ Sets the loot tags of the equipment.
 
 <a name="set_cooldown"></a>
 ```lua
-equipment:set_cooldown(cooldown) -> void
+equipment:set_cooldown(cooldown) -> nil
 ```
 
 Sets the cooldown of the equipment.
@@ -214,7 +214,7 @@ Sets the cooldown of the equipment.
 
 <a name="set_passive"></a>
 ```lua
-equipment:set_passive(bool) -> void
+equipment:set_passive(bool) -> nil
 ```
 
 Sets whether or not the equipment can be activated.
@@ -240,7 +240,7 @@ None
 
 <a name="add_achievement"></a>
 ```lua
-equipment:add_achievement([progress_req], [single_run]) -> void
+equipment:add_achievement([progress_req], [single_run]) -> nil
 ```
 
 Creates an achievement for the equipment.  
@@ -256,7 +256,7 @@ The equipment will be locked until it is completed.
 
 <a name="progress_achievement"></a>
 ```lua
-equipment:progress_achievement([amount]) -> void
+equipment:progress_achievement([amount]) -> nil
 ```
 
 Adds progress towards the equipment's achievement.  
@@ -271,7 +271,7 @@ The equipment will be unlocked when the progress requirement is reached.
 
 <a name="toggle_loot"></a>
 ```lua
-equipment:toggle_loot(enabled) -> void
+equipment:toggle_loot(enabled) -> nil
 ```
 
 Toggles whether or not the equipment can drop as loot.  
