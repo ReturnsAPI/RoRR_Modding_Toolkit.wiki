@@ -1,20 +1,23 @@
 Recreates a custom alarm system, since the GameMaker alarm system is too restrictive in this modding environment.
 
-`Alarm.create(func, time, args) -> nil`
+<br>
 
-Creates an alarm which will call the given function with custom parameters after a certain amount of frames
+```lua
+Alarm.create(func, time, args) -> nil
+```
+
+Creates an alarm which will call the given function with custom parameters after a certain amount of frames.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| func          | function | The function you want to call|
-| time          | number   | The number of frames before the function is called|
-| args          | additional arguments of any type | The arguments you want to pass to function|
+| `func`        | function | The function you want to call
+| `time`        | number   | The number of frames before the function is called
+| `args`        | additional arguments of any type | The arguments you want to pass to function
 
 <br>
 
-Example usage
-
+**Example:**
 ```lua
 local function myFunc(arg1, arg2)
     -- your code here will execute in 10 frames
