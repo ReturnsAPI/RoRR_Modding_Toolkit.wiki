@@ -131,7 +131,7 @@ Spawns and returns an instance of the object.
 
 <a name="add_callback"></a>
 ```lua
-object:add_callback(callback, func) -> void
+object:add_callback(callback, func) -> nil
 ```
 
 Registers a callback for the **custom** object.  
@@ -155,7 +155,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 
 <a name="clear_callbacks"></a>
 ```lua
-object:clear_callbacks() -> void
+object:clear_callbacks() -> nil
 ```
 
 Removes all callbacks associated with the custom object. 
@@ -179,7 +179,7 @@ None
 
 <a name="set_sprite"></a>
 ```lua
-object:set_sprite(sprite) -> void
+object:set_sprite(sprite) -> nil
 ```
 
 Sets the sprite of the object.
@@ -206,7 +206,7 @@ None
 
 <a name="set_depth"></a>
 ```lua
-object:set_depth(depth) -> void
+object:set_depth(depth) -> nil
 ```
 
 Sets the depth of the object.  
