@@ -1,5 +1,7 @@
 This module provides more compact sprite loading and error handling.
 
+<br>
+
 ## Functions
 
 <br>
