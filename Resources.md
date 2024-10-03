@@ -22,10 +22,10 @@ Creates a new sprite from path and returns the sprite_id.
 | `[x_orig]`    | number   | Indicates the x position of the origin in the sprite. <br>`0` by default.
 | `[y_orig]`    | number   | Indicates the y position of the origin in the sprite. <br>`0` by default.
 | `[speed]`     | number   | The animation speed of the sprite, in sprites per frame. <br>`1` by default.
-| `[bbox_left]` | number   | The left collision box, offset from x_orig. <br>If unspecified, the collision mask is automatically calculated based on empty pixel space.
-| `[bbox_top]`  | number   | The top collision box, offset from y_orig.
-| `[bbox_right]` | number  | The right collision box, offset from x_orig.
-| `[bbox_bottom]` | number | The bottom collision box, offset from y_orig.
+| `[bbox_left]` | number   | The left collision box, offset from `x_orig`. <br>If unspecified, the collision mask is automatically calculated based on empty pixel space.
+| `[bbox_top]`  | number   | The top collision box, offset from `y_orig`.
+| `[bbox_right]` | number  | The right collision box, offset from `x_orig`.
+| `[bbox_bottom]` | number | The bottom collision box, offset from `y_orig`.
 
 <br><br>
 
