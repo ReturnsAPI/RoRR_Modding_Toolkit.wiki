@@ -10,6 +10,7 @@ mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "tab
 
 TODO
 - Add examples for all functions
+- Move Interactable with Stage under "Stage Creation" after that is created
 
 <br>
 
