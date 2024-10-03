@@ -39,7 +39,7 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
 
 <a name="add_callback"></a>
 ```lua
-Actor.add_callback(callback, id, func, [skill], [all_damage]) -> void
+Actor.add_callback(callback, id, func, [skill], [all_damage]) -> nil
 ```
 
 Registers a callback for all actors.  
@@ -80,7 +80,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 
 <a name="remove_callback"></a>
 ```lua
-Actor.remove_callback(id) -> void
+Actor.remove_callback(id) -> nil
 ```
 
 Removes the callback with the given ID.  
@@ -110,7 +110,7 @@ None
 
 <a name="recalculate_stats"></a>
 ```lua
-actor:recalculate_stats() -> void
+actor:recalculate_stats() -> nil
 ```
 
 Forces a stat recalculation for the actor.
@@ -181,7 +181,7 @@ Deals direct damage to a target, and returns the [Damager object](https://github
 
 <a name="kill"></a>
 ```lua
-actor:kill() -> void
+actor:kill() -> nil
 ```
 
 Kills the actor.
@@ -193,7 +193,7 @@ None
 
 <a name="heal"></a>
 ```lua
-actor:heal(amount) -> void
+actor:heal(amount) -> nil
 ```
 
 Heals the actor.
@@ -207,7 +207,7 @@ Heals the actor.
 
 <a name="add_barrier"></a>
 ```lua
-actor:add_barrier(amount) -> void
+actor:add_barrier(amount) -> nil
 ```
 
 Adds to the actor's barrier.
@@ -221,7 +221,7 @@ Adds to the actor's barrier.
 
 <a name="set_barrier"></a>
 ```lua
-actor:set_barrier(amount) -> void
+actor:set_barrier(amount) -> nil
 ```
 
 Sets the actor's barrier.
@@ -247,7 +247,7 @@ None
 
 <a name="set_immune"></a>
 ```lua
-actor:set_immune(amount) -> void
+actor:set_immune(amount) -> nil
 ```
 
 Sets the actor's i-frames.  
@@ -262,7 +262,7 @@ Will not set a lower amount than the actor's current i-frames.
 
 <a name="remove_immune"></a>
 ```lua
-actor:remove_immune() -> void
+actor:remove_immune() -> nil
 ```
 
 Removes the actor's invincibility.
@@ -274,7 +274,7 @@ None
 
 <a name="apply_stun"></a>
 ```lua
-actor:apply_stun(kind, direction, duration) -> void
+actor:apply_stun(kind, direction, duration) -> nil
 ```
 
 Inflicts stun ("knockback") on the actor.
@@ -290,7 +290,7 @@ Inflicts stun ("knockback") on the actor.
 
 <a name="item_give"></a>
 ```lua
-actor:item_give(item, [count], [temp]) -> void
+actor:item_give(item, [count], [temp]) -> nil
 ```
 
 Gives stacks of the specified item to the actor.
@@ -306,7 +306,7 @@ Gives stacks of the specified item to the actor.
 
 <a name="item_remove"></a>
 ```lua
-actor:item_remove(item, [count], [temp]) -> void
+actor:item_remove(item, [count], [temp]) -> nil
 ```
 
 Removes stacks of the specified item from the actor.
@@ -337,7 +337,7 @@ Returns the number of stacks of the specified item the actor has.
 
 <a name="buff_apply"></a>
 ```lua
-actor:buff_apply(buff, duration, [count]) -> void
+actor:buff_apply(buff, duration, [count]) -> nil
 ```
 
 Applies stacks of the specified buff on the actor.
@@ -353,7 +353,7 @@ Applies stacks of the specified buff on the actor.
 
 <a name="buff_remove"></a>
 ```lua
-actor:buff_remove(buff, [count]) -> void
+actor:buff_remove(buff, [count]) -> nil
 ```
 
 Removes stacks of the specified buff from the actor.
@@ -443,7 +443,7 @@ Returns the struct of the default skill in the specified slot.
 
 <a name="enter_state"></a>
 ```lua
-actor:enter_state(state) -> void
+actor:enter_state(state) -> nil
 ```
 
 Sets a new state for the actor.
