@@ -51,7 +51,7 @@ None
 
 <a name="register"></a>
 ```lua
-Net.register(func_id, func, [replace]) -> void
+Net.register(func_id, func, [replace]) -> nil
 ```
 
 Registers a function under a provided identifier.
@@ -67,7 +67,7 @@ Registers a function under a provided identifier.
 
 <a name="send"></a>
 ```lua
-Net.send(func_id, target, player_name, ...) -> void
+Net.send(func_id, target, player_name, ...) -> nil
 ```
 
 Sends a signal to other players to call a function with the given arguments.
