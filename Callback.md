@@ -20,7 +20,7 @@ Callback.TYPE
 ## Static Methods
 
 ```lua
-Callback.add(callback, id, func, [replace]) -> void
+Callback.add(callback, id, func, [replace]) -> nil
 ```
 
 Registers a function under a callback used by the game.
@@ -36,7 +36,7 @@ Registers a function under a callback used by the game.
 <br><br>
 
 ```lua
-Callback.add_pre(callback, id, func, [replace]) -> void
+Callback.add_pre(callback, id, func, [replace]) -> nil
 ```
 
 Registers a function under a callback used by the game.  
@@ -53,7 +53,7 @@ This callback executes in a `pre_script_hook`.
 <br><br>
 
 ```lua
-Callback.remove(id) -> void
+Callback.remove(id) -> nil
 ```
 
 Removes the callback (from both post and pre, if applicable) with the given ID.  
