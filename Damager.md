@@ -67,7 +67,7 @@ Returns a Damager object from the given damager struct.
 
 <a name="use_raw_damage"></a>
 ```lua
-damager:use_raw_damage() -> void
+damager:use_raw_damage() -> nil
 ```
 
 If called, the damager's damage will be treated as a raw value, and not as a damage coefficient of the actor.  
@@ -80,8 +80,8 @@ None
 
 <a name="set_color"></a>
 ```lua
-damager:set_color(col) -> void
-damager:set_colour(col) -> void
+damager:set_color(col) -> nil
+damager:set_colour(col) -> nil
 ```
 
 Sets the color for the damage number.
@@ -95,7 +95,7 @@ Sets the color for the damage number.
 
 <a name="set_critical"></a>
 ```lua
-damager:set_critical(bool) -> void
+damager:set_critical(bool) -> nil
 ```
 
 Sets the critical hit state of the damager.  
@@ -109,7 +109,7 @@ Sets the critical hit state of the damager.
 
 <a name="set_proc"></a>
 ```lua
-damager:set_proc(bool) -> void
+damager:set_proc(bool) -> nil
 ```
 
 Sets whether or not the damager can proc items.  
@@ -123,7 +123,7 @@ Sets whether or not the damager can proc items.
 
 <a name="allow_stun"></a>
 ```lua
-damager:allow_stun() -> void
+damager:allow_stun() -> nil
 ```
 
 If called, the damager will be able to inflict stun even if `proc` is `false`.  
@@ -147,7 +147,7 @@ None
 
 <a name="set_stun"></a>
 ```lua
-damager:set_stun(seconds, [knockback_dir], [knockback_kind]) -> void
+damager:set_stun(seconds, [knockback_dir], [knockback_kind]) -> nil
 ```
 
 Sets the stun duration of the damager (in seconds).
