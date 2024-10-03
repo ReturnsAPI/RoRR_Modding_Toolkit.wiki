@@ -98,7 +98,7 @@ Returns a Buff object from the given buff ID.
 
 <a name="add_callback"></a>
 ```lua
-buff:add_callback(callback, func) -> void
+buff:add_callback(callback, func) -> nil
 ```
 
 Registers a callback for the buff.  
@@ -125,7 +125,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 
 <a name="clear_callbacks"></a>
 ```lua
-buff:clear_callbacks() -> void
+buff:clear_callbacks() -> nil
 ```
 
 Removes all callbacks associated with the buff. 
