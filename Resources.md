@@ -30,7 +30,7 @@ Creates a new sprite from path and returns the sprite_id.
 <br><br>
 
 ```lua
-Resources.sprite_duplicate = function(id, [x_offset], [y_offset], [speed]) -> number
+Resources.sprite_duplicate(id, [x_offset], [y_offset], [speed]) -> number
 ```
 
 Duplicates an existing sprite and returns the sprite_id.
