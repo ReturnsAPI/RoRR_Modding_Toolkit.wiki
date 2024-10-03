@@ -21,7 +21,7 @@ This class contains several functions involving tables and other miscellaneous u
 
 <a name="log_hook"></a>
 ```lua
-Helper.log_hook(self, other, result, args) -> void
+Helper.log_hook(self, other, result, args) -> nil
 ```
 
 Prints debug info to the console.  
@@ -39,7 +39,7 @@ GameMaker instances will have their object name displayed, and arrays and struct
 
 <a name="log_struct"></a>
 ```lua
-Helper.log_struct(struct) -> void
+Helper.log_struct(struct) -> nil
 ```
 
 Logs a struct to the console.
@@ -112,7 +112,7 @@ Returns `true` if the table contains the value, and `false` otherwise.
 
 <a name="table_remove"></a>
 ```lua
-Helper.table_remove(table, value) -> void
+Helper.table_remove(table, value) -> nil
 ```
 
 Removes the first instance of the specified value from the table.
