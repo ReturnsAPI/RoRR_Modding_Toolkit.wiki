@@ -75,7 +75,7 @@ None
 
 <a name="set_equipment"></a>
 ```lua
-player:set_equipment(equipment) -> void
+player:set_equipment(equipment) -> nil
 ```
 
 Sets the player's current equipment.
@@ -101,7 +101,7 @@ None
 
 <a name="reduce_equipment_cooldown"></a>
 ```lua
-player:reduce_equipment_cooldown(amount) -> void
+player:reduce_equipment_cooldown(amount) -> nil
 ```
 
 Reduces the cooldown of the player's current equipment by the specified amount (in frames).
