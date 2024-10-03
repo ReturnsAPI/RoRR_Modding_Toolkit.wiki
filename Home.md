@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.5` as a dependency, and place the following line in your code:  
+To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.6` as a dependency, and place the following line in your code:  
 ```lua
 mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then for _, c in ipairs(m.Classes) do if m[c] then _G[c] = m[c] end end end end end)
 
@@ -14,6 +14,13 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.6
+* Fixed Survivor add_skin and add_skill
+* Changed Survivor set_stats_* functions' arguments to a table.
+* Fixed another sfx issue related to setting maxshield in onPostStatRecalc.
+    * onPostStatRecalc should now run on the same frame as onStatRecalc now instead of the next one.
+* Fixed small error with internal require and some classes.
 
 ### v1.1.5
 * Fixed Survivor clear_callbacks removing the automatic onInit callback used for setup.
