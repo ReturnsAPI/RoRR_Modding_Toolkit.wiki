@@ -182,7 +182,7 @@ There are no weightings between multiple tiers.
 Item.spawn_crate(x, y, tier, [items]) -> Instance object
 ```
 
-Spawns a command crate on the ground below the given position.  
+Spawns a command crate at the specified position.  
 The contents of the crate can be replaced with an array of Item IDs/Item objects.
 
 **Parameters:**  
