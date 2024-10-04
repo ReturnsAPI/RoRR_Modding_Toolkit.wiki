@@ -1,7 +1,7 @@
 - ### [Home](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki)
 
     <details open>
-    <summary><i>RMT Details (please read)<i></summary>
+    <summary><i>RMT Details and General<i></summary>
 
     - [RMT Objects (Wrappers)](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/RMT-Objects-(Wrappers))
     - [Specific Modding Info](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Specific-Modding-Info)
