@@ -30,4 +30,3 @@ If you have a value that you wish to convert into an RMT object, you can call it
 (e.g., `Item.wrap(item_id)`)  
 
 You can also unwrap a value by doing `x = x.value` or `x = Wrap.unwrap(x)`.  
-Calling `gm` functions will require you to do this, since they will not recognize RMT objects.  
