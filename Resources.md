@@ -11,7 +11,7 @@ Resources.sprite_load(namespace, identifier, path, [img_num], [x_orig], [y_orig]
 ```
 
 Creates a new sprite from path and returns the sprite_id.  
-Returns `0` if the sprite could not be loaded.
+Returns sprite_id `0` if the sprite could not be loaded.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -34,8 +34,8 @@ Returns `0` if the sprite could not be loaded.
 Resources.sprite_duplicate(id, [x_offset], [y_offset], [speed]) -> number
 ```
 
-Duplicates an existing sprite and returns the sprite_id.
-Returns `0` if the sprite could not be duplicated.
+Duplicates an existing sprite and returns the sprite_id.  
+Returns sprite_id `0` if the sprite could not be duplicated.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
