@@ -124,7 +124,7 @@ Creates and returns a bullet [Damager object](https://github.com/RoRRModdingTool
 | `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[pierce_multiplier]` | number | Remaining damage is multiplied by this value per pierce. <br>Leave as `nil` for no piercing. |
 | `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
-| `[tracer]`    | number | The [`Damager.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#TRACER) to use. <br>No tracer by default. |
+| `[tracer]`    | number | The [`Damager.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#TRACER) to use. <br>`none` by default. |
 
 <br><br>
 
