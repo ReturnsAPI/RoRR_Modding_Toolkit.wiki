@@ -1,6 +1,8 @@
 Documentation for RoRR Modding Toolkit.  
 
-To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.6` as a dependency, and place the following line in your code:  
+**v1.1.7 docs in progress**
+
+To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.7` as a dependency, and place the following line in your code:  
 ```lua
 mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then for _, c in ipairs(m.Classes) do if m[c] then _G[c] = m[c] end end end end end)
 
@@ -15,6 +17,16 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.7
+* Actor : Added tracer argument to fire_bullet
+* Damager : Added TRACER enum
+* Resources : Added namespace and identifier arguments to sfx_load
+* Added GM class
+    * Allows for calling gm functions with wrapped arguments, which will automatically unwrap.
+    * Additionally, can call with `:` syntax using wrapped Instance objects (e.g., `actor:skill_util_unlock_cooldown(skill)`, with `actor` being a wrapped Actor object).
+        * Basically there is no longer a need to do `.value`.
+    * Removed dedicated actor:recalculate_stats
 
 ### v1.1.6
 * Fixed Survivor add_skin and add_skill
