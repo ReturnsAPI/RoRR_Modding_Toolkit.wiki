@@ -1,4 +1,4 @@
-Many RMT methods will wrap values in a lua table, allowing methods to be called on them using the `:` syntax (e.g., `item:create()`).  
+Many RMT methods will wrap values in a lua table, allowing methods to be called using `:` (e.g., `item:create()`).  
 These wrappers will be referred to as "objects" or "RMT objects" throughout the docs.
 
 <br>
