@@ -6,7 +6,6 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#instance-methods)
   * [`actor:is_grounded`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#is_grounded)
-  * [`actor:recalculate_stats`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#recalculate_stats)
   * [`actor:fire_bullet`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_bullet)
   * [`actor:fire_explosion`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_explosion)
   * [`actor:fire_direct`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_direct)
@@ -102,18 +101,6 @@ actor:is_grounded() -> bool
 ```
 
 Returns `true` if the actor is touching the ground.
-
-**Parameters:**  
-None
-
-<br><br>
-
-<a name="recalculate_stats"></a>
-```lua
-actor:recalculate_stats() -> nil
-```
-
-Forces a stat recalculation for the actor.
 
 **Parameters:**  
 None
