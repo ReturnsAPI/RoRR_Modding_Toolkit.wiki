@@ -185,7 +185,8 @@ None
 damager:set_stun(seconds, [knockback_dir], [knockback_kind]) -> nil
 ```
 
-Sets the stun duration of the damager (in seconds).
+Sets the stun duration of the damager (in seconds).  
+This also calls `damager:allow_stun` automatically.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
