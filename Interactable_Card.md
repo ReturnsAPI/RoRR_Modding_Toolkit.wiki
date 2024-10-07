@@ -1,5 +1,3 @@
-**Available in v1.1.10**
-
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Card#enums)
   * [`Interactable_Card.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Card#ARRAY)
 
