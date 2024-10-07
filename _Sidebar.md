@@ -27,6 +27,8 @@
     - [Artifact](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Artifact)
     - [Object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object)
     - [Interactable](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable)
+    - [(v1.1.10) Interactable_Card](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Card)
+    - [(v1.1.10) Monster_Card](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card)
 
     </details>
     <details open>
