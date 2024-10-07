@@ -332,7 +332,7 @@ Sets the properties of the mini-planet on the title screen.
 ```lua
 local stage = Stage.new("myMod", "myStage")
 
-stage:set_index(1)
+stage:set_index(1, 4)    -- Adds the stage as a Stage 1 and a Stage 4
 stage:add_room(
     "data/stages/hiveCluster_1.rorlvl",
     "data/stages/skyMeadow_2.rorlvl"
