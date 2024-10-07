@@ -164,6 +164,16 @@ Adds the interactable card(s) to the stage's spawn pool.
 | ------------- | -------- | --------------- |
 | `...`         | Card ID(s), Card string identifier(s), <br>Interactable_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
 
+**Example(s):**
+```lua
+stage:add_interactable(
+    3,                                       -- Card ID
+    "chest1",                                -- Card string identifiers
+    "shrine1",
+    Interactable_Card.find("ror-chest5")     -- Interactable_Card object
+)
+```
+
 <br><br>
 
 <a name="add_interactable_loop"></a>
