@@ -150,6 +150,14 @@ Adds a new room(s) to the stage, and adds it as a variant to the environment log
 | ------------- | -------- | --------------- |
 | `...`         | string(s) or table | A variable amount of `.rorlvl` paths. <br>Alternatively, a table containing them can be provided. |
 
+**Example(s):**
+```lua
+stage:add_room(
+    "data/stages/hiveCluster_1.rorlvl",
+    "data/stages/skyMeadow_2.rorlvl"
+)
+```
+
 <br><br>
 
 <a name="add_interactable"></a>
