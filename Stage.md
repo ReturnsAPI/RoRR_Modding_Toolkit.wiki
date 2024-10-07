@@ -329,6 +329,8 @@ Sets the properties of the mini-planet on the title screen.
 
 ## Example
 
+The example I used for testing purposes.
+
 ```lua
 local stage = Stage.new("myMod", "myStage")
 
