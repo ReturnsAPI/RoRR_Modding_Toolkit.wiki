@@ -347,7 +347,7 @@ stage:add_monster(
     "lemurian"
 )
 
-stage:set_log_icon(gm.constants.sLizardJump)
+stage:set_log_icon(gm.constants.sLizardJump)    -- This is a nonsensical icon lol
 stage:set_log_view_start(1000, 1000)
 stage:set_title_screen_properties(
     gm.constants.sGroundStripHiveCluster,
