@@ -309,12 +309,14 @@ Sets whether or not the log is hidden in Logbook until picked up.
 
 <a name="set_title_screen_properties"></a>
 ```lua
-stage:set_title_screen_properties(ground_strip, obj_sprites, force_draw_depth) -> nil
+stage:set_title_screen_properties(ground_strip, [obj_sprites], [force_draw_depth]) -> nil
 ```
 
-TODO
+Sets the properties of the mini-planet on the title screen.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `
+| `ground_strip` | sprite  | The sprite to use for the planet's ground (64px x 393px).
+| `[obj_sprites]` | table  | A table of sprite IDs for the randomly placed objects on the planet. <br>If `nil`, uses the default set.
+| `[force_draw_depth]` | table | A table of sprite IDs. <br>Any IDs in here that are also in `obj_sprites` will be rendered <br>in front of the planet instead of behind.
