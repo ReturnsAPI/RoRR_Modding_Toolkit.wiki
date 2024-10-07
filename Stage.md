@@ -23,6 +23,8 @@
   * [`stage:set_log_hidden`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_hidden)
   * [`stage:set_title_screen_properties`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_title_screen_properties)
 
+* [**Example**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#example)
+
 <br><br>
 
 ---
@@ -320,3 +322,36 @@ Sets the properties of the mini-planet on the title screen.
 | `ground_strip` | sprite  | The sprite to use for the planet's ground (64px x 393px).
 | `[obj_sprites]` | table  | A table of sprite IDs for the randomly placed objects on the planet. <br>If `nil`, uses the default set.
 | `[force_draw_depth]` | table | A table of sprite IDs. <br>Any IDs in here that are also in `obj_sprites` will be <br>rendered in front of the planet instead of behind.
+
+<br><br>
+
+---
+
+## Example
+
+```lua
+local stage = Stage.new("myMod", "myStage")
+
+stage:set_index(1)
+stage:add_room(
+    "data/stages/hiveCluster_1.rorlvl",
+    "data/stages/skyMeadow_2.rorlvl"
+)
+stage:add_interactable(
+    3,
+    "chest1",
+    "ror-shrine1",
+    Interactable_Card.find("ror-drone2")
+)
+stage:add_monster(
+    "lemurian"
+)
+
+stage:set_log_icon(gm.constants.sLizardJump)
+stage:set_log_view_start(1000, 1000)
+stage:set_title_screen_properties(
+    gm.constants.sGroundStripHiveCluster,
+    { gm.constants.sLizardJump },
+    { gm.constants.sLizardJump }    -- Will render in front
+)
+```
