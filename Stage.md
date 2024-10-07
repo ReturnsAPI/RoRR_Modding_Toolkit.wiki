@@ -129,7 +129,7 @@ Changes the sprite used for the small icon in Logbook (163px x 68px).
 stage:set_log_hidden(bool) -> nil
 ```
 
-Set whether or not the log is hidden in Logbook until picked up.  
+Sets whether or not the log is hidden in Logbook until picked up.  
 `false` by default.
 
 **Parameters:**  
