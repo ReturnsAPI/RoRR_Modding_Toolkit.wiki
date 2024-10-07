@@ -162,7 +162,7 @@ Adds the interactable card(s) to the stage's spawn pool.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | Card ID(s), Card string identifier(s), Interactable_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
+| `...`         | Card ID(s), Card string identifier(s), <br>Interactable_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
 
 <br><br>
 
@@ -176,7 +176,7 @@ Adds the interactable card(s) to the stage's post-loop spawn pool.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | Card ID(s), Card string identifier(s), Interactable_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
+| `...`         | Card ID(s), Card string identifier(s), <br>Interactable_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
 
 <br><br>
 
@@ -204,7 +204,7 @@ Adds the monster card(s) to the stage's spawn pool.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | Card ID(s), Card string identifier(s), Monster_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
+| `...`         | Card ID(s), Card string identifier(s), <br>Monster_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
 
 <br><br>
 
@@ -218,7 +218,7 @@ Adds the monster card(s) to the stage's post-loop spawn pool.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | Card ID(s), Card string identifier(s), Monster_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
+| `...`         | Card ID(s), Card string identifier(s), <br>Monster_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
 
 <br><br>
 
