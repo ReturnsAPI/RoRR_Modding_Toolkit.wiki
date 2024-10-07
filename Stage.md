@@ -18,6 +18,7 @@
   * [`stage:add_monster`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_monster)
   * [`stage:add_monster_loop`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_monster_loop)
   * [`stage:clear_monsters`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#clear_monsters)
+  * [`stage:get_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#get_room)
 
 <br><br>
 
@@ -258,3 +259,15 @@ Removes all monster cards from the stage's spawn pool.
 | `[loop]`      | bool     | If `true`, will clear the loop spawn pool instead. |
 
 <br><br>
+
+<a name="get_room"></a>
+```lua
+stage:get_room(variant) -> number
+```
+
+Returns the room ID of the specified variant.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `variant`     | number   | The stage variant to get the room of. |
