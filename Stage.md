@@ -172,6 +172,10 @@ stage:add_interactable(
     "ror-shrine1",                           -- With "ror-" namespace prefix
     Interactable_Card.find("ror-chest5")     -- Interactable_Card object
 )
+
+-- Table
+local ints = {"chest1", "chest2"}
+stage:add_interactable(ints)
 ```
 
 <br><br>
