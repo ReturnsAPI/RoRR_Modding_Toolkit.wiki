@@ -64,7 +64,7 @@ Creates a new stage with the given namespace and identifier if it does not alrea
 Returns the new Stage object, or the existing one if it already exists.  
 
 A stage contains a collection of rooms (i.e., variants).  
-By default, new stages have no rooms in them, which must be added with `add_room`.  
+By default, new stages have no rooms in them, which must be added with [`add_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_room).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
