@@ -171,7 +171,7 @@ stage:add_interactable(
     3,                                       -- Card ID
     "chest1",                                -- Card string identifiers
     "ror-shrine1",                           -- With "ror-" namespace prefix
-    Interactable_Card.find("ror-chest5")     -- Interactable_Card object
+    Interactable_Card.find("ror-drone2")     -- Interactable_Card object
 )
 
 -- Table
