@@ -7,7 +7,7 @@
     - [Specific Modding Info](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Specific-Modding-Info)
     - [Class](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Class)
     - [GM](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/GM)
-    - [(v1.1.10) Mod](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Mod)
+    - [Mod](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Mod)
 
     </details>
     <details open>
@@ -20,7 +20,7 @@
 
     </details>
     <details open>
-    <summary><i>Stage Creation (Available in v1.1.10)<i></summary>
+    <summary><i>Stage Creation<i></summary>
 
     - [Stage](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage)
     - [Interactable_Card](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Card)
