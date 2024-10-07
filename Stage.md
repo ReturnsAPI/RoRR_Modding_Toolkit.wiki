@@ -12,13 +12,13 @@
   * [`stage:set_log_icon`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_icon)
   * [`stage:set_index`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_index)
   * [`stage:add_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_room)
+  * [`stage:get_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#get_room)
   * [`stage:add_interactable`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_interactable)
   * [`stage:add_interactable_loop`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_interactable_loop)
   * [`stage:clear_interactables`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#clear_interactables)
   * [`stage:add_monster`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_monster)
   * [`stage:add_monster_loop`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_monster_loop)
   * [`stage:clear_monsters`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#clear_monsters)
-  * [`stage:get_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#get_room)
 
 <br><br>
 
@@ -161,6 +161,20 @@ stage:add_room(
 
 <br><br>
 
+<a name="get_room"></a>
+```lua
+stage:get_room(variant) -> number
+```
+
+Returns the room ID of the specified variant.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `variant`     | number   | The stage variant to get the room of. <br>Starts from `1`. |
+
+<br><br>
+
 <a name="add_interactable"></a>
 ```lua
 stage:add_interactable(...) -> nil
@@ -257,17 +271,3 @@ Removes all monster cards from the stage's spawn pool.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `[loop]`      | bool     | If `true`, will clear the loop spawn pool instead. |
-
-<br><br>
-
-<a name="get_room"></a>
-```lua
-stage:get_room(variant) -> number
-```
-
-Returns the room ID of the specified variant.  
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `variant`     | number   | The stage variant to get the room of. <br>Starts from `1`. |
