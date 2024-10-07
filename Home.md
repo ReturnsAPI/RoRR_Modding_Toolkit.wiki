@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.9` as a dependency, and place the following line in your code:  
+To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.10` as a dependency, and place the following line in your code:  
 ```lua
 mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then for _, c in ipairs(m.Classes) do if m[c] then _G[c] = m[c] end end end end end)
 
@@ -15,6 +15,39 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.10
+* [!] Interactable class will be changed or deprecated soon.
+* Added Mod class
+    * Mod.find
+* Added Interactable_Card class
+    * Interactable_Card.ARRAY
+    * Interactable_Card.new
+    * Interactable_Card.find
+    * Interactable_Card.wrap
+* Added Monster_Card class
+    * Monster_Card.ARRAY
+    * Monster_Card.new
+    * Monster_Card.find
+    * Monster_Card.wrap
+* Added Stage class
+    * Stage.ARRAY
+    * Stage.new
+    * Stage.find
+    * Stage.wrap
+    * stage:set_index
+    * stage:add_room
+    * stage:get_room
+    * stage:add_interactable
+    * stage:add_interactable_loop
+    * stage:clear_interactables
+    * stage:add_monster
+    * stage:add_monster_loop
+    * stage:clear_monsters
+    * stage:set_log_icon
+    * stage:set_log_view_start
+    * stage:set_log_hidden
+    * stage:set_title_screen_properties
 
 ### v1.1.9
 * Object : `create` now defaults to position (0, 0) if none is specified.
