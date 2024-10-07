@@ -270,4 +270,4 @@ Returns the room ID of the specified variant.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `variant`     | number   | The stage variant to get the room of. |
+| `variant`     | number   | The stage variant to get the room of. <br>Starts from `1`. |
