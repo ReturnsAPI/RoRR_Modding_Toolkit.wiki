@@ -169,7 +169,7 @@ Adds the interactable card(s) to the stage's spawn pool.
 stage:add_interactable(
     3,                                       -- Card ID
     "chest1",                                -- Card string identifiers
-    "shrine1",
+    "ror-shrine1",                           -- With "ror-" namespace prefix
     Interactable_Card.find("ror-chest5")     -- Interactable_Card object
 )
 ```
