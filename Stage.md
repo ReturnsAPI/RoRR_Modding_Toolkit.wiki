@@ -319,4 +319,4 @@ Sets the properties of the mini-planet on the title screen.
 | ------------- | -------- | --------------- |
 | `ground_strip` | sprite  | The sprite to use for the planet's ground (64px x 393px).
 | `[obj_sprites]` | table  | A table of sprite IDs for the randomly placed objects on the planet. <br>If `nil`, uses the default set.
-| `[force_draw_depth]` | table | A table of sprite IDs. <br>Any IDs in here that are also in `obj_sprites` will be rendered <br>in front of the planet instead of behind.
+| `[force_draw_depth]` | table | A table of sprite IDs. <br>Any IDs in here that are also in `obj_sprites` will be <br>rendered in front of the planet instead of behind.
