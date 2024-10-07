@@ -182,7 +182,7 @@ Adds the interactable card(s) to the stage's post-loop spawn pool.
 
 <a name="clear_interactables"></a>
 ```lua
-stage:clear_interactables(loop) -> nil
+stage:clear_interactables([loop]) -> nil
 ```
 
 Removes all interactable cards from the stage's spawn pool.  
@@ -190,7 +190,7 @@ Removes all interactable cards from the stage's spawn pool.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `loop`        | bool     | If `true`, will clear the loop spawn pool instead. |
+| `[loop]`      | bool     | If `true`, will clear the loop spawn pool instead. |
 
 <br><br>
 
@@ -224,7 +224,7 @@ Adds the monster card(s) to the stage's post-loop spawn pool.
 
 <a name="clear_monsters"></a>
 ```lua
-stage:clear_monsters(loop) -> nil
+stage:clear_monsters([loop]) -> nil
 ```
 
 Removes all monster cards from the stage's spawn pool.  
@@ -232,6 +232,6 @@ Removes all monster cards from the stage's spawn pool.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `loop`        | bool     | If `true`, will clear the loop spawn pool instead. |
+| `[loop]`      | bool     | If `true`, will clear the loop spawn pool instead. |
 
 <br><br>
