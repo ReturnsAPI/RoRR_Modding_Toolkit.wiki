@@ -1,5 +1,3 @@
-**Available in v1.1.10**
-
 ```lua
 Mod.find(mod_id) -> table or nil
 ```
