@@ -61,7 +61,7 @@ Returns an Monster_Card object of the monster card to search for.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `namespace`   | string   | The namespace the card is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-chest1`). |
+| `namespace`   | string   | The namespace the card is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-lemurian`). |
 | `[identifier]` | string  | The identifier of the card. <br>Optional if provided in `namespace` already. |
 
 <br><br>
