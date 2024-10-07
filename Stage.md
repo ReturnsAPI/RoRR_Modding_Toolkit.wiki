@@ -71,7 +71,7 @@ By default, new stages have no rooms in them, which must be added with `add_room
 | ------------- | -------- | --------------- |
 | `namespace`   | string   | The namespace for the stage. |
 | `identifier`  | string   | The identifier for the stage. |
-| `[no_log]`    | bool     | If true, an environment log will not be created. <br>`false` by default.
+| `[no_log]`    | bool     | If `true`, an environment log will not be created. <br>`false` by default.
 
 <br><br>
 
