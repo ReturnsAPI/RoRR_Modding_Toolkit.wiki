@@ -166,6 +166,7 @@ Adds the interactable card(s) to the stage's spawn pool.
 
 **Example(s):**
 ```lua
+-- Variable arguments
 stage:add_interactable(
     3,                                       -- Card ID
     "chest1",                                -- Card string identifiers
