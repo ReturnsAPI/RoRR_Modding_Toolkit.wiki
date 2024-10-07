@@ -1,5 +1,3 @@
-**Available in v1.1.10**
-
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#enums)
   * [`Stage.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#ARRAY)
 
