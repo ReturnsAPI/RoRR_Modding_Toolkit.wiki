@@ -134,7 +134,7 @@ If called without arguments, it will be removed from the progression list.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `[...]`       | number(s) or table | A variable amount of indices to set. <br>Alternatively, a table containing them can be provided. |
+| `[...]`       | number(s) or table | A variable amount of indices to set. <br>Alternatively, a table containing them can be provided. <br>Removes stage from progression if called without arguments. |
 
 <br><br>
 
