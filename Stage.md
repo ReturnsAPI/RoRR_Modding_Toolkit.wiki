@@ -1,0 +1,237 @@
+**Available in v1.1.10**
+
+* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#enums)
+  * [`Stage.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#ARRAY)
+
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#static-methods)
+  * [`Stage.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#new)
+  * [`Stage.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#find)
+  * [`Stage.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#wrap)
+
+* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#instance-methods)
+  * [`stage:set_log_icon`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_icon)
+  * [`stage:set_index`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_index)
+  * [`stage:add_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_room)
+  * [`stage:add_interactable`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_interactable)
+  * [`stage:add_interactable_loop`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_interactable_loop)
+  * [`stage:clear_interactables`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#clear_interactables)
+  * [`stage:add_monster`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_monster)
+  * [`stage:add_monster_loop`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_monster_loop)
+  * [`stage:clear_monsters`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#clear_monsters)
+
+<br><br>
+
+---
+
+## Enums
+
+<a name="ARRAY"></a>
+```lua
+Stage.ARRAY = {
+    namespace                       = 0,
+    identifier                      = 1,
+    token_name                      = 2,
+    token_subname                   = 3,
+    spawn_enemies                   = 4,
+    spawn_enemies_loop              = 5,
+    spawn_interactables             = 6,
+    spawn_interactables_loop        = 7,
+    spawn_interactable_rarity       = 8,
+    interactable_spawn_points       = 9,
+    allow_mountain_shrine_spawn     = 10,
+    classic_variant_count           = 11,
+    is_new_stage                    = 12,
+    room_list                       = 13,
+    music_id                        = 14,
+    teleporter_index                = 15,
+    populate_biome_properties       = 16,
+    log_id                          = 17
+}
+```
+
+<br><br>
+
+---
+
+## Static Methods
+
+<a name="new"></a>
+```lua
+Stage.new(namespace, identifier, [no_log]) -> Stage object
+```
+
+Creates a new stage with the given namespace and identifier if it does not already exist.  
+Returns the new Stage object, or the existing one if it already exists.  
+
+A stage contains a collection of rooms (i.e., variants).  
+By default, new stages have no rooms in them, which must be added with `add_room`.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `namespace`   | string   | The namespace for the stage. |
+| `identifier`  | string   | The identifier for the stage. |
+| `[no_log]`    | bool     | If true, an environment log will not be created. <br>`false` by default.
+
+<br><br>
+
+<a name="find"></a>
+```lua
+Stage.find(namespace, [identifier]) -> Stage object
+```
+
+Returns a Stage object of the stage to search for.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `namespace`   | string   | The namespace the stage is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-skyMeadow`). |
+| `[identifier]` | string  | The identifier of the stage. <br>Optional if provided in `namespace` already. |
+
+<br><br>
+
+<a name="wrap"></a>
+```lua
+Stage.wrap(stage_id) -> Stage object
+```
+
+Returns a Stage object from the given stage ID.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `stage_id`    | number   | The stage ID.   |
+
+<br><br>
+
+---
+
+## Instance Methods
+
+<a name="set_log_icon"></a>
+```lua
+stage:set_log_icon(sprite) -> nil
+```
+
+Changes the image used for the small icon in Logbook (163px x 68px).
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `sprite`      | sprite   | The sprite to use (163px x 68px). |
+
+<br><br>
+
+<a name="set_index"></a>
+```lua
+stage:set_index([...]) -> nil
+```
+
+Sets the stage number (progression order) for the stage (starting from `1`), removing its previous ones.  
+You can add this stage to multiple indices.  
+If called without arguments, it will be removed from the progression list.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `[...]`       | number(s) or table | A variable amount of indices to set. <br>Alternatively, a table containing them can be provided. |
+
+<br><br>
+
+<a name="add_room"></a>
+```lua
+stage:add_room(...) -> nil
+```
+
+Adds a new room(s) to the stage, and adds it as a variant to the environment log (if applicable).  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `...`         | string(s) or table | A variable amount of `.rorlvl` paths. <br>Alternatively, a table containing them can be provided. |
+
+<br><br>
+
+<a name="add_interactable"></a>
+```lua
+stage:add_interactable(...) -> nil
+```
+
+Adds the interactable card(s) to the stage's spawn pool.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `...`         | Card ID(s), Card string identifier(s), Interactable_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
+
+<br><br>
+
+<a name="add_interactable_loop"></a>
+```lua
+stage:add_interactable_loop(...) -> nil
+```
+
+Adds the interactable card(s) to the stage's post-loop spawn pool.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `...`         | Card ID(s), Card string identifier(s), Interactable_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
+
+<br><br>
+
+<a name="clear_interactables"></a>
+```lua
+stage:clear_interactables(loop) -> nil
+```
+
+Removes all interactable cards from the stage's spawn pool.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `loop`        | bool     | If `true`, will clear the loop spawn pool instead. |
+
+<br><br>
+
+<a name="add_monster"></a>
+```lua
+stage:add_monster(...) -> nil
+```
+
+Adds the monster card(s) to the stage's spawn pool.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `...`         | Card ID(s), Card string identifier(s), Monster_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
+
+<br><br>
+
+<a name="add_interactable_loop"></a>
+```lua
+stage:add_monster_loop(...) -> nil
+```
+
+Adds the monster card(s) to the stage's post-loop spawn pool.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `...`         | Card ID(s), Card string identifier(s), Monster_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
+
+<br><br>
+
+<a name="clear_monsters"></a>
+```lua
+stage:clear_monsters(loop) -> nil
+```
+
+Removes all monster cards from the stage's spawn pool.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `loop`        | bool     | If `true`, will clear the loop spawn pool instead. |
+
+<br><br>
