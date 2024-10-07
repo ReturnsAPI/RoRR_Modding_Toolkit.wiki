@@ -21,6 +21,7 @@
   * [`stage:set_log_icon`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_icon)
   * [`stage:set_log_view_start`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_view_start)
   * [`stage:set_log_hidden`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_hidden)
+  * [`stage:set_title_screen_properties`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_title_screen_properties)
 
 <br><br>
 
@@ -303,3 +304,17 @@ Sets whether or not the log is hidden in Logbook until picked up.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `bool`        | bool     | `true` - The log is hidden until picked up. <br>`false` - The log is not hidden.
+
+<br><br>
+
+<a name="set_title_screen_properties"></a>
+```lua
+stage:set_title_screen_properties(ground_strip, obj_sprites, force_draw_depth) -> nil
+```
+
+TODO
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `
