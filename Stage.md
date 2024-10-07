@@ -129,7 +129,7 @@ stage:set_index([...]) -> nil
 
 Sets the stage number (progression order) for the stage (starting from `1`), removing its previous ones.  
 You can add this stage to multiple indices.  
-If called without arguments, it will be removed from the progression list.  
+If called without arguments, it will be removed from the progression order.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
