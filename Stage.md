@@ -113,7 +113,7 @@ Returns a Stage object from the given stage ID.
 stage:set_log_icon(sprite) -> nil
 ```
 
-Changes the image used for the small icon in Logbook (163px x 68px).
+Changes the sprite used for the small icon in Logbook (163px x 68px).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
