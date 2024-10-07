@@ -13,7 +13,7 @@
     <summary><i>Survivor Creation<i></summary>
 
     - [Survivor](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor)
-    - [Survivor Log](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor_Log)
+    - [Survivor_Log](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Survivor_Log)
     - [Skill](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill)
     - [State](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/State)
 
