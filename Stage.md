@@ -10,6 +10,7 @@
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#instance-methods)
   * [`stage:set_log_icon`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_icon)
+  * [`stage:set_log_hidden`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_hidden)
   * [`stage:set_index`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_index)
   * [`stage:add_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_room)
   * [`stage:get_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#get_room)
@@ -120,6 +121,20 @@ Changes the sprite used for the small icon in Logbook (163px x 68px).
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `sprite`      | sprite   | The sprite to use (163px x 68px). |
+
+<br><br>
+
+<a name="set_log_hidden"></a>
+```lua
+stage:set_log_hidden(bool) -> nil
+```
+
+Set whether or not the log is hidden in Logbook until picked up.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `bool`        | bool     | `true` - The log is hidden until picked up. <br>`false` - The log is not hidden.
 
 <br><br>
 
