@@ -208,7 +208,7 @@ Adds the monster card(s) to the stage's spawn pool.
 
 <br><br>
 
-<a name="add_interactable_loop"></a>
+<a name="add_monster_loop"></a>
 ```lua
 stage:add_monster_loop(...) -> nil
 ```
