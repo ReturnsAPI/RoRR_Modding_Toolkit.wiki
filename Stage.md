@@ -9,8 +9,6 @@
   * [`Stage.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#wrap)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#instance-methods)
-  * [`stage:set_log_icon`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_icon)
-  * [`stage:set_log_hidden`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_hidden)
   * [`stage:set_index`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_index)
   * [`stage:add_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_room)
   * [`stage:get_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#get_room)
@@ -20,6 +18,8 @@
   * [`stage:add_monster`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_monster)
   * [`stage:add_monster_loop`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_monster_loop)
   * [`stage:clear_monsters`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#clear_monsters)
+  * [`stage:set_log_icon`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_icon)
+  * [`stage:set_log_hidden`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_hidden)
 
 <br><br>
 
@@ -109,35 +109,6 @@ Returns a Stage object from the given stage ID.
 ---
 
 ## Instance Methods
-
-<a name="set_log_icon"></a>
-```lua
-stage:set_log_icon(sprite) -> nil
-```
-
-Changes the sprite used for the small icon in Logbook (163px x 68px).
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `sprite`      | sprite   | The sprite to use (163px x 68px). |
-
-<br><br>
-
-<a name="set_log_hidden"></a>
-```lua
-stage:set_log_hidden(bool) -> nil
-```
-
-Sets whether or not the log is hidden in Logbook until picked up.  
-`false` by default.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `bool`        | bool     | `true` - The log is hidden until picked up. <br>`false` - The log is not hidden.
-
-<br><br>
 
 <a name="set_index"></a>
 ```lua
@@ -287,3 +258,32 @@ Removes all monster cards from the stage's spawn pool.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `[loop]`      | bool     | If `true`, will clear the loop spawn pool instead. |
+
+<br><br>
+
+<a name="set_log_icon"></a>
+```lua
+stage:set_log_icon(sprite) -> nil
+```
+
+Changes the sprite used for the small icon in Logbook (163px x 68px).
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `sprite`      | sprite   | The sprite to use (163px x 68px). |
+
+<br><br>
+
+<a name="set_log_hidden"></a>
+```lua
+stage:set_log_hidden(bool) -> nil
+```
+
+Sets whether or not the log is hidden in Logbook until picked up.  
+`false` by default.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `bool`        | bool     | `true` - The log is hidden until picked up. <br>`false` - The log is not hidden.
