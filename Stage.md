@@ -19,6 +19,7 @@
   * [`stage:add_monster_loop`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_monster_loop)
   * [`stage:clear_monsters`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#clear_monsters)
   * [`stage:set_log_icon`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_icon)
+  * [`stage:set_log_view_start`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_view_start)
   * [`stage:set_log_hidden`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_hidden)
 
 <br><br>
@@ -272,6 +273,21 @@ Changes the sprite used for the small icon in Logbook (163px x 68px).
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `sprite`      | sprite   | The sprite to use (163px x 68px). |
+
+<br><br>
+
+<a name="set_log_view_start"></a>
+```lua
+stage:set_log_view_start(x, y) -> nil
+```
+
+Sets the initial position of the freecam view in the Logbook.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `x`           | number   | The initial x position. |
+| `y`           | number   | The initial y position. |
 
 <br><br>
 
