@@ -36,6 +36,7 @@
     - [Artifact](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Artifact)
     - [Object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object)
     - [Interactable](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable)
+    - [(v1.1.11) Difficulty](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty)
 
     </details>
     <details open>
