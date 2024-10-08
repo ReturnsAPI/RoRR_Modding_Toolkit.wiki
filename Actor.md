@@ -57,8 +57,8 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 `damager` is a [`Damager object`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).
 | **Callback** |        **Arguments**       | **Description** |
 | ------------ | ---------------------------------- | --------------- |
-| "onStatRecalc" | `actor, stack_count`     | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
-| "onPostStatRecalc" | `actor, stack_count` | Called after `onStatRecalc` has been called for all actors. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
+| "onStatRecalc" | `actor`                  | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
+| "onPostStatRecalc" | `actor`              | Called after `onStatRecalc` has been called for all actors. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
 | "onSkillUse" | `actor`                    | Called whenever the skill passed in `skill_id` is used. |
 | "onBasicUse" | `actor`                    | Called whenever the primary skill is used. |
 | "onAttack"   | `actor, damager`           | Called whenever an attack damager that can proc is created. |
