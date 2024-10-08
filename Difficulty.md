@@ -1,0 +1,156 @@
+**Available in v1.1.11**
+
+* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#enums)
+  * [`Difficulty.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#ARRAY)
+
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#static-methods)
+  * [`Difficulty.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#new)
+  * [`Difficulty.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#find)
+  * [`Difficulty.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#wrap)
+
+* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#instance-methods)
+  * [`difficulty:is_active`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#is_active)
+  * [`difficulty:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#add_callback)
+  * [`difficulty:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#clear_callbacks)
+
+* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#callbacks)
+
+<br><br>
+
+---
+
+## Enums
+
+<a name="ARRAY"></a>
+```lua
+Difficulty.ARRAY = {
+    namespace               = 0,
+    identifier              = 1,
+    token_name              = 2,
+    token_description       = 3,
+    sprite_id               = 4,
+    sprite_loadout_id       = 5,
+    primary_color           = 6,
+    sound_id                = 7,
+    diff_scale              = 8,
+    general_scale           = 9,
+    point_scale             = 10,
+    is_monsoon_or_higher    = 11,
+    allow_blight_spawns     = 12
+}
+```
+
+<br><br>
+
+---
+
+## Static Methods
+
+<a name="new"></a>
+```lua
+Difficulty.new(namespace, identifier) -> Difficulty object
+```
+
+Creates a new difficulty with the given namespace and identifier if it does not already exist.  
+Returns the new Difficulty object, or the existing one if it already exists.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `namespace`   | string   | The namespace for the difficulty. |
+| `identifier`  | string   | The identifier for the difficulty. |
+
+<br><br>
+
+<a name="find"></a>
+```lua
+Difficulty.find(namespace, [identifier]) -> Difficulty object
+```
+
+Returns a Difficulty object of the object to search for.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `namespace`   | string   | The namespace the difficulty is in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-rainstorm`). |
+| `[identifier]` | string  | The identifier of the difficulty. <br>Optional if provided in `namespace` already. |
+
+<br><br>
+
+<a name="wrap"></a>
+```lua
+Difficulty.wrap(diff_id) -> Difficulty object
+```
+
+Returns an Difficulty object from the given difficulty ID.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `diff_id`     | number   | The difficulty ID.  |
+
+<br><br>
+
+---
+
+## Instance Methods
+
+<a name="is_active"></a>
+```lua
+difficulty:is_active() -> bool
+```
+
+Returns `true` if the difficulty is active in the current run.
+
+**Parameters:**  
+None
+
+<br><br>
+
+<a name="add_callback"></a>
+```lua
+difficulty:add_callback(callback, func) -> nil
+```
+
+Registers a callback for the difficulty.  
+Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#callbacks).
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `callback`    | string   | The type of callback to register (listed below). |
+| `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
+
+**Callbacks:**  
+| **Callback** | **Arguments** | **Description** |
+| ------------ | ------------- | --------------- |
+| "onRunStart" | None          | Called when a run starts. |
+| "onRunEnd"   | None          | Called when the run ends. |
+| "onStep"     | None          | Called every frame. |
+| "onDraw"     | None          | Called every frame (for drawing). |
+
+<br><br>
+
+<a name="clear_callbacks"></a>
+```lua
+difficulty:clear_callbacks() -> nil
+```
+
+Removes all callbacks associated with the difficulty. 
+
+**Parameters:**  
+None
+
+<br><br>
+
+---
+
+## Callbacks
+
+Alternative to [`difficulty:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#add_callback).  
+(`func` parameters can be found there)    
+
+`difficulty:onRunStart(func)`  
+`difficulty:onRunEnd(func)`  
+`difficulty:onStep(func)`  
+`difficulty:onDraw(func)`  
