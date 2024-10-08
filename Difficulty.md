@@ -223,10 +223,45 @@ difficulty:set_scaling(difficulty, general, point) -> nil
 
 Sets the scaling factors for the difficulty.
 
+`diff_scale` - Affects enemy stat scaling. // `0.06 (Drizzle), 0.12 (Rainstorm), 0.16 (Monsoon)`
+`general_scale` - Affects multiple values (timer, costs, stats, etc.) // `1.0 (Drizzle), 2.0 (Rainstorm), 3.0 (Monsoon)`
+`point_scale` - Affects director credit scaling. // `1.0 (Drizzle), 1.0 (Rainstorm), 1.7 (Monsoon)`
+
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `difficulty`  | number   | 
+| `difficulty`  | number   | Sets `diff_scale`.
+| `general`     | number   | Sets `general_scale`.
+| `point`       | number   | Sets `point_scale`.
+
+<br><br>
+
+<a name="set_monsoon_or_higher"></a>
+```lua
+difficulty:set_monsoon_or_higher(monsoon_or_higher) -> nil
+```
+
+If `true`, the difficulty will be classified as being at least as hard as Monsoon.  
+Affects some achievements.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `monsoon_or_higher` | bool | Sets `monsoon_or_higher`.
+
+<br><br>
+
+<a name="allow_blight_spawns"></a>
+```lua
+difficulty:allow_blight_spawns(allow_blight_spawns) -> nil
+```
+
+If `true`, Blighted elites will be able to spawn. 
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `allow_blight_spawns` | bool | Sets `allow_blight_spawns`.
 
 <br><br>
 
