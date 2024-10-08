@@ -44,6 +44,8 @@ Actor.add_callback(callback, id, func, [skill], [all_damage]) -> nil
 Registers a callback for all actors.  
 Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks).
 
+Note: Adding too many onPreStep, onPostStep, and onDraw seems to lag quite a bit, so an alternative is being thought of as of now.  
+
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
