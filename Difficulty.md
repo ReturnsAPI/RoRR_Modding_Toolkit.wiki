@@ -15,6 +15,13 @@ will go with yours
   * [`difficulty:is_active`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#is_active)
   * [`difficulty:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#add_callback)
   * [`difficulty:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#clear_callbacks)
+  * [`difficulty:set_text`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_text)
+  * [`difficulty:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_sprite)
+  * [`difficulty:set_primary_color`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_primary_color)
+  * [`difficulty:set_sound`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_sound)
+  * [`difficulty:set_scaling`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_scaling)
+  * [`difficulty:set_monsoon_or_higher`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_monsoon_or_higher)
+  * [`difficulty:allow_blight_spawns`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#allow_blight_spawns)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#callbacks)
 
@@ -143,6 +150,83 @@ Removes all callbacks associated with the difficulty.
 
 **Parameters:**  
 None
+
+<br><br>
+
+<a name="set_text"></a>
+```lua
+difficulty:set_text(name, description) -> nil
+```
+
+Directly sets the name and description for the difficulty.  
+(However, it is recommended to use [language](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Language) files for localization swapping).  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `name`        | string   | The name for the difficulty. |
+| `description` | string   | The description for the difficulty. |
+
+<br><br>
+
+<a name="set_sprite"></a>
+```lua
+difficulty:set_sprite(small, large) -> nil
+```
+
+Sets the small and large icon sprites.  
+These should be spritesheets of 5 images (25px x 19px) and 4 images (50px x 38px) respectively.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `small`       | sprite   | The sprite for the small icon. |
+| `large`       | sprite   | The sprite for the large icon. |
+
+<br><br>
+
+<a name="set_primary_color"></a>
+```lua
+difficulty:set_primary_color(R, [G], [B]) -> nil
+difficulty:set_primary_colour(R, [G], [B]) -> nil
+```
+
+Sets the difficulty color.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `R`           | number   | The red hex value. <br>You can alternatively supply a color directly (from [Color](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color) or otherwise). |
+| `[G]`         | number   | The green hex value. |
+| `[B]`         | number   | The blue hex value. |
+
+<br><br>
+
+<a name="set_sound"></a>
+```lua
+difficulty:set_sound(sound_id) -> nil
+```
+
+Sets the difficulty sound effect when selecting it.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `sound_id`    | number   | The ID of the sound asset to use.
+
+<br><br>
+
+<a name="set_scaling"></a>
+```lua
+difficulty:set_scaling(difficulty, general, point) -> nil
+```
+
+Sets the scaling factors for the difficulty.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `difficulty`  | number   | 
 
 <br><br>
 
