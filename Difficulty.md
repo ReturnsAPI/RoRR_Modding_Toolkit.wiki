@@ -1,5 +1,3 @@
-**Available in v1.1.11**
-
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#enums)
   * [`Difficulty.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#ARRAY)
 
