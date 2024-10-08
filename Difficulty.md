@@ -86,7 +86,7 @@ Returns a Difficulty object of the object to search for.
 
 <a name="wrap"></a>
 ```lua
-Difficulty.wrap(diff_id) -> Difficulty object
+Difficulty.wrap(difficulty_id) -> Difficulty object
 ```
 
 Returns an Difficulty object from the given difficulty ID.
@@ -94,7 +94,7 @@ Returns an Difficulty object from the given difficulty ID.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `diff_id`     | number   | The difficulty ID.  |
+| `difficulty_id` | number | The difficulty ID.  |
 
 <br><br>
 
