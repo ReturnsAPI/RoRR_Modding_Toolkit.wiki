@@ -1,5 +1,3 @@
-**Available in v1.1.11**
-
 This class is still being figured out, and is just a property wrapper for now.  
 
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Gamemode#enums)
