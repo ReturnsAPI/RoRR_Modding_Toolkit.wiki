@@ -41,6 +41,8 @@ Returns the new Gamemode object, or the existing one if it already exists.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
+| `namespace`   | string   | The namespace for the gamemode. |
+| `identifier`  | string   | The identifier for the gamemode. |
 | `[count_normal_unlocks]` | bool | |
 | `[count_towards_games_played]` | bool | |
 
@@ -63,7 +65,7 @@ Returns a Gamemode object of the gamemode to search for.
 
 <a name="wrap"></a>
 ```lua
-Gamemode.wrap(gamemode_id) -> Difficulty object
+Gamemode.wrap(gamemode_id) -> Gamemode object
 ```
 
 Returns a Gamemode object from the given gamemode ID.
