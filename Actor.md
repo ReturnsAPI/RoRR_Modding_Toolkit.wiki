@@ -51,7 +51,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | `id`          | string   | The identifier to register under. |
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
 | `skill`       | number or Skill object | The skill to register for. <br>Used by the onSkillUse callback. |
-| `[all_damage]` | function | Whether or not the callback should also be called by damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
+| `[all_damage]` | function | Whether or not the callback should also be called by <br>damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
 
 **Callbacks:**  
 `damager` is a [`Damager object`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).
