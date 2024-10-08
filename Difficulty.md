@@ -131,8 +131,8 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 **Callbacks:**  
 | **Callback** | **Arguments** | **Description** |
 | ------------ | ------------- | --------------- |
-| "onRunStart" | None          | Called when a run starts. |
-| "onRunEnd"   | None          | Called when the run ends. |
+| "onActive"   | None          | Called when the difficulty is changed to this one. <br>Only applies at the start of and during a run. |
+| "onInactive" | None          | Called when the difficulty is changed to another one. <br>Only applies at the end of and during a run. |
 | "onStep"     | None          | Called every frame. |
 | "onDraw"     | None          | Called every frame (for drawing). |
 
@@ -269,7 +269,7 @@ If `true`, Blighted elites will be able to spawn.
 Alternative to [`difficulty:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#add_callback).  
 (`func` parameters can be found there)    
 
-`difficulty:onRunStart(func)`  
-`difficulty:onRunEnd(func)`  
+`difficulty:onActive(func)`  
+`difficulty:onInactive(func)`  
 `difficulty:onStep(func)`  
 `difficulty:onDraw(func)`  
