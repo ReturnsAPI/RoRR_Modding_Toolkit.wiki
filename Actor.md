@@ -3,6 +3,7 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#static-methods)
   * [`Actor.add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_callback)
   * [`Actor.remove_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#remove_callback)
+  * [`Actor.callback_exists`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callback_exists)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#instance-methods)
   * [`actor:is_grounded`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#is_grounded)
@@ -90,6 +91,20 @@ Removes the callback with the given ID.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `id`          | string   | The identifier of the callback to remove. |
+
+<br><br>
+
+<a name="callback_exists"></a>
+```lua
+Actor.callback_exists(id) -> nil
+```
+
+Returns `true` if a callback with that id exists. 
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `id`          | string   | The identifier of the callback to check. |
 
 <br><br>
 
