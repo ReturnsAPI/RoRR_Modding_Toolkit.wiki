@@ -42,7 +42,7 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
 Actor.add_callback(callback, id, func, [skill], [all_damage]) -> nil
 ```
 
-**[!] If you only need to target a specific instance, add an Instance callback instead.**  
+**[!] If you only need to target a specific instance, add an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback) instead.**  
 **These callbacks will loop over every actor.**  
 
 Registers a callback for all actors.  
@@ -464,6 +464,9 @@ Sets a new state for the actor.
 ---
 
 ## Callbacks
+
+**[!] If you only need to target a specific instance, add an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback) instead.**  
+**These callbacks will loop over every actor.**  
 
 Alternative to [`Actor.add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_callback).  
 (`func` parameters can be found there)  
