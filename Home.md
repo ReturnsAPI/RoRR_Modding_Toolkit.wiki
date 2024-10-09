@@ -4,6 +4,9 @@ To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.12` as a dependency
 ```lua
 mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then for _, c in ipairs(m.Classes) do if m[c] then _G[c] = m[c] end end end end end)
 
+For new modders:  
+Install and import both [GlobalExtensions and ObjectBrowser](https://github.com/AndreLouisIssa/ReturnOfModding/tree/e65c1ad2aecde860d1be0d989adbe1ee7c651958/examples/plugins) if you want to see variables, vanilla functions, etc.  
+
 ```
 
 <br>
