@@ -6,7 +6,7 @@ mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "tab
 
 ```
 
-For new modders:  
+**For new modders:**  
 Install and import both [GlobalExtensions and ObjectBrowser](https://github.com/AndreLouisIssa/ReturnOfModding/tree/e65c1ad2aecde860d1be0d989adbe1ee7c651958/examples/plugins) if you want to see variables, vanilla functions, etc.  
 
 <br>
