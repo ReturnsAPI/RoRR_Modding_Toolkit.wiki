@@ -478,12 +478,12 @@ Alternative to [`instance:add_callback()`](https://github.com/RoRRModdingToolkit
 `skill` : The skill to check the usage of.  
 `all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
 
-Instance Callbacks
+Instance Callbacks  
 `instance:onPreStep(id, func)`  
 `instance:onPostStep(id, func)`  
 `instance:onDraw(id, func)`  
 
-Actor-specific Callbacks
+Actor-specific Callbacks  
 `instance:onStatRecalc(id, func)`  
 `instance:onPostStatRecalc(id, func)`  
 `instance:onSkillUse(id, func, skill)`  
