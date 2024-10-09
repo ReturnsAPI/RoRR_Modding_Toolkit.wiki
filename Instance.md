@@ -22,6 +22,11 @@
   * [`instance:is_colliding()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#is_colliding)
   * [`instance:get_collisions()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#get_collisions)
   * [`instance:draw_collision()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#draw_collision)
+  * [`instance:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback)
+  * [`instance:remove_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#remove_callback)
+  * [`instance:callback_exists()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#callback_exists)
+
+* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#callbacks)
 
 <br><br>
 
@@ -386,3 +391,110 @@ You must place this within a Draw event to work.
 
 **Parameters:**  
 None
+
+<br><br>
+
+<a name="add_callback"></a>
+```lua
+instance:add_callback(callback, id, func, [skill], [all_damage]) -> nil
+```
+
+Registers a callback for the instance.  
+Callbacks are removed on the instance's destruction.  
+Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#callbacks).
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `callback`    | string   | The type of callback to register (listed below). |
+| `id`          | string   | The identifier to register under. |
+| `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
+| `skill`       | number or Skill object | The skill to register for. <br>Used by the onSkillUse callback. |
+| `[all_damage]` | function | Whether or not the callback should also be called by <br>damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
+
+**Instance Callbacks:**  
+| **Callback** |        **Arguments**       | **Description** |
+| ------------ | ---------------------------------- | --------------- |
+| "onPreStep"  | `inst`                     | Called every frame (pre-step). |
+| "onPostStep" | `inst`                     | Called every frame (post-step). |
+| "onDraw"     | `inst`                     | Called every frame (for drawing). |
+
+**Actor-specific Callbacks:**  
+`damager` is a [`Damager object`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).
+| **Callback** |        **Arguments**       | **Description** |
+| ------------ | ---------------------------------- | --------------- |
+| "onStatRecalc" | `actor`                  | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
+| "onPostStatRecalc" | `actor`              | Called after `onStatRecalc` has been called for all actors. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
+| "onSkillUse" | `actor`                    | Called whenever the skill passed in `skill_id` is used. |
+| "onBasicUse" | `actor`                    | Called whenever the primary skill is used. |
+| "onAttack"   | `actor, damager`           | Called whenever an attack damager that can proc is created. |
+| "onPostAttack" | `actor, damager`         | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
+| "onHit"      | `actor, victim, damager`   | Called whenever an attack damager that can proc hits a target. |
+| "onKill"     | `actor, victim`            | Called when this actor kills a target. |
+| "onDamaged"  | `actor, damager`           | Called when this actor takes damage. |
+| "onDamageBlocked" | `actor, damager`      | Called when this actor blocks damage. |
+| "onHeal"     | `actor, amount`            | Called when this actor is healed.<br>`amount` is the raw heal value. |
+| "onShieldBreak" | `actor`                 | Called when this actor loses all their shield. |
+| "onInteract" | `actor, interactable`      | Called when this actor uses an interactable. |
+| "onEquipmentUse" | `actor, equipment`     | Called when this actor uses an equipment item. |
+
+<br><br>
+
+<a name="remove_callback"></a>
+```lua
+instance:remove_callback(id) -> nil
+```
+
+Removes the callback with the given ID.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `id`          | string   | The identifier of the callback to remove. |
+
+<br><br>
+
+<a name="callback_exists"></a>
+```lua
+instance:callback_exists(id) -> nil
+```
+
+Returns `true` if a callback with that id exists. 
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `id`          | string   | The identifier of the callback to check. |
+
+<br><br>
+
+---
+
+## Callbacks
+
+Alternative to [`instance:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback).  
+(`func` parameters can be found there)  
+
+`skill` : The skill to check the usage of.  
+`all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
+
+Instance Callbacks
+`instance:onPreStep(id, func)`  
+`instance:onPostStep(id, func)`  
+`instance:onDraw(id, func)`  
+
+Actor-specific Callbacks
+`instance:onStatRecalc(id, func)`  
+`instance:onPostStatRecalc(id, func)`  
+`instance:onSkillUse(id, func, skill)`  
+`instance:onBasicUse(id, func)`  
+`instance:onAttack(id, func, all_damage)`  
+`instance:onPostAttack(id, func, all_damage)`  
+`instance:onHit(id, func, all_damage)`  
+`instance:onKill(id, func)`  
+`instance:onDamaged(id, func)`  
+`instance:onDamageBlocked(id, func)`  
+`instance:onHeal(id, func)`  
+`instance:onShieldBreak(id, func)`  
+`instance:onInteract(id, func)`  
+`instance:onEquipmentUse(id, func)`  
