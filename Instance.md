@@ -484,17 +484,17 @@ Alternative to [`instance:add_callback()`](https://github.com/RoRRModdingToolkit
 `instance:onDraw(id, func)`  
 
 **Actor-specific Callbacks:**  
-`instance:onStatRecalc(id, func)`  
-`instance:onPostStatRecalc(id, func)`  
-`instance:onSkillUse(id, func, skill)`  
-`instance:onBasicUse(id, func)`  
-`instance:onAttack(id, func, all_damage)`  
-`instance:onPostAttack(id, func, all_damage)`  
-`instance:onHit(id, func, all_damage)`  
-`instance:onKill(id, func)`  
-`instance:onDamaged(id, func)`  
-`instance:onDamageBlocked(id, func)`  
-`instance:onHeal(id, func)`  
-`instance:onShieldBreak(id, func)`  
-`instance:onInteract(id, func)`  
-`instance:onEquipmentUse(id, func)`  
+`actor:onStatRecalc(id, func)`  
+`actor:onPostStatRecalc(id, func)`  
+`actor:onSkillUse(id, func, skill)`  
+`actor:onBasicUse(id, func)`  
+`actor:onAttack(id, func, all_damage)`  
+`actor:onPostAttack(id, func, all_damage)`  
+`actor:onHit(id, func, all_damage)`  
+`actor:onKill(id, func)`  
+`actor:onDamaged(id, func)`  
+`actor:onDamageBlocked(id, func)`  
+`actor:onHeal(id, func)`  
+`actor:onShieldBreak(id, func)`  
+`actor:onInteract(id, func)`  
+`actor:onEquipmentUse(id, func)`  
