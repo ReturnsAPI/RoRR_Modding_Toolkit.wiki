@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.11` as a dependency, and place the following line in your code:  
+To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.12` as a dependency, and place the following line in your code:  
 ```lua
 mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then for _, c in ipairs(m.Classes) do if m[c] then _G[c] = m[c] end end end end end)
 
@@ -15,6 +15,10 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.12
+* Instance : Added callback system for an individual instance.
+    * Callbacks are removed on the instance's destruction.
 
 ### v1.1.11
 * Added Difficulty class
