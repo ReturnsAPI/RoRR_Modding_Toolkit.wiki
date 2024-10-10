@@ -4,6 +4,7 @@ Player RMT objects are children of both [`Instance`](https://github.com/RoRRModd
   * [`Player.get_client()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_client)
   * [`Player.get_host()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_host)
   * [`Player.get_from_name()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_from_name)
+  * [`Player.add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#add_callback)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#instance-methods)
   * [`player:get_equipment()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_equipment)
@@ -11,6 +12,8 @@ Player RMT objects are children of both [`Instance`](https://github.com/RoRRModd
   * [`player:get_equipment_cooldown()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_equipment_cooldown)
   * [`player:reduce_equipment_cooldown()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#reduce_equipment_cooldown)
   * [`player:get_equipment_use_direction()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_equipment_use_direction)
+
+* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#callbacks)
 
 <br><br>
 
@@ -54,6 +57,16 @@ Returns the Player object with the given name (for `oP` instances, the variable 
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `name`        | string   | The name of the player to get. |
+
+<br><br>
+
+<a name="add_callback"></a>
+```lua
+Player.add_callback(callback, id, func, [skill], [all_damage]) -> nil
+```
+
+Registers an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback) to be added for the local player at the start of each run.  
+Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#callbacks).
 
 <br><br>
 
@@ -124,3 +137,33 @@ The second return value is either `true` (right) or `false` (left).
 
 **Parameters:**  
 None
+
+<br><br>
+
+---
+
+## Callbacks
+
+Alternative to [`Player.add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#add_callback).  
+(`func` parameters can be found [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback))  
+
+`skill` : The skill to check the usage of.  
+`all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
+
+`Player:onPreStep(id, func)`  
+`Player:onPostStep(id, func)`  
+`Player:onDraw(id, func)`  
+`Player:onStatRecalc(id, func)`  
+`Player:onPostStatRecalc(id, func)`  
+`Player:onSkillUse(id, func, skill)`  
+`Player:onBasicUse(id, func)`  
+`Player:onAttack(id, func, all_damage)`  
+`Player:onPostAttack(id, func, all_damage)`  
+`Player:onHit(id, func, all_damage)`  
+`Player:onKill(id, func)`  
+`Player:onDamaged(id, func)`  
+`Player:onDamageBlocked(id, func)`  
+`Player:onHeal(id, func)`  
+`Player:onShieldBreak(id, func)`  
+`Player:onInteract(id, func)`  
+`Player:onEquipmentUse(id, func)`  
