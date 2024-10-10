@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.12` as a dependency, and place the following line in your code:  
+To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.13` as a dependency, and place the following line in your code:  
 ```lua
 mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then for _, c in ipairs(m.Classes) do if m[c] then _G[c] = m[c] end end end end end)
 
@@ -18,6 +18,12 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.13
+* Instance : get_data tables and Instance callbacks are no longer instantly deleted for players on-death.
+* Player : Added add_callback, which automatically assigns Instance callbacks to the local player on run start.
+* Stage : clear_rooms now removes environment logs properly.
+* Language : translate_token now returns the input if the associated text cannot be found.
 
 ### v1.1.12
 * Instance : Added callback system for an individual instance.
