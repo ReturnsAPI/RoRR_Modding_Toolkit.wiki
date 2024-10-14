@@ -16,7 +16,7 @@
   * [`difficulty:set_sound`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_sound)
   * [`difficulty:set_scaling`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_scaling)
   * [`difficulty:set_monsoon_or_higher`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_monsoon_or_higher)
-  * [`difficulty:allow_blight_spawns`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#allow_blight_spawns)
+  * [`difficulty:set_allow_blight_spawns`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_allow_blight_spawns)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#callbacks)
 
@@ -246,9 +246,9 @@ Affects some achievements.
 
 <br><br>
 
-<a name="allow_blight_spawns"></a>
+<a name="set_allow_blight_spawns"></a>
 ```lua
-difficulty:allow_blight_spawns(allow_blight_spawns) -> nil
+difficulty:set_allow_blight_spawns(allow_blight_spawns) -> nil
 ```
 
 If `true`, Blighted elites will be able to spawn. 
