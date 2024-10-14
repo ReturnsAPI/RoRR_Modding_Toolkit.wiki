@@ -22,6 +22,8 @@ Takes in a sequential table (e.g., `{"a", "b", "c"}) of keys to lock, and return
 | ------------- | -------- | --------------- |
 | `t`           | table    | A sequential table of keys. |
 
+<br><br>
+
 ```lua
 proxy:lock([lock_table]) -> table
 ```
