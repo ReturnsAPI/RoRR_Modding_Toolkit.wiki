@@ -1,8 +1,16 @@
 Documentation for RoRR Modding Toolkit.  
 
-To use, include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.13` as a dependency, and place the following line in your code:  
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.14` as a dependency in `manifest.json`.
+
+To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
-mods.on_all_mods_loaded(function() for _, m in pairs(mods) do if type(m) == "table" and m.RoRR_Modding_Toolkit then for _, c in ipairs(m.Classes) do if m[c] then _G[c] = m[c] end end end end end)
+mods["RoRRModdingToolkit-RoRR_Modding_Toolkit"].auto()
+
+```
+
+Alternatively, you can store these references in a variable:
+```lua
+local RMT = mods["RoRRModdingToolkit-RoRR_Modding_Toolkit"].setup()
 
 ```
 
@@ -17,6 +25,25 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.14
+* Now using ENVY to make own global variables private to self, and for new class ref import methods.
+* Internal restructuring to make all classes read-only (does not affect end-user functionality as listed on the docs).
+    * Previously, a user could write `Item.new = "abc"` and brick every item mod for example.
+* Changed required one-line (for auto-adding class refs) and initialize call.
+    * Legacy support : If `__initialize` or `__post_initialize` are detected, then the classes will be automatically added to the mod's `_G`.
+* Initialize : Will now print a message to console if a mod's initialize/post_initialize fails to run.
+    * They will also now run in mod load order.
+* Added wrappers for remaining classes in the global `class_` arrays.
+* Added Proxy class.
+* Language : Fallback to english.json if the language file in a mod doesn't exist for the current language.
+    * Added `register_autoload` (automatically called if importing with `.auto()`).
+* Difficulty : `allow_blight_spawns` renamed to `set_allow_blight_spawns` to avoid name conflict with class_array property.
+* Stage : `set_index` cap is now equal to the size of `stage_progression_order`.
+* Player : Added `remove_callback` and `callback_exists`.
+* Alarm
+    * If an error is thrown from an alarm function, the source of the alarm will now be logged.
+    * Fixed errors arising from starting a new run before previously added alarms were executed.
 
 ### v1.1.13
 * Instance : get_data tables and Instance callbacks are no longer instantly deleted for players on-death.
