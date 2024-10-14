@@ -13,7 +13,6 @@ Install and import both [GlobalExtensions and ObjectBrowser](https://github.com/
 
 TODO
 - Add examples for all functions
-- Move Interactable with Stage under "Stage Creation" after that is created
 
 <br>
 
