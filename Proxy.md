@@ -34,4 +34,4 @@ NOTE: Once a key lock table is set, it cannot be changed.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `[lock_table]` | table   | A "lock table" (from `Proxy.make_lock_table`). |
+| `[lock_table]` | table   | _Optional:_ a "lock table" (from `Proxy.make_lock_table`). |
