@@ -31,6 +31,8 @@ proxy:lock([lock_table]) -> table
 Locks the table, or specified keys.  
 NOTE: Once a key lock table is set, it cannot be changed.  
 
+Returns the proxy reference back.  
+
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
