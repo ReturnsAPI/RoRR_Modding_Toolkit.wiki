@@ -7,6 +7,7 @@
     - [Specific Modding Info](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Specific-Modding-Info)
     - [Class](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Class)
     - [GM](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/GM)
+    - [Wrap](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Wrap)
     - [Mod](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Mod)
 
     </details>
