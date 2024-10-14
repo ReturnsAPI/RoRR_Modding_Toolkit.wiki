@@ -24,6 +24,7 @@
     <summary><i>Stage Creation<i></summary>
 
     - [Stage](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage)
+    - [Interactable](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable)
     - [Interactable_Card](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Card)
     - [Monster_Card](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card)
 
@@ -36,7 +37,6 @@
     - [Buff](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff)
     - [Artifact](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Artifact)
     - [Object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object)
-    - [Interactable](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable)
     - [Difficulty](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty)
     - [Gamemode](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Gamemode)
     - [Ending](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Ending)
