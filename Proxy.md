@@ -15,7 +15,7 @@ Returns a table with the ability to lock certain keys (or the entire table) from
 Proxy.make_lock_table(t) -> table
 ```
 
-Takes in a sequential table (e.g., `{"a", "b", "c"}) of keys to lock, and returns a table you can pass into `:lock()`.  
+Takes in a sequential table (e.g., `{"a", "b", "c"}`) of keys to lock, and returns a table you can pass into `:lock()`.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
