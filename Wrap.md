@@ -3,8 +3,8 @@ Wrap.wrap(value) -> RMT object or input value
 ```
 
 Returns a wrapped RMT object of the given value.  
-This only applies to GameMaker Arrays and Instances; 
-for anything else, this will simply return the input value back.
+This only applies to GameMaker Arrays and Instances;  
+for anything else, this will simply return the input value back.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
