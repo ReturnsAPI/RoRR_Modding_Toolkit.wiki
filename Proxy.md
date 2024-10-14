@@ -7,7 +7,7 @@ Returns a table with the ability to lock certain keys (or the entire table) from
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `[t]`         | table    | A base table to use. |
+| `[t]`         | table    | _Optional:_ A base table to use. |
 
 <br><br>
 
