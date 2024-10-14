@@ -67,6 +67,7 @@
     - [Net](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net)
     - [Initialize](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Initialize)
     - [Callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback)
+    - [Proxy](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Proxy)
 
     </details>
     <details open>
