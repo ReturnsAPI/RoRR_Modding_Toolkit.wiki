@@ -5,6 +5,8 @@ Player RMT objects are children of both [`Instance`](https://github.com/RoRRModd
   * [`Player.get_host()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_host)
   * [`Player.get_from_name()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_from_name)
   * [`Player.add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#add_callback)
+  * [`Player.remove_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#remove_callback)
+  * [`Player.callback_exists()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#callback_exists)
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#instance-methods)
   * [`player:get_equipment()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_equipment)
@@ -67,6 +69,34 @@ Player.add_callback(callback, id, func, [skill], [all_damage]) -> nil
 
 Registers an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback) to be added for the local player at the start of each run.  
 Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#callbacks).
+
+<br><br>
+
+<a name="remove_callback"></a>
+```lua
+Player.remove_callback(id) -> nil
+```
+
+Removes the callback with the given ID.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `id`          | string   | The identifier of the callback to remove. |
+
+<br><br>
+
+<a name="callback_exists"></a>
+```lua
+Player.callback_exists(id) -> nil
+```
+
+Returns `true` if a callback with that id exists.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `id`          | string   | The identifier of the callback to check. |
 
 <br><br>
 
