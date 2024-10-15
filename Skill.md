@@ -202,7 +202,6 @@ Sets a bunch of properties.
 | disable_aim_stall               | boolean  | Not sure what that does. |
 | does_change_activity_state      | boolean  | If the skill changes the activity state. <br> Check the `State` section of the wiki. |
 
-
 <br>
 
 ```lua
@@ -213,3 +212,46 @@ Sets the animation property for the skill.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 |upgraded_skill |skill object| The upgraded skill replacing this skill. |
+
+<br>
+
+```lua
+skill:is_unlocked() -> bool
+```
+
+Returns `true` if the skill is unlocked, or has no unlock achievement.
+
+**Parameters:**  
+None
+
+<br>
+
+```lua
+skill:add_achievement([progress_req], [single_run]) -> nil
+```
+
+Creates an achievement for the skill.  
+The skill will be locked until it is completed.  
+
+NOTE: The skill must be added to the survivor's loadout first.  
+(i.e., `Survivor.find(<survivor>):add_skill(skill, <slot>)`)
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `[progress_req]` | number | The amount of progress required to gain the achievement. <br>`1` by default. |
+| `[single_run]` | bool | If `true`, progress will reset on a new run. <br>`false` by default. |
+
+<br>
+
+```lua
+skill:progress_achievement([amount]) -> nil
+```
+
+Adds progress towards the skill's achievement.  
+The skill will be unlocked when the progress requirement is reached.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `[amount]`    | number | The amount of progress to add. <br>`1` by default. |
