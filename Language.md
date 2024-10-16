@@ -45,7 +45,7 @@ Returns the actual text of the localization token in the current language.
 Language.register_autoload() -> nil
 ```
 
-Registers this mod to autoload language files in a `language` folder.  
+Registers this mod to autoload language files in a `languages` folder.  
 This is automatically called if importing RMT with `.auto()`.  
 
 **Parameters:**  
