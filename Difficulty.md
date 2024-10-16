@@ -218,9 +218,9 @@ difficulty:set_scaling(difficulty, general, point) -> nil
 
 Sets the scaling factors for the difficulty.
 
-`diff_scale` - Affects enemy stat scaling. // `0.06 (Drizzle), 0.12 (Rainstorm), 0.16 (Monsoon)`
-`general_scale` - Affects multiple values (timer, costs, stats, etc.) // `1.0 (Drizzle), 2.0 (Rainstorm), 3.0 (Monsoon)`
-`point_scale` - Affects director credit scaling. // `1.0 (Drizzle), 1.0 (Rainstorm), 1.7 (Monsoon)`
+`diff_scale` - Affects enemy stat scaling. // `0.06 (Drizzle), 0.12 (Rainstorm), 0.16 (Monsoon)`  
+`general_scale` - Affects multiple values (timer, costs, stats, etc.) // `1.0 (Drizzle), 2.0 (Rainstorm), 3.0 (Monsoon)`  
+`point_scale` - Affects director credit scaling. // `1.0 (Drizzle), 1.0 (Rainstorm), 1.7 (Monsoon)`  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
