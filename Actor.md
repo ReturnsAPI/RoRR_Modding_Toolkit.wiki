@@ -28,6 +28,9 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
   * [`actor:get_default_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_default_skill)
   * [`actor:get_active_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_active_skill)
   * [`actor:set_default_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#set_default_skill)
+  * [`actor:add_skill_override`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_skill_override)
+  * [`actor:remove_skill_override`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#remove_skill_override)
+  * [`actor:refresh_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#refresh_skill)
   * [`actor:enter_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#enter_state)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks)
@@ -460,6 +463,55 @@ Sets the default skill for the specified slot.
 | ------------- | -------- | --------------- |
 | `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to set. |
 | `skill`       | number or Skill object | The skill to set. |
+
+<br><br>
+
+<a name="add_skill_override"></a>
+```lua
+actor:add_skill_override(slot, skill, [priority]) -> nil
+```
+
+Adds a skill override.  
+If there are no other overrides, replaces `active_skill`.  
+Otherwise only replaces if it has the highest priority.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to add to. |
+| `skill`       | number or Skill object | The skill to add as an override. |
+| `[priority]`  | number   | Higher values take priority over other overrides. <br>`0` by default. |
+
+<br><br>
+
+<a name="remove_skill_override"></a>
+```lua
+actor:remove_skill_override(slot, skill, [priority]) -> nil
+```
+
+Removes a skill override.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to remove from. |
+| `skill`       | number or Skill object | The skill to remove from being an override. |
+| `[priority]`  | number   | This doesn't seem to be required, but it is an optional argument anyway. |
+
+<br><br>
+
+<a name="refresh_skill"></a>
+```lua
+actor:refresh_skill(slot) -> nil
+```
+
+Instantly removes all cooldown from a skill.  
+If the skill has multiple stocks, it will replenish one.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to refresh. |
 
 <br><br>
 
