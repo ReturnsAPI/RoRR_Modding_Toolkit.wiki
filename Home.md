@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.16` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.17` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -26,10 +26,19 @@ TODO
 
 ## Changelog
 
+### v1.1.17
+* Helper
+    * `log_hook` now logs struct variables if self and other are structs.
+    * `log_struct` now adds borders above and below it.
+* Actor : Added `set_default_skill`.
+* Skill
+    * Fixed onStep callback (by making custom ones; now replaced with onPreStep and onPostStep).
+    * Fixed callback `args[3]` being incorrectly wrapped as a Skill object when it is a struct.
+
 ### v1.1.16
 * Resources : `sprite_load` now returns the existing sprite of a given namespace-identifier if it already exists.
 * `pairs` now works properly when iterating over proxy tables.
-* Skill : Added `is_unlocked`, `add_achievement`, `progress_achievement`.
+* Skill : Added `is_unlocked`, `add_achievement`, and `progress_achievement`.
 
 ### v1.1.15
 * Initialize : Forgot to add the error catching to new initialize calling lmao (only the legacy support had it).
