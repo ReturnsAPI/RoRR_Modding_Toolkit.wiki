@@ -25,8 +25,9 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
   * [`actor:buff_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_remove)
   * [`actor:buff_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_stack_count)
   * [`actor:get_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_skill)
-  * [`actor:get_active_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_active_skill)
   * [`actor:get_default_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_default_skill)
+  * [`actor:get_active_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_active_skill)
+  * [`actor:set_default_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#set_default_skill)
   * [`actor:enter_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#enter_state)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks)
@@ -400,12 +401,12 @@ Returns the Skill object of the currently active skill in the specified slot.
 
 <br><br>
 
-<a name="get_active_skill"></a>
+<a name="get_default_skill"></a>
 ```lua
-actor:get_active_skill(slot) -> struct
+actor:get_default_skill(slot) -> struct
 ```
 
-Returns the struct of the active skill in the specified slot.
+Returns the struct of the default skill in the specified slot.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -433,17 +434,32 @@ Returns the struct of the active skill in the specified slot.
 
 <br><br>
 
-<a name="get_default_skill"></a>
+<a name="get_active_skill"></a>
 ```lua
-actor:get_default_skill(slot) -> struct
+actor:get_active_skill(slot) -> struct
 ```
 
-Returns the struct of the default skill in the specified slot.
+Returns the struct of the active skill in the specified slot.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to check. |
+
+<br><br>
+
+<a name="set_default_skill"></a>
+```lua
+actor:set_default_skill(slot, skill) -> nil
+```
+
+Sets the default skill for the specified slot.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to set. |
+| `skill`       | number or Skill object | The skill to set. |
 
 <br><br>
 
