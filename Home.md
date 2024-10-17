@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.17` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.18` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -25,6 +25,15 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.18
+* Actor
+    * `add_skill_override`
+    * `remove_skill_override`
+    * `refresh_skill`
+* Instance : Fixed reported error in onHit callback.
+* Wrap : Is now a public reference again (whoops).
+* Removed accidentally-left debug logging from last patch.
 
 ### v1.1.17
 * Helper
