@@ -39,7 +39,7 @@ GameMaker instances will have their object name displayed, and arrays and struct
 
 <a name="log_struct"></a>
 ```lua
-Helper.log_struct(struct) -> nil
+Helper.log_struct(struct, [indent], [no_borders]) -> nil
 ```
 
 Logs a struct to the console.
@@ -48,6 +48,8 @@ Logs a struct to the console.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `struct`      | struct   | The struct to log. |
+| `[indent]`    | string   | Text to prefix each line with. |
+| `[no_borders]` | bool    | If `true`, top and bottom border lines will not surround the output. |
 
 <br><br>
 
