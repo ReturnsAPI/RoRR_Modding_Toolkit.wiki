@@ -111,7 +111,7 @@ skill:onUnequipped(func) -> nil
 Adds a function to  the specific callback of the skill.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| func          | function | This function will be called when the callback is triggered. <br>The arguments for the function are `actor, skill, index`. <br>`skill` in this case is an ActorSkill struct (use `Skill.wrap(skill.skill_id)` to get the Skill object). |
+| func          | function | This function will be called when the callback is triggered. <br>The arguments for the function are `actor, struct, index`. <br>`struct` in this case is an ActorSkill struct (use `Skill.wrap(struct.skill_id)` to get the Skill object). |
 
 <br>
 
