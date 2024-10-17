@@ -102,7 +102,8 @@ Returns the skill object with the specified namespace and identifier, or nil if 
 ```lua
 skill:onCanActivate(func) -> nil
 skill:onActivate(func) -> nil
-skill:onStep(func) -> nil
+skill:onPreStep(func) -> nil
+skill:onPostStep(func) -> nil
 skill:onEquipped(func) -> nil
 skill:onUnequipped(func) -> nil
 ```
@@ -110,7 +111,7 @@ skill:onUnequipped(func) -> nil
 Adds a function to  the specific callback of the skill.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| func          | function | This function will be called when the callback is triggered. <br>The arguments for the function are `actor, skill, index`. |
+| func          | function | This function will be called when the callback is triggered. <br>The arguments for the function are `actor, skill, index`. <br>`skill` in this case is an ActorSkill struct (use `.skill_id` to get the skill ID). |
 
 <br>
 
