@@ -126,7 +126,7 @@ Sets the player's current equipment.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `equipment`   | number or Equipment object | The new equipment to set. |
+| `equipment`   | number or Equipment object | The new equipment to set. <br>If `-1`, removes equipment. |
 
 <br><br>
 
