@@ -1,8 +1,15 @@
 This module provides helper color functions
 
+
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#static-methods)
+  * [`Color.from_rgb`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#new)
+  * [`Color.from_hex`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#wrap)
+
 ## Methods
 
 ### Creating a new color
+
+<a name="FRGB"></a>
 ```lua
 Color.from_rgb(r,g,b) -> number
 ```
@@ -17,6 +24,7 @@ Returns a Gamemaker color from rgb values.
 
 <br>
 
+<a name="FHEX"></a>
 ```lua
 Color.from_hex(hex) -> number
 Color(hex) -> number
@@ -34,7 +42,7 @@ my_colour = Color.from_hex(0xff00ff) --magenta
 my_colour_2 = Color(0xff0000) --red
 ```
 <br>
-
+<a name="FHSV"></a>
 ```lua
 Color.from_hsv(h,s,v) -> number
 ```
@@ -47,6 +55,7 @@ Returns a calculated Gamemaker color from hsv values.
 
 ### Getting the values of an existing color
 
+<a name="TOHEX"></a>
 ```lua
 Color.to_hex(col) -> number
 ```
@@ -57,6 +66,7 @@ Returns the hex value of an existing Gamemaker color
 
 <br>
 
+<a name="TORGB"></a>
 ```lua
 Color.to_rgb(col) -> r,g,b
 ```
@@ -68,6 +78,7 @@ Returns the Red, Green, Blue values of an existing Gamemaker color
 
 <br>
 
+<a name="TOHSV"></a>
 ```lua
 Color.to_hsv(col) -> h,s,v
 ```
@@ -81,6 +92,7 @@ Returns calculated Hue, Saturation and Values of an existing Gamemaker color
  
 ### Color conversion 
 
+<a name="HSVRGB"></a>
 ```lua
 Color.hsv_to_rgb(h,s,v) -> r,g,b
 ```
@@ -93,6 +105,7 @@ Returns calculated Red, Green and Blue values from a hsv color
 
 <br>
 
+<a name="RGBHSV"></a>
 ```lua
 Color.rgb_to_hsv(r,g,b) -> h,s,v
 ```
@@ -104,6 +117,7 @@ Color.rgb_to_hsv(r,g,b) -> h,s,v
 
 ---
 
+<a name="CONSTANTS"></a>
 ## Color Constants
 
 ```lua
