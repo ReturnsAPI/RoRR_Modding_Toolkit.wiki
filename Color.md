@@ -1,11 +1,60 @@
 This module provides helper color functions
 
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#static-methods)
-  * [`Color.from_rgb`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#new)
-  * [`Color.from_hex`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#wrap)
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#static-methods)
+  * [`Color.from_rgb`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#FRGB)
+  * [`Color.from_hex`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#FHEX)
+  * [`Color.to_hex`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#TOHEX)
+  * [`Color.to_rgb`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#TORGB)
+  * [`Color.to_hsv`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#TOHSV)
+  * [`Color.hsv_to_rgb`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#HSVRGB)
+  * [`Color.rgb_to_hsv`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#RGBHSV)
 
-## Methods
+## Enums
+
+```lua
+Color.AQUA
+Color.BLACK
+Color.BLUE
+Color.DKGRAY
+Color.DKGREY
+Color.FUCHSIA
+Color.GRAY
+Color.GREEN
+Color.LIME
+Color.LTGRAY
+Color.LTGREY
+Color.MAROON
+Color.NAVY
+Color.OLIVE
+Color.ORANGE
+Color.PURPLE
+Color.RED
+Color.SILVER
+Color.TEAL
+Color.WHITE
+Color.YELLOW
+--  item  colors
+Color.ITEM_WHITE
+Color.ITEM_GREEN
+Color.ITEM_RED
+Color.ITEM_YELLOW
+Color.ITEM_ORANGE
+Color.ITEM_PURPLE
+Color.ITEM_GRAY
+Color.ITEM_GREY
+--  text  colors
+Color.TEXT_YELLOW
+Color.TEXT_BLUE
+Color.TEXT_GREEN
+Color.TEXT_RED
+Color.TEXT_LTGRAY
+Color.TEXT_LTGREY
+Color.TEXT_DKGRAY
+Color.TEXT_DKGREY
+```
+
+## Static Methods
 
 ### Creating a new color
 
@@ -116,51 +165,6 @@ Color.rgb_to_hsv(r,g,b) -> h,s,v
 | b             | number   | Blue portion of the color, ranging from 0 to 255 |
 
 ---
-
-<a name="CONSTANTS"></a>
-## Color Constants
-
-```lua
-Color.AQUA
-Color.BLACK
-Color.BLUE
-Color.DKGRAY
-Color.DKGREY
-Color.FUCHSIA
-Color.GRAY
-Color.GREEN
-Color.LIME
-Color.LTGRAY
-Color.LTGREY
-Color.MAROON
-Color.NAVY
-Color.OLIVE
-Color.ORANGE
-Color.PURPLE
-Color.RED
-Color.SILVER
-Color.TEAL
-Color.WHITE
-Color.YELLOW
---  item  colors
-Color.ITEM_WHITE
-Color.ITEM_GREEN
-Color.ITEM_RED
-Color.ITEM_YELLOW
-Color.ITEM_ORANGE
-Color.ITEM_PURPLE
-Color.ITEM_GRAY
-Color.ITEM_GREY
---  text  colors
-Color.TEXT_YELLOW
-Color.TEXT_BLUE
-Color.TEXT_GREEN
-Color.TEXT_RED
-Color.TEXT_LTGRAY
-Color.TEXT_LTGREY
-Color.TEXT_DKGRAY
-Color.TEXT_DKGREY
-```
 
 ### Added information dump
 
