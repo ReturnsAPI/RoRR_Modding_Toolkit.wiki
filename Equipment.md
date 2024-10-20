@@ -56,7 +56,7 @@ Equipment.ARRAY = {
 
 <a name="new"></a>
 ```lua
-Equipment.new(namespace, identifier) -> Equipment object
+Equipment.new(namespace, identifier, [no_log]) -> Equipment object
 ```
 
 Creates a new equipment with the given namespace and identifier if it does not already exist.  
@@ -67,6 +67,7 @@ Returns the new Equipment object, or the existing one if it already exists.
 | ------------- | -------- | --------------- |
 | `namespace`   | string   | The namespace for the equipment. |
 | `identifier`  | string   | The identifier for the equipment. |
+| `[no_log]`    | bool     | If `true`, an item log will not be created. <br>`false` by default. |
 
 <br><br>
 
