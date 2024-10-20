@@ -208,6 +208,7 @@ List of variables for attack damagers.
 | **Variable** |  **Type**  | **Description** |
 | ------------ | ---------- | --------------- |
 | attack_flags | number | Bit field for many attack properties (see table below). |
+| climb | number | Damage number vertical offset (in pixels). <br>Positive values increase height.
 | critical | bool | Whether or not the damager is a critical hit. <br>Setting this to `true` does _not_ double damage automatically. |
 | damage | number | The actual damage value of the damager. |
 | damage_color | number | The color of the damage number. <br>`16777215` is pure white. |
