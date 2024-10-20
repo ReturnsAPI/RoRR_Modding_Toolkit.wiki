@@ -8,6 +8,7 @@
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#instance-methods)
   * [`damager:use_raw_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#use_raw_damage)
+  * [`damager:add_offset`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#add_offset)
   * [`damager:set_color`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_color)
   * [`damager:set_critical`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_critical)
   * [`damager:set_proc`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_proc)
@@ -110,6 +111,27 @@ If called, the damager's damage will be treated as a raw value, and not as a dam
 
 **Parameters:**  
 None
+
+<br><br>
+
+<a name="add_offset"></a>
+```lua
+damager:add_offset(offset) -> nil
+damager:add_offset(damager, [offset]) -> nil
+```
+
+Adds vertical offset to the damage number.  
+A positive value means upwards.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `offset`      | number   | The amount of vertical offset to add.
+
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `damager`     | struct   | The damager to base off of.
+| `[offset]`    | number   | The amount of vertical offset to add from `damager`'s offset. <br>`10` by default.
 
 <br><br>
 
