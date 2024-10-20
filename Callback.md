@@ -23,24 +23,8 @@ Callback.TYPE
 Callback.add(callback, id, func, [replace]) -> nil
 ```
 
-Registers a function under a callback used by the game.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `callback`    | string   | The `Callback.TYPE` to register. |
-| `id`          | string   | The identifier to register under. |
-| `func`        | function | The function to register. <br>The arguments for it should be `(self, other, result, args)`. |
-| `[replace]`   | bool     | Whether to replace an existing function with the same identifier. <br>`false` by default. |
-
-<br><br>
-
-```lua
-Callback.add_pre(callback, id, func, [replace]) -> nil
-```
-
 Registers a function under a callback used by the game.  
-This callback executes in a `pre_script_hook`.
+Replaces old callback with same ID if it already exists.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -48,7 +32,6 @@ This callback executes in a `pre_script_hook`.
 | `callback`    | string   | The `Callback.TYPE` to register. |
 | `id`          | string   | The identifier to register under. |
 | `func`        | function | The function to register. <br>The arguments for it should be `(self, other, result, args)`. |
-| `[replace]`   | bool     | Whether to replace an existing function with the same identifier. <br>`false` by default. |
 
 <br><br>
 
@@ -56,7 +39,7 @@ This callback executes in a `pre_script_hook`.
 Callback.remove(id) -> nil
 ```
 
-Removes the callback (from both post and pre, if applicable) with the given ID.  
+Removes the callback with the given ID.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
