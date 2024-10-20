@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.18` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.20` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -25,6 +25,16 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.20
+* Helper : Fixed specific error in `log_struct`.
+* State
+    * Fixed bad instance method callback name.
+    * Now writes to callback_execute `return` value if the function returns a value.
+
+### v1.1.19
+* Equipment : `new` now has a `[no_log]` parameter.
+* Instance : Fixed error when using `callback_exists` before any callbacks are added.
 
 ### v1.1.18
 * Actor
