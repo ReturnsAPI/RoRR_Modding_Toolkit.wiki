@@ -37,16 +37,16 @@ Creates and returns a new Message object.
 
 <a name="write"></a>
 ```lua
-message:write_byte(value) -> Message object
-message:write_string(value) -> Message object
+message:write_byte(value)     -> Message object
+message:write_string(value)   -> Message object
 message:write_instance(value) -> Message object
-message:write_short(value) -> Message object
-message:write_ushort(value) -> Message object
-message:write_half(value) -> Message object
-message:write_uhalf(value) -> Message object
-message:write_int(value) -> Message object
-message:write_uint(value) -> Message object
-message:write_float(value) -> Message object
+message:write_short(value)    -> Message object
+message:write_ushort(value)   -> Message object
+message:write_half(value)     -> Message object
+message:write_uhalf(value)    -> Message object
+message:write_int(value)      -> Message object
+message:write_uint(value)     -> Message object
+message:write_float(value)    -> Message object
 ```
 
 Writes a value to the message buffer.
@@ -60,16 +60,16 @@ Writes a value to the message buffer.
 
 <a name="read"></a>
 ```lua
-message:read_byte() -> value
-message:read_string() -> string
+message:read_byte()     -> value
+message:read_string()   -> string
 message:read_instance() -> Instance object
-message:read_short() -> number
-message:read_ushort() -> number
-message:read_half() -> number
-message:read_uhalf() -> number
-message:read_int() -> number
-message:read_uint() -> number
-message:read_float() -> number
+message:read_short()    -> number
+message:read_ushort()   -> number
+message:read_half()     -> number
+message:read_uhalf()    -> number
+message:read_int()      -> number
+message:read_uint()     -> number
+message:read_float()    -> number
 ```
 
 Reads a value from the message buffer.  
