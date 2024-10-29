@@ -64,4 +64,4 @@ Sets the function to be run when a message corresponding to this packet is recei
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `func`        | function | The function to register. <br>The arguments for it are `message, player`. |
+| `func`        | function | The function to register. <br>The arguments for it are `message, player`. <br>(`player` is an invalid instance (`-4`) for clients.) |
