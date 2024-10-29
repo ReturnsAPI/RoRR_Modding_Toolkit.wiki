@@ -17,7 +17,7 @@
 Packet.new() -> Packet object
 ```
 
-Creates and returns a new packet.  
+Creates and returns a new Packet object.  
 
 **Parameters:**  
 None
