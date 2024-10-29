@@ -21,6 +21,7 @@ Message.new(packet, [buffer], [locked]) -> Message object
 ```
 
 Creates and returns a new Message object.  
+Called by `packet:message_begin()`.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
