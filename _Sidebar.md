@@ -64,12 +64,17 @@
 
     - [Helper](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper)
     - [Alarm](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Alarm)
-    - [Net](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net)
-    - [Packet](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Packet)
-    - [Message](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Message)
     - [Initialize](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Initialize)
     - [Callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback)
     - [Proxy](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Proxy)
+
+    </details>
+    <details open>
+    <summary><i>Networking<i></summary>
+
+    - [Net](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net)
+    - [Packet](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Packet)
+    - [Message](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Message)
 
     </details>
     <details open>
