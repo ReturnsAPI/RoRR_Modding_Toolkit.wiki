@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.21` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.22` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -25,6 +25,16 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.22
+* Monster_Card : Added `SPAWN_TYPE` enum.
+* Actor
+    * `fire_` methods now return the actual attack instance as a second unpacked return value.
+    * Added `fire_explosion_local`
+* Instance : `wrap` now returns an invalid wrapped instance (value of -4) if the argument doesn't exist.
+* Net : Removed most of the class except `TYPE` and `get_type()`.
+* Added Packet
+* Added Message
 
 ### v1.1.21
 * Damager : Added `add_offset`.
