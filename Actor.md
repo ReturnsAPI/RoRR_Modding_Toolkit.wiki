@@ -9,6 +9,7 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
   * [`actor:is_grounded`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#is_grounded)
   * [`actor:fire_bullet`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_bullet)
   * [`actor:fire_explosion`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_explosion)
+  * [`actor:fire_explosion_local`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_explosion_local)
   * [`actor:fire_direct`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_direct)
   * [`actor:kill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#kill)
   * [`actor:heal`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#heal)
@@ -131,10 +132,11 @@ None
 
 <a name="fire_bullet"></a>
 ```lua
-actor:fire_bullet(x, y, range, direction, damage, [pierce_multiplier], [hit_sprite], [tracer]) -> Damager object
+actor:fire_bullet(x, y, range, direction, damage, [pierce_multiplier], [hit_sprite], [tracer]) -> Damager object, Instance object
 ```
 
 Creates and returns a bullet [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
+Also returns the actual attack instance as a second return value.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -152,10 +154,32 @@ Creates and returns a bullet [Damager object](https://github.com/RoRRModdingTool
 
 <a name="fire_explosion"></a>
 ```lua
-actor:fire_explosion(x, y, width, height, damage, [explosion_sprite], [sparks_sprite]) -> Damager object
+actor:fire_explosion(x, y, width, height, damage, [explosion_sprite], [sparks_sprite]) -> Damager object, Instance object
 ```
 
 Creates and returns an explosion [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
+Also returns the actual attack instance as a second return value.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `x`           | number | The x position of the origin. |
+| `y`           | number | The y position of the origin. |
+| `width`       | number | The width of the explosion, centered at `x` (in pixels). |
+| `height`      | number | The height of the explosion, centered at `y` (in pixels). |
+| `damage`      | number | The damage value of the explosion. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
+| `[explosion_sprite]` | sprite | The sprite to use for each actor hit by the explosion. <br>`nil` by default (no sprite). |
+| `[sparks_sprite]` | sprite | `nil` by default (no sprite). |
+
+<br><br>
+
+<a name="fire_explosion_local"></a>
+```lua
+actor:fire_explosion_local(x, y, width, height, damage, [explosion_sprite], [sparks_sprite]) -> Damager object, Instance object
+```
+
+Creates and returns an _unsynced_ explosion [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
+Also returns the actual attack instance as a second return value.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -172,10 +196,11 @@ Creates and returns an explosion [Damager object](https://github.com/RoRRModding
 
 <a name="fire_direct"></a>
 ```lua
-actor:fire_direct(target, damage, [direction], [x], [y], [hit_sprite]) -> Damager object
+actor:fire_direct(target, damage, [direction], [x], [y], [hit_sprite]) -> Damager object, Instance object
 ```
 
 Deals direct damage to a target, and returns the [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
+Also returns the actual attack instance as a second return value.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
