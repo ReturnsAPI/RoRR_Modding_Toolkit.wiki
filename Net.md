@@ -1,3 +1,5 @@
+**[!] This class will be changed in the next update.**
+
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#enums)
   * [`Net.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#TYPE)
   * [`Net.TARGET`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#TARGET)
