@@ -1,5 +1,6 @@
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card#enums)
   * [`Monster_Card.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card#ARRAY)
+  * [`Monster_Card.SPAWN_TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card#SPAWN_TYPE)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card#static-methods)
   * [`Monster_Card.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card#new)
@@ -24,6 +25,16 @@ Monster_Card.ARRAY = {
     is_new_enemy                    = 6,
     elite_list                      = 7,
     can_be_blighted                 = 8
+}
+```
+
+<a name="SPAWN_TYPE"></a>
+```lua
+Monster_Card.SPAWN_TYPE = {
+    classic     = 0,
+    nearby      = 1,
+    offscreen   = 2,
+    origin      = 3
 }
 ```
 
