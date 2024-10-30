@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.22` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.23` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -25,6 +25,9 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.23
+* Custom environment logs are now sorted by stage progression index.
 
 ### v1.1.22
 * Monster_Card : Added `SPAWN_TYPE` enum.
