@@ -11,6 +11,7 @@
   * [`Instance.find()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#find)
   * [`Instance.find_all()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#find_all)
   * [`Instance.count()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#count)
+  * [`Instance.get_CInstance()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#get_CInstance)
   * [`Instance.wrap()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#wrap)
   * [`Instance.wrap_invalid()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#wrap_invalid)
 
@@ -198,6 +199,20 @@ Returns the instance count of the specified object_index.
 local count = Instance.count(Object.find("ror-golem"))
 log.info(count)    -- Prints the number of existing Rock Golems to the terminal
 ```
+
+<br><br>
+
+<a name="get_CInstance"></a>
+```lua
+Instance.get_CInstance(id) -> Instance object
+```
+
+Returns an Instance object from a numerical instance ID, or an invalid Instance object.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `id `         | number   | The numerical instance ID. |
 
 <br><br>
 
