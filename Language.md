@@ -28,10 +28,11 @@ Example:
 
 <a name="translate_token"></a>
 ```lua
-Language.translate_token(token) -> string or nil
+Language.translate_token(token) -> string
 ```
 
-Returns the actual text of the localization token in the current language.
+Returns the actual text of the localization token in the current language,  
+or `token` if none is found.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
