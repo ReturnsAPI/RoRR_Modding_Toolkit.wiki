@@ -38,16 +38,16 @@ Called by `packet:message_begin`.
 
 <a name="write"></a>
 ```lua
-message:write_byte(value)     -> Message object
-message:write_string(value)   -> Message object
-message:write_instance(value) -> Message object
-message:write_short(value)    -> Message object
-message:write_ushort(value)   -> Message object
-message:write_half(value)     -> Message object
-message:write_uhalf(value)    -> Message object
-message:write_int(value)      -> Message object
-message:write_uint(value)     -> Message object
-message:write_float(value)    -> Message object
+message:write_byte(value)     -> nil
+message:write_string(value)   -> nil
+message:write_instance(value) -> nil
+message:write_short(value)    -> nil
+message:write_ushort(value)   -> nil
+message:write_half(value)     -> nil
+message:write_uhalf(value)    -> nil
+message:write_int(value)      -> nil
+message:write_uint(value)     -> nil
+message:write_float(value)    -> nil
 ```
 
 Writes a value to the message buffer.
