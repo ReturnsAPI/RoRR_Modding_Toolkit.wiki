@@ -181,7 +181,7 @@ actor:fire_explosion_local(x, y, width, height, damage, [explosion_sprite], [spa
 Creates and returns an _unsynced_ explosion [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
 Also returns the actual attack instance as a second return value.  
 
-This is used by the game to make some enemy attacks more fair.  
+This is used by the game to make some enemy attacks more fair (in terms of network latency).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
