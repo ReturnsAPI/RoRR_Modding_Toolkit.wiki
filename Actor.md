@@ -169,7 +169,7 @@ Also returns the actual attack instance as a second return value.
 | `height`      | number | The height of the explosion, centered at `y` (in pixels). |
 | `damage`      | number | The damage value of the explosion. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[explosion_sprite]` | sprite | The sprite to use for the explosion. <br>`nil` by default (no sprite). |
-| `[sparks_sprite]` | sprite | The sprite to use at the collision point of the damager. `nil` by default (no sprite). |
+| `[sparks_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
 
 <br><br>
 
@@ -192,7 +192,7 @@ This is used by the game to make some enemy attacks more fair (in terms of netwo
 | `height`      | number | The height of the explosion, centered at `y` (in pixels). |
 | `damage`      | number | The damage value of the explosion. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[explosion_sprite]` | sprite | The sprite to use for the explosion. <br>`nil` by default (no sprite). |
-| `[sparks_sprite]` | sprite | The sprite to use at the collision point of the damager. `nil` by default (no sprite). |
+| `[sparks_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
 
 <br><br>
 
