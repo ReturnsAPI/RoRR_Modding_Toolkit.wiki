@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.24` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.25` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -26,6 +26,9 @@ TODO
 
 ## Changelog
 
+### v1.1.25
+* Actor : Fixed `fire_explosion_local` (wrong argument count).
+
 ### v1.1.24
 * Instance
     * Added `get_CInstance`
@@ -35,6 +38,7 @@ TODO
 * Custom environment logs are now sorted by stage progression index.
 
 ### v1.1.22
+* Buff : Fixed error in apply_buff_internal hook.
 * Monster_Card : Added `SPAWN_TYPE` enum.
 * Actor
     * `fire_` methods now return the actual attack instance as a second unpacked return value.
