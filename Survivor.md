@@ -226,9 +226,11 @@ my_survivor:set_text("My Survivor",
 <br>
 
 ```lua
-survivor:set_stats_base(maxhp, damage, regen, armor, attack_speed, critical_chance,  maxshield) -> nil
+survivor:set_stats_base({maxhp, damage, regen, armor, attack_speed, critical_chance, maxshield}) -> nil
 ```
-Sets the base stats of the survivor.
+Sets the base stats of the survivor.  
+These should be encapsulated in a table.  
+
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | maxhp         | number   | The base max health points of the survivor |
@@ -242,9 +244,11 @@ Sets the base stats of the survivor.
 <br>
 
 ```lua
-survivor:set_stats_level(maxhp, damage, regen, armor, attack_speed, critical_chance) -> nil
+survivor:set_stats_level({maxhp, damage, regen, armor, attack_speed, critical_chance}) -> nil
 ```
-Sets the stats gained on level up of the survivor.
+Sets the stats gained on level up of the survivor.  
+These should be encapsulated in a table.  
+
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | maxhp         | number   | The base max health points of the survivor |
@@ -257,9 +261,11 @@ Sets the stats gained on level up of the survivor.
 <br>
 
 ```lua
-survivor:set_physic_base(hmax, vmax, gravity1, gravity2, accel) -> nil
+survivor:set_physic_base({hmax, vmax, gravity1, gravity2, accel}) -> nil
 ```
-Sets the base physics properties of the survivor.
+Sets the base physics properties of the survivor.  
+These should be encapsulated in a table.  
+
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | hmax          | number   | The max horizontal speed of the survivor |
