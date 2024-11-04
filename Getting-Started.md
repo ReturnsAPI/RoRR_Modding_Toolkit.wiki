@@ -11,9 +11,12 @@ You can import it through r2modman Settings:
 
 <br>
 
-## Upload
+## Uploading
 1. Verify that all your files and manifest.json are correct.
 
 2. Create a .zip using whatever program of your choice.  
 Do not zip the folder, but rather the files themselves:  
-![zip](https://github.com/user-attachments/assets/e7029316-84fc-43f5-ab6d-630beb040015)
+![zip](https://github.com/user-attachments/assets/e7029316-84fc-43f5-ab6d-630beb040015)  
+
+3. Upload it on [Thunderstore](https://thunderstore.io/c/risk-of-rain-returns/create/).  
+Make sure to select **Risk of Rain Returns** (and not Risk of Rain 2 accidentally!)  
