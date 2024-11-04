@@ -1,5 +1,5 @@
 WIP  
-This is just general information, and not for anything specific (e.g., "how to add a new item").
+This is just general information, and not for anything specific (e.g., "How to add a new item").
 
 ## Setup
 1. Install **r2modman** if you haven't already ([Thunderstore](https://thunderstore.io/c/risk-of-rain-returns/p/ebkr/r2modman/), [GitHub](https://github.com/ebkr/r2modmanPlus/releases)).  
