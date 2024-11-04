@@ -9,7 +9,7 @@ You can import it through r2modman Settings:
 
 3. Lastly, install and import both **GlobalExtensions** and **ObjectBrowser** from [here](https://github.com/AndreLouisIssa/ReturnOfModding/tree/e65c1ad2aecde860d1be0d989adbe1ee7c651958/examples/plugins).  
 
-
+<br>
 
 ## Uploading
 1. Verify that all your files and manifest.json are correct.
