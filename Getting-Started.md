@@ -11,6 +11,12 @@ You can import it through r2modman Settings:
 
 <br>
 
+## Modding
+* Use ObjectBrowser to view instances and functions in the game.
+* Feel free to reference existing mods.
+
+<br>
+
 ## Uploading
 1. Verify that all your files and manifest.json are correct.
 
