@@ -14,6 +14,7 @@ You can import it through r2modman Settings:
 ## Modding
 * Use ObjectBrowser to view instances, functions, etc. in the game.
 * Feel free to reference existing mods.
+* [Specific modding info](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Specific-Modding-Info)
 
 <br>
 
