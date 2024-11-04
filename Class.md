@@ -4,27 +4,28 @@ Each reference is wrapped as an [Array object](https://github.com/RoRRModdingToo
 (e.g., `Class.ITEM[3].sprite_id = new_sprite` or `Class.ITEM:get(2).sprite_id = new_sprite`).  
 
 Although some may not have a page in the documentation, all of the below have `.find()` and `.wrap()` methods.  
+The class names for these are listed on the right (e.g., `Skin.find()`).  
 
 ```lua
-Class.ACHIEVEMENT
-Class.ACTOR_SKIN
-Class.ACTOR_STATE
-Class.ARTIFACT
-Class.BUFF
-Class.CALLBACK
-Class.DIFFICULTY
-Class.ELITE
-Class.ENDING_TYPE
-Class.ENVIRONMENT_LOG
-Class.EQUIPMENT
-Class.GAME_MODE
-Class.INTERACTABLE_CARD
-Class.ITEM
-Class.ITEM_LOG
-Class.MONSTER_CARD
-Class.MONSTER_LOG 
-Class.SKILL
-Class.STAGE
-Class.SURVIVOR
-Class.SURVIVOR_LOG
+Class.ACHIEVEMENT            -- Achievement
+Class.ACTOR_SKIN             -- Skin
+Class.ACTOR_STATE            -- State
+Class.ARTIFACT               -- Artifact
+Class.BUFF                   -- Buff
+Class.CALLBACK               -- Callback
+Class.DIFFICULTY             -- Difficulty
+Class.ELITE                  -- Elite
+Class.ENDING_TYPE            -- Ending
+Class.ENVIRONMENT_LOG        -- Environment_Log
+Class.EQUIPMENT              -- Equipment
+Class.GAME_MODE              -- Gamemode
+Class.INTERACTABLE_CARD      -- Interactable_Card
+Class.ITEM                   -- Item
+Class.ITEM_LOG               -- Item_Log
+Class.MONSTER_CARD           -- Monster_Card
+Class.MONSTER_LOG            -- Monster_Log
+Class.SKILL                  -- Skill
+Class.STAGE                  -- Stage
+Class.SURVIVOR               -- Survivor
+Class.SURVIVOR_LOG           -- Survivor_Log
 ```
