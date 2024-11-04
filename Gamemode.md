@@ -1,4 +1,5 @@
 This class is still being figured out, and is just a property wrapper for now.  
+** Removed from sidebar for now.
 
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Gamemode#enums)
   * [`Gamemode.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Gamemode#ARRAY)
