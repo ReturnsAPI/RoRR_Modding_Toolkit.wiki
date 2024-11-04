@@ -4,7 +4,7 @@ Each reference is wrapped as an [Array object](https://github.com/RoRRModdingToo
 (e.g., `Class.ITEM[3].sprite_id = new_sprite` or `Class.ITEM:get(2).sprite_id = new_sprite`).  
 
 Although some may not have a page in the documentation, all of the below have `.find()` and `.wrap()` methods.  
-The class names for these are listed on the right (e.g., `Skin.find()`).  
+The class names for these are listed on the right (e.g., `State.find()`).  
 
 ```lua
 Class.ACHIEVEMENT            -- Achievement
