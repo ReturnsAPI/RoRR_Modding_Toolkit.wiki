@@ -7,3 +7,4 @@ Download the mod template [here](https://github.com/RoRRModdingToolkit/RoRR_Modd
 You can import it through r2modman Settings:  
 ![r2mm](https://github.com/user-attachments/assets/37a1a251-ecbe-4bc7-ac34-98a0348216eb)
 
+Lastly, install and import both **GlobalExtensions** and **ObjectBrowser** from [here](https://github.com/AndreLouisIssa/ReturnOfModding/tree/e65c1ad2aecde860d1be0d989adbe1ee7c651958/examples/plugins).  
