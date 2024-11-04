@@ -12,7 +12,7 @@ You can import it through r2modman Settings:
 <br>
 
 ## Modding
-* Use ObjectBrowser to view instances functions, etc. in the game.
+* Use ObjectBrowser to view instances, functions, etc. in the game.
 * Feel free to reference existing mods.
 
 <br>
