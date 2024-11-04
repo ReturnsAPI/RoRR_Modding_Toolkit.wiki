@@ -268,11 +268,11 @@ These should be encapsulated in a table.
 
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| hmax          | number   | The max horizontal speed of the survivor |
-| vmax          | number   | The max vertical speed of the survivor  |
-| gravity1      | number   | The gravity for a short jump |
-| gravity2      | number   | The gravity for a held jump |
-| accel         | number   | The acceleration of the survivor, how fast it can reach it's max horizontal/vertical speed. |
+| hmax          | number   | The max horizontal speed of the survivor. <br>`2.8` by default. |
+| vmax          | number   | The max vertical speed of the survivor. <br>`6.0` by default.  |
+| gravity1      | number   | The gravity for a short jump. <br>`0.52` by default. |
+| gravity2      | number   | The gravity for a held jump. <br>`0.36` by default. |
+| accel         | number   | The acceleration of the survivor, how fast it can reach it's max horizontal/vertical speed. <br>`0.15` by default. |
 
 <br>
 
