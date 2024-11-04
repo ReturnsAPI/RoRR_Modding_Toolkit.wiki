@@ -233,13 +233,13 @@ These should be encapsulated in a table.
 
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| maxhp         | number   | The base max health points of the survivor |
-| damage        | number   | The base damage of the survivor  |
-| regen         | number   | The base health regen per frame of the survivor |
-| armor         | number   | The base armor of the survivor |
-| attack_speed  | number   | The base attack speed of the survivor |
-|critical_chance| number   | The base critical chance of the survivor |
-| maxshield     | number   | The base max shield of the survivor |
+| maxhp         | number   | The base max health points of the survivor. <br>`110` by default. |
+| damage        | number   | The base damage of the survivor. <br>`12` by default. |
+| regen         | number   | The base health regen per frame of the survivor. <br>`0.01` by default. |
+| armor         | number   | The base armor of the survivor. <br>`0` by default. |
+| attack_speed  | number   | The base attack speed of the survivor. <br>`1.0` by default. |
+|critical_chance| number   | The base critical chance of the survivor. <br>`1` by default. |
+| maxshield     | number   | The base max shield of the survivor. <br>`0` by default. |
 
 <br>
 
@@ -251,12 +251,12 @@ These should be encapsulated in a table.
 
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| maxhp         | number   | The base max health points of the survivor |
-| damage        | number   | The base damage of the survivor  |
-| regen         | number   | The base health regen per frame of the survivor |
-| armor         | number   | The base armor of the survivor |
-| attack_speed  | number   | The base attack speed of the survivor |
-|critical_chance| number   | The base critical chance of the survivor |
+| maxhp         | number   | Gained max health points on level up. <br>`32` by default. |
+| damage        | number   | Gained damage on level up. <br>`3` by default. |
+| regen         | number   | Gained health regen per frame on level up. <br>`0.002` by default. |
+| armor         | number   | Gained armor on level up. <br>`2` by default. |
+| attack_speed  | number   | Gained attack speed on level up. <br>`0` by default. |
+|critical_chance| number   | Gained critical chance on level up. <br>`0` by default. |
 
 <br>
 
