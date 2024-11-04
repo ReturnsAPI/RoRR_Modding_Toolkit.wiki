@@ -38,7 +38,6 @@
     - [Artifact](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Artifact)
     - [Object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object)
     - [Difficulty](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty)
-    - [Gamemode](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Gamemode)
     - [Ending](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Ending)
 
     </details>
