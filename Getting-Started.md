@@ -11,7 +11,7 @@ You can import it through r2modman Settings:
 
 <br>
 
-## Uploading
+## Upload
 1. Verify that all your files and manifest.json are correct.
 
 2. Create a .zip using whatever program of your choice.  
