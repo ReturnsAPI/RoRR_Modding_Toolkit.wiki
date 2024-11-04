@@ -8,3 +8,12 @@ You can import it through r2modman Settings:
 ![r2mm](https://github.com/user-attachments/assets/37a1a251-ecbe-4bc7-ac34-98a0348216eb)
 
 3. Lastly, install and import both **GlobalExtensions** and **ObjectBrowser** from [here](https://github.com/AndreLouisIssa/ReturnOfModding/tree/e65c1ad2aecde860d1be0d989adbe1ee7c651958/examples/plugins).  
+
+
+
+## Uploading
+1. Verify that all your files and manifest.json are correct.
+
+2. Create a .zip using whatever program of your choice.  
+Do not zip the folder, but rather the files themselves:  
+![zip](https://github.com/user-attachments/assets/e7029316-84fc-43f5-ab6d-630beb040015)
