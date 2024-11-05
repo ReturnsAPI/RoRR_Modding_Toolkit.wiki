@@ -270,7 +270,7 @@ These should be encapsulated in a table.
 <br>
 
 ```lua
-survivor:set_physic_base({hmax, vmax, gravity1, gravity2, accel}) -> nil
+survivor:set_physics_base({hmax, vmax, gravity1, gravity2, accel}) -> nil
 ```
 Sets the base physics properties of the survivor.  
 These should be encapsulated in a table.  
