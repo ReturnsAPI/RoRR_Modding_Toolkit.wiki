@@ -241,6 +241,15 @@ These should be encapsulated in a table.
 |critical_chance| number   | The base critical chance of the survivor. <br>`1` by default. |
 | maxshield     | number   | The base max shield of the survivor. <br>`0` by default. |
 
+**Example:**
+```lua
+mySurvivor:set_stats_base({
+    maxhp  = 120,
+    damage = 14,
+    regen  = 0.01
+})
+```
+
 <br>
 
 ```lua
