@@ -127,14 +127,6 @@ Returns `true` if `value` is a `sol.CInstance`, and `false` otherwise.
 | ------------- | -------- | --------------- |
 | `value`       |          | The value to check. |
 
-**Example(s):**
-```lua
-local player = Player.get_client()
-if Instance.exists(player) then
-    -- Run code if the local player exists
-end
-```
-
 <br><br>
 
 <a name="static-destroy"></a>
