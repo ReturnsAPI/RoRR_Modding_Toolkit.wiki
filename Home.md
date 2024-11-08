@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.26` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.27` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -25,6 +25,9 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.27
+* Instance/Wrap : Reverted automatic wrapping of all valid IDs into Instance objects as a result of last update.
 
 ### v1.1.26
 * Instance
