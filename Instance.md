@@ -7,6 +7,7 @@
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-methods)
   * [`Instance.exists()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-exists)
+  * [`Instance.is()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#is)
   * [`Instance.destroy()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-destroy)
   * [`Instance.find()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#find)
   * [`Instance.find_all()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#find_all)
@@ -103,6 +104,28 @@ Also exists as an [instance method](https://github.com/RoRRModdingToolkit/RoRR_M
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `inst`        | Instance or Instance object | The instance to check. |
+
+**Example(s):**
+```lua
+local player = Player.get_client()
+if Instance.exists(player) then
+    -- Run code if the local player exists
+end
+```
+
+<br><br>
+
+<a name="is"></a>
+```lua
+Instance.is(value) -> bool
+```
+
+Returns `true` if `value` is a `sol.CInstance`, and `false` otherwise.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `value`       |          | The value to check. |
 
 **Example(s):**
 ```lua
