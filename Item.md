@@ -261,8 +261,8 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | "onStatRecalc" | `actor, stack_count`             | Called when this actor's stats are recalculated. <br>Use this for items that modify stats. |
 | "onPostStatRecalc" | `actor, stack_count`         | Called after `onStatRecalc` has been called for all items. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
 | "onBasicUse" | `actor, stack_count`               | Called whenever the primary skill is used. |
-| "onAttack"   | `actor, damager, stack_count`      | Called whenever an attack damager that can proc is created. |
-| "onPostAttack" | `actor, damager, stack_count`    | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
+| "onAttack"   | `actor, damager, stack_count`      | Called whenever an attack damager is created. |
+| "onPostAttack" | `actor, damager, stack_count`    | Called after an attack damager finishes. <br>The damager variable `kill_number` is set before this is called. |
 | "onHit"      | `actor, victim, damager, stack_count` | Called whenever an attack damager that can proc hits a target. |
 | "onKill"     | `actor, victim, stack_count`       | Called when this actor kills a target. |
 | "onDamaged"  | `actor, damager, stack_count`      | Called when this actor takes damage. |
