@@ -118,6 +118,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | "onStatRecalc" | `actor, stack_count`             | Called when this actor's stats are recalculated. <br>Use this for buffs that modify stats. |
 | "onPostStatRecalc" | `actor, stack_count`         | Called after `onStatRecalc` has been called for all items. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
 | "onStep"     | `actor, stack_count`               | Called every frame. |
+| "onPreDraw"  | `actor, stack_count`               | Called every frame (for drawing). |
 | "onDraw"     | `actor, stack_count`               | Called every frame (for drawing). |
 | "onChange"   | `actor, to, stack_count`           | Called when the actor is transformed into a new actor instance. <br>(e.g., Lemurian rider being dismounted). <br>`to` is the new actor instance. |
 
