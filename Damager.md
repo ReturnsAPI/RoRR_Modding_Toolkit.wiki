@@ -267,7 +267,7 @@ Sets attack flags for the damager.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `flags`       | table    | A table of flags to modify. |
+| `flags`       | table    | A table of [flags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#ATTACK_FLAG) to modify. |
 | `state`       | bool     | `true` - Enable flags <br>`false` - Disable flags |
 
 <br><br>
