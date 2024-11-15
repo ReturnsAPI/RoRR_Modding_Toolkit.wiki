@@ -2,6 +2,7 @@
   * [`Damager.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND)
   * [`Damager.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_DIR)
   * [`Damager.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#TRACER)
+  * [`Damager.ATTACK_FLAG`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#ATTACK_FLAG)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#static-methods)
   * [`Damager.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#wrap)
@@ -15,6 +16,7 @@
   * [`damager:allow_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#allow_stun)
   * [`damager:get_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#get_stun)
   * [`damager:set_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_stun)
+  * [`damager:set_attack_flags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_attack_flags)
 
 * [**Variables**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#variables)
 
@@ -74,6 +76,42 @@ Damager.TRACER = {
     end_sparks_on_pierce    = 25,
     drill                   = 26,
     player_drone            = 27
+}
+```
+
+<a name="ATTACK_FLAG"></a>
+```lua
+Damager.ATTACK_FLAG = {
+    cd_reset_on_kill            = (1 << 0),
+    inflict_poison_dot          = (1 << 1),
+    chef_ignite                 = (1 << 2),
+    stun_proc_ef                = (1 << 3),
+    knockback_proc_ef           = (1 << 4), 
+    spawn_lightning             = (1 << 5),
+    sniper_bonus_60             = (1 << 6),
+    sniper_bonus_30             = (1 << 7),
+    hand_steam_1                = (1 << 8),
+    hand_steam_5                = (1 << 9),
+    drifter_scrap_bit1          = (1 << 10),
+    drifter_scrap_bit2          = (1 << 11),
+    drifter_execute             = (1 << 12),
+    miner_heat                  = (1 << 13),
+    commando_wound              = (1 << 14),
+    commando_wound_damage       = (1 << 15),
+    gain_skull_on_kill          = (1 << 16),
+    gain_skull_boosted          = (1 << 17),
+    chef_freeze                 = (1 << 18),
+    chef_bigfreeze              = (1 << 19),
+    chef_food                   = (1 << 20),
+    inflict_armor_strip         = (1 << 21),
+    inflict_flame_dot           = (1 << 22),
+    merc_afterimage_nodamage    = (1 << 23),
+    pilot_raid                  = (1 << 24),
+    pilot_raid_boosted          = (1 << 25),
+    pilot_mine                  = (1 << 26),
+    inflict_arti_flame_dot      = (1 << 27),
+    sawmerang                   = (1 << 28),
+    force_proc                  = (1 << 29)
 }
 ```
 
@@ -216,6 +254,21 @@ This also calls `damager:allow_stun` automatically.
 | `seconds`     | number   | The duration to set (in seconds). |
 | `[knockback_dir]` | number | The [`Damager.KNOCKBACK_DIR`ection](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_DIR) of the stun. |
 | `[knockback_kind]` | number | The [`Damager.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND) for the stun. |
+
+<br><br>
+
+<a name="set_attack_flags"></a>
+```lua
+damager:set_attack_flags(flags, state) -> nil
+```
+
+Sets attack flags for the damager. 
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `flags`       | table    | A table of flags to modify. |
+| `state`       | bool     | `true` - Enable flags <br>`false` - Disable flags |
 
 <br><br>
 
