@@ -272,6 +272,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | "onInteract" | `actor, interactable, stack_count` | Called when this actor uses an interactable. |
 | "onEquipmentUse" | `actor, equipment, stack_count` | Called when this actor uses an equipment item. |
 | "onNewStage" | `actor, stack_count`           | Called upon entering a new stage. |
+| "onPreStep"  | `actor, stack_count`           | Called every frame. |
 | "onStep"     | `actor, stack_count`           | Called every frame. |
 | "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
 
