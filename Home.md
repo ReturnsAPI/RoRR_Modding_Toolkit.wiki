@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.28` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.29` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -25,6 +25,13 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.1.29
+* Item : `onStep` callbacks now use `step_actor` internally.
+    * Added `onPreStep` callback
+* Item, Buff : `onDraw` callbacks now use `draw_actor` internally.
+    * Added `onPreDraw` callbacks
+* Damager : Added `ATTACK_FLAG` and `set_attack_flags`
 
 ### v1.1.28
 * Instance : `exists` no longer throws an error if the argument is a string.
