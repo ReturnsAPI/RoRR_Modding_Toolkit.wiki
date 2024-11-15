@@ -274,6 +274,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | "onNewStage" | `actor, stack_count`           | Called upon entering a new stage. |
 | "onPreStep"  | `actor, stack_count`           | Called every frame. |
 | "onStep"     | `actor, stack_count`           | Called every frame. |
+| "onPreDraw"  | `actor, stack_count`           | Called every frame (for drawing). |
 | "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
 
 **Example(s):**
