@@ -1,4 +1,4 @@
-* This is referred to as `attack_info` by the game.
+This is referred to as `attack_info` by the game.
 
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#enums)
   * [`Damager.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND)
