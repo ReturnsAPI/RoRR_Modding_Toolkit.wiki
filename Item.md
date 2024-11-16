@@ -263,7 +263,7 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | "onBasicUse" | `actor, stack_count`               | Called whenever the primary skill is used. |
 | "onAttack"   | `actor, damager, stack_count`      | Called whenever an attack damager is created. |
 | "onPostAttack" | `actor, damager, stack_count`    | Called after an attack damager finishes. <br>The damager variable `kill_number` is set before this is called. |
-| "onHit"      | `actor, victim, damager, stack_count` | Called whenever an attack damager that can proc hits a target. |
+| "onHit"      | `actor, victim, damager, stack_count, hit_info` | Called whenever an attack damager that can proc hits a target. |
 | "onKill"     | `actor, victim, stack_count`       | Called when this actor kills a target. |
 | "onDamaged"  | `actor, damager, stack_count`      | Called when this actor takes damage. |
 | "onDamageBlocked" | `actor, damager, stack_count` | Called when this actor blocks damage. |
