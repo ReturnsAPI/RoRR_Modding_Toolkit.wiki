@@ -271,7 +271,7 @@ Returns `true` if the attack flag is active, and `false` otherwise.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `flag`        | number   | The [flags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#ATTACK_FLAG) to check. |
+| `flag`        | number   | The [flag](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#ATTACK_FLAG) to check. |
 
 <br><br>
 
