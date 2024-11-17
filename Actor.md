@@ -19,6 +19,7 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
   * [`actor:set_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#set_immune)
   * [`actor:remove_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#remove_immune)
   * [`actor:apply_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#apply_stun)
+  * [`actor:apply_dot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#apply_dot)
   * [`actor:item_give`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#item_give)
   * [`actor:item_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#item_remove)
   * [`actor:item_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#item_stack_count)
@@ -325,6 +326,25 @@ Inflicts stun ("knockback") on the actor.
 | `kind`        | number   | The [`kind`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND) of stun to apply. |
 | `direction` | number | The [`knockback direction`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_DIR) of the stun. |
 | `duration` | number | The duration of the stun (in seconds). |
+
+<br><br>
+
+<a name="apply_dot"></a>
+```lua
+actor:apply_dot(damage, source, ticks, rate, [color], [use_raw_damage]) -> nil
+```
+
+Inflicts DoT (damage over time) to the actor.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `damage`      | number   | The damage value per tick. <br>Will be treated as a damage coefficient if `source` is not `nil`. |
+| `source`      | CInstance or Instance object | The source actor for the damage. <br>Leave as `nil` for no source. |
+| `ticks`       | number   | The total number of damage ticks (instances of damage). |
+| `rate`        | number   | The number of frames between ticks. <br>E.g., `6` = 10 ticks per second |
+| `[color]`     | number   | The color of the damage number. <br>`Color.WHITE` by default. |
+| `[use_raw_damage]` | bool | If `true`, `damage` will _not_ be treated as a damage coefficient if `source` is _not_ `nil`. <br>`false` by default. |
 
 <br><br>
 
