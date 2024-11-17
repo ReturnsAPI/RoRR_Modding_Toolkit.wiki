@@ -50,6 +50,9 @@ Actor.add_callback(callback, id, func, [skill], [all_damage]) -> nil
 **[!] If you only need to target a specific instance, add an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback) instead.**  
 **These callbacks will loop over every actor.**  
 
+**[!!] `onPreStep`, `onPostStep`, and `onDraw` can be very laggy.**  
+**Try to avoid using them.**
+
 Registers a callback for all actors.  
 Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks).
 
