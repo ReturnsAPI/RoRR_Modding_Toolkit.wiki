@@ -19,6 +19,7 @@ This is referred to as `attack_info` by the game.
   * [`damager:allow_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#allow_stun)
   * [`damager:get_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#get_stun)
   * [`damager:set_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_stun)
+  * [`damager:get_attack_flag`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#get_attack_flag)
   * [`damager:set_attack_flags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_attack_flags)
 
 * [**Variables**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#variables)
@@ -257,6 +258,20 @@ This also calls `damager:allow_stun` automatically.
 | `seconds`     | number   | The duration to set (in seconds). |
 | `[knockback_dir]` | number | The [`Damager.KNOCKBACK_DIR`ection](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_DIR) of the stun. |
 | `[knockback_kind]` | number | The [`Damager.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND) for the stun. |
+
+<br><br>
+
+<a name="get_attack_flag"></a>
+```lua
+damager:get_attack_flag(flag) -> bool
+```
+
+Returns `true` if the attack flag is active, and `false` otherwise.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `flag`        | number   | The [flags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#ATTACK_FLAG) to check. |
 
 <br><br>
 
