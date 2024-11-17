@@ -344,7 +344,7 @@ Inflicts DoT (damage over time) to the actor.
 | `ticks`       | number   | The total number of damage ticks (instances of damage). |
 | `rate`        | number   | The number of frames between ticks. <br>E.g., `6` = 10 ticks per second |
 | `[color]`     | number   | The color of the damage number. <br>`Color.WHITE` by default. |
-| `[use_raw_damage]` | bool | If `true`, `damage` will _not_ be treated as a damage coefficient if `source` is _not_ `nil`. <br>`false` by default. |
+| `[use_raw_damage]` | bool | If `true`, `damage` will _not_ be treated as a damage coefficient if `source` is not `nil`. <br>`false` by default. |
 
 <br><br>
 
