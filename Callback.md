@@ -20,7 +20,7 @@ Callback.TYPE
 ## Static Methods
 
 ```lua
-Callback.add(callback, id, func, [replace]) -> nil
+Callback.add(callback, id, func) -> nil
 ```
 
 Registers a function under a callback used by the game.  
