@@ -296,7 +296,7 @@ Will not set a lower amount than the actor's current i-frames.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `amount`      | number   | The value to set to. |
+| `amount`      | number   | The value (in frames) to set to. |
 
 <br><br>
 
