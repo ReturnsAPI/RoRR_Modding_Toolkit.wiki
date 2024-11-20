@@ -260,7 +260,7 @@ Alternatively, you can add callbacks through the `:` syntax (e.g., `item:onAcqui
 `onPostStep` | `actor, stack` | Called every frame.
 `onPreDraw` | `actor, stack` | Called every frame (for drawing).
 `onPostDraw` | `actor, stack` | Called every frame (for drawing).
-`onStatRecalc` | `actor, stack` | Called when this actor's stats are recalculated. <br>Use this for items that modify stats. |
+`onStatRecalc` | `actor, stack` | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
 `onPostStatRecalc` | `actor, stack` | Called after all `onStatRecalc`s have been called. <br>Useful for multiplicative stat changes (e.g., Shaped Glass).
 `onAttackCreate` | `actor, stack, attack_info` | Called whenever an attack is created.
 `onAttackCreateProc` | `actor, stack, attack_info` | Called whenever a proccing attack is created.
