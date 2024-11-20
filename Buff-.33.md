@@ -140,7 +140,7 @@ Alternatively, you can add callbacks through the `:` syntax (e.g., `buff:onApply
 `onSpecialUse` | `actor, stack, active_skill` | Called whenever the special skill is used.
 `onEquipmentUse` | `actor, stack, equipment, direction` | Called when this actor uses an equipment item.
 `onStageStart` | `actor, stack` | Called upon entering a new stage.
-`onTransform` | `actor, to, stack` | Called when the actor is transformed into a new actor instance. <br>(e.g., Lemurian rider being dismounted). <br>`to` is the new actor instance.
+`onTransform` | `actor, to, stack` | Called when the actor is transformed into a new actor instance. <br>(e.g., Lemurian rider being dismounted). <br>`to` is the new actor instance. <br>Useful if you need to transfer the buff.
 
 <br><br>
 
