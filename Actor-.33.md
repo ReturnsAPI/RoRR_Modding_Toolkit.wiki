@@ -46,7 +46,7 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
 Actor.add_callback(callback, id, func, [skill]) -> nil
 ```
 
-**[!] If you only need to target a specific instance, add an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback) instead.**  
+**[!] If you only need to target a specific instance, add an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#add_callback) instead.**  
 **These callbacks will loop over every actor.**  
 
 **[!!] `onPreStep`, `onPostStep`, `onPreDraw`, and `onPostDraw` can be very laggy.**  
