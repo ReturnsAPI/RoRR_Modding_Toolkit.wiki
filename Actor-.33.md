@@ -45,17 +45,17 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
 
 <a name="add_callback"></a>
 ```lua
-Actor.add_callback(callback, id, func, [skill], [all_damage]) -> nil
+Actor.add_callback(callback, id, func, [skill]) -> nil
 ```
 
 **[!] If you only need to target a specific instance, add an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback) instead.**  
 **These callbacks will loop over every actor.**  
 
-**[!!] `onPreStep`, `onPostStep`, and `onDraw` can be very laggy.**  
+**[!!] `onPreStep`, `onPostStep`, `onPreDraw`, and `onPostDraw` can be very laggy.**  
 **Try to avoid using them.**
 
 Registers a callback for all actors.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#callbacks).
+Alternatively, you can add callbacks through the `:` syntax (e.g., `Actor:onStatRecalc`).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -63,30 +63,39 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | `callback`    | string   | The type of callback to register (listed below). |
 | `id`          | string   | The identifier to register under. |
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
-| `skill`       | number or Skill object | The skill to register for. <br>Used by the onSkillUse callback. |
-| `[all_damage]` | function | Whether or not the callback should also be called by <br>damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
+| `[skill]`     | number or Skill object | The skill to register for. <br>Used by the `onSkillUse` callback. |
 
 **Callbacks:**  
-`damager` is a [`Damager object`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).
-| **Callback** |        **Arguments**       | **Description** |
-| ------------ | ---------------------------------- | --------------- |
-| "onStatRecalc" | `actor`                  | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
-| "onPostStatRecalc" | `actor`              | Called after `onStatRecalc` has been called for all actors. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
-| "onSkillUse" | `actor`                    | Called whenever the skill passed in `skill_id` is used. |
-| "onBasicUse" | `actor`                    | Called whenever the primary skill is used. |
-| "onAttack"   | `actor, damager`           | Called whenever an attack damager that can proc is created. |
-| "onPostAttack" | `actor, damager`         | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
-| "onHit"      | `actor, victim, damager, hit_info`   | Called whenever an attack damager that can proc hits a target. |
-| "onKill"     | `actor, victim`            | Called when this actor kills a target. |
-| "onDamaged"  | `actor, damager`           | Called when this actor takes damage. |
-| "onDamageBlocked" | `actor, damager`      | Called when this actor blocks damage. |
-| "onHeal"     | `actor, amount`            | Called when this actor is healed.<br>`amount` is the raw heal value. |
-| "onShieldBreak" | `actor`                 | Called when this actor loses all their shield. |
-| "onInteract" | `actor, interactable`      | Called when this actor uses an interactable. |
-| "onEquipmentUse" | `actor, equipment`     | Called when this actor uses an equipment item. |
-| "onPreStep"  | `actor`                    | Called every frame (pre-step). |
-| "onPostStep" | `actor`                    | Called every frame (post-step). |
-| "onDraw"     | `actor`                    | Called every frame (for drawing). |
+**Callback** |            **Arguments**           | **Description** |
+------------ | ---------------------------------- | --------------- |
+`onPreStep` | `actor` | Called every frame.
+`onPostStep` | `actor` | Called every frame.
+`onPreDraw` | `actor` | Called every frame (for drawing).
+`onPostDraw` | `actor` | Called every frame (for drawing).
+`onStatRecalc` | `actor` | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
+`onPostStatRecalc` | `actor` | Called after all `onStatRecalc`s have been called. <br>Useful for multiplicative stat changes (e.g., Shaped Glass).
+`onAttackCreate` | `actor, attack_info` | Called whenever an attack is created.
+`onAttackCreateProc` | `actor, attack_info` | Called whenever a proccing attack is created.
+`onAttackHit` | `actor, victim, hit_info` | Called whenever an attack hits a target.
+`onAttackHandleEnd` | `actor, attack_info` | Called at the "end" of an attack.
+`onAttackHandleEndProc` | `actor, attack_info` | Called at the "end" of a proccing attack.
+`onDamageCalculate` | `actor, victim, damage, hit_info` | Called whenever an attack hits a target, before `onHitProc` and `onAttackHit`. <br>**return** a number value to modify `damage`. <br>_Technical:_ Pre-hook of `damager_calculate_damage`; `hit_info` is not finalized at this point.
+`onDamageCalculateProc` | `actor, victim, damage, hit_info` | Called whenever a proccing attack hits a target, before `onHitProc` and `onAttackHit`. <br>**return** a number value to modify `damage`. <br>_Technical:_ Pre-hook of `damager_calculate_damage`; `hit_info` is not finalized at this point.
+`onHitProc` | `actor, victim, hit_info` | Called whenever a proccing attack hits a target.
+`onKillProc` | `actor, victim` | Called whenever an attack kills a target.
+`onDamagedProc` | `actor, attacker, hit_info` | Called when this actor takes damage.
+`onDamageBlocked` | `actor, damage` | Called when this actor blocks/evades damage.
+`onHeal` | `actor, heal_amount` | Called when this actor is healed.
+`onShieldBreak` | `actor` | Called when this actor loses all their shield.
+`onInteractableActivate` | `actor, interactable` | Called when this actor uses an interactable.
+`onPickupCollected` | `actor, pickup_object` | Called when this actor picks up a dropped item or equipment.
+`onPrimaryUse` | `actor, active_skill` | Called whenever the primary skill is used.
+`onSecondaryUse` | `actor, active_skill` | Called whenever the secondary skill is used.
+`onUtilityUse` | `actor, active_skill` | Called whenever the utility skill is used.
+`onSpecialUse` | `actor, active_skill` | Called whenever the special skill is used.
+`onSkillUse` | `actor, active_skill` | Called whenever a specific skill is used.
+`onEquipmentUse` | `actor, equipment, direction` | Called when this actor uses an equipment item.
+`onStageStart` | `actor` | Called upon entering a new stage.
 
 <br><br>
 
