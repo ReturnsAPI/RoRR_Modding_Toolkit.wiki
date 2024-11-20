@@ -145,7 +145,7 @@ None
 
 <a name="fire_bullet"></a>
 ```lua
-actor:fire_bullet(x, y, range, direction, damage, [pierce_multiplier], [hit_sprite], [tracer]) -> Instance object
+actor:fire_bullet(x, y, range, direction, damage, [pierce_multiplier], [hit_sprite], [tracer], [no_proc]) -> Instance object
 ```
 
 Creates and returns a bullet attack instance.  
@@ -162,16 +162,17 @@ Creates and returns a bullet attack instance.
 | `[pierce_multiplier]` | number | Remaining damage is multiplied by this value per pierce. <br>Leave as `nil` for no piercing. |
 | `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
 | `[tracer]`    | number | The [`Damager.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#TRACER) to use. <br>`none` by default. |
+| `[no_proc]`   | number | If `true`, the attack will not proc. <br>`false` by default. |
 
 <br><br>
 
 <a name="fire_explosion"></a>
 ```lua
-actor:fire_explosion(x, y, width, height, damage, [explosion_sprite], [sparks_sprite]) -> Damager object, Instance object
+actor:fire_explosion(x, y, width, height, damage, [explosion_sprite], [sparks_sprite], [no_proc]) -> Instance object
 ```
 
-Creates and returns an explosion [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
-Also returns the actual attack instance as a second return value.  
+Creates and returns an explosion attack instance.  
+- `.attack_info` will return an Attack_Info object.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -183,16 +184,17 @@ Also returns the actual attack instance as a second return value.
 | `damage`      | number | The damage value of the explosion. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[explosion_sprite]` | sprite | The sprite to use for the explosion. <br>`nil` by default (no sprite). |
 | `[sparks_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `[no_proc]`   | number | If `true`, the attack will not proc. <br>`false` by default. |
 
 <br><br>
 
 <a name="fire_explosion_local"></a>
 ```lua
-actor:fire_explosion_local(x, y, width, height, damage, [explosion_sprite], [sparks_sprite]) -> Damager object, Instance object
+actor:fire_explosion_local(x, y, width, height, damage, [explosion_sprite], [sparks_sprite], [no_proc]) -> Instance object
 ```
 
-Creates and returns an _unsynced_ explosion [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
-Also returns the actual attack instance as a second return value.  
+Creates and returns an _unsynced_ explosion attack instance.  
+- `.attack_info` will return an Attack_Info object. 
 
 This is used by the game to make some enemy attacks more fair (in terms of network latency).  
 
@@ -206,16 +208,17 @@ This is used by the game to make some enemy attacks more fair (in terms of netwo
 | `damage`      | number | The damage value of the explosion. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[explosion_sprite]` | sprite | The sprite to use for the explosion. <br>`nil` by default (no sprite). |
 | `[sparks_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `[no_proc]`   | number | If `true`, the attack will not proc. <br>`false` by default. |
 
 <br><br>
 
 <a name="fire_direct"></a>
 ```lua
-actor:fire_direct(target, damage, [direction], [x], [y], [hit_sprite]) -> Damager object, Instance object
+actor:fire_direct(target, damage, [direction], [x], [y], [hit_sprite], [no_proc]) -> Instance object
 ```
 
-Deals direct damage to a target, and returns the [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
-Also returns the actual attack instance as a second return value.  
+Creates and returns a direct attack instance.  
+- `.attack_info` will return an Attack_Info object.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -226,6 +229,7 @@ Also returns the actual attack instance as a second return value.
 | `[x]`         | number   | The x position. <br>`target.x` by default. |
 | `[y]`         | number   | The y position. <br>`target.y` by default. |
 | `[hit_sprite]` | sprite  | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `[no_proc]`   | number | If `true`, the attack will not proc. <br>`false` by default. |
 
 <br><br>
 
