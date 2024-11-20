@@ -437,5 +437,3 @@ It does so by adding/removing from its loot pools.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `enabled`     | bool     | `true` - The item can appear as loot. <br>`false` - The item cannot appear as loot. |
-
-<br><br>
