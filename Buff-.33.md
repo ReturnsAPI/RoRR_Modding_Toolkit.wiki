@@ -153,5 +153,3 @@ Removes all callbacks associated with the buff.
 
 **Parameters:**  
 None
-
-<br><br>
