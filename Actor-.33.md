@@ -145,11 +145,11 @@ None
 
 <a name="fire_bullet"></a>
 ```lua
-actor:fire_bullet(x, y, range, direction, damage, [pierce_multiplier], [hit_sprite], [tracer]) -> Damager object, Instance object
+actor:fire_bullet(x, y, range, direction, damage, [pierce_multiplier], [hit_sprite], [tracer]) -> Instance object
 ```
 
-Creates and returns a bullet [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
-Also returns the actual attack instance as a second return value.  
+Creates and returns a bullet attack instance.  
+- `.attack_info` will return an Attack_Info object.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
