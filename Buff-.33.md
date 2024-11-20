@@ -100,7 +100,7 @@ buff:add_callback(callback, func) -> nil
 ```
 
 Registers a callback for the buff.  
-Alternatively, you can add callbacks through the `:` syntax (e.g., `item:onAcquire`).
+Alternatively, you can add callbacks through the `:` syntax (e.g., `buff:onApply`).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
