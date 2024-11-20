@@ -243,7 +243,7 @@ item:add_callback(callback, func) -> nil
 ```
 
 Registers a callback for the item.  
-Alternatively, you can add callbacks through `:` syntax (e.g., `item:onAcquire`).
+Alternatively, you can add callbacks through the `:` syntax (e.g., `item:onAcquire`).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
