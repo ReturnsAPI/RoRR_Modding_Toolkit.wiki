@@ -293,8 +293,8 @@ item:add_callback("onAcquire", function(actor, stack)
     actor:heal(10)
 end)
 
-item:onAttackCreate(function(actor, stack, attack_info)
-    -- Increases the attack's damage by a flat 10
+item:onAttackCreateProc(function(actor, stack, attack_info)
+    -- Increases skill attack damage by a flat 10
     attack_info:set_damage(attack_info.damage + 10)
 end)
 ```
