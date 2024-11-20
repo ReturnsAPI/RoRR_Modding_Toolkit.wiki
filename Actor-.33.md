@@ -363,7 +363,7 @@ Inflicts DoT (damage over time) to the actor.
 
 <a name="item_give"></a>
 ```lua
-actor:item_give(item, [count], [temp]) -> nil
+actor:item_give(item, [count], [kind]) -> nil
 ```
 
 Gives stacks of the specified item to the actor.
@@ -373,13 +373,13 @@ Gives stacks of the specified item to the actor.
 | ------------- | -------- | --------------- |
 | `item`        | number or Item object | The item to give. |
 | `[count]`     | number   | The amount of stacks to give. <br>`1` by default. |
-| `[temp]`      | bool     | If `true`, temporary items will be given instead. <br>`false` by default. |
+| `[kind]`      | number   | The [kind](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#STACK_KIND) of item to give. <br>`Item.STACK_KIND.normal` by default. |
 
 <br><br>
 
 <a name="item_remove"></a>
 ```lua
-actor:item_remove(item, [count], [temp]) -> nil
+actor:item_remove(item, [count], [kind]) -> nil
 ```
 
 Removes stacks of the specified item from the actor.
@@ -389,13 +389,13 @@ Removes stacks of the specified item from the actor.
 | ------------- | -------- | --------------- |
 | `item`        | number or Item object | The item to remove. |
 | `[count]`     | number   | The amount of stacks to remove. <br>`1` by default. |
-| `[temp]`      | bool     | If `true`, temporary items will be removed instead. <br>`false` by default. |
+| `[kind]`      | number   | The [kind](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#STACK_KIND) of item to remove. <br>`Item.STACK_KIND.normal` by default. |
 
 <br><br>
 
 <a name="item_stack_count"></a>
 ```lua
-actor:item_stack_count(item, [item_type]) -> number
+actor:item_stack_count(item, [kind]) -> number
 ```
 
 Returns the number of stacks of the specified item the actor has.  
@@ -404,7 +404,7 @@ Returns the number of stacks of the specified item the actor has.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `item`        | number or Item object | The item to check. |
-| `[item_type]` | number   | The [`Item.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TYPE) to check. <br>If `nil`, returns the total sum of real and temporary stacks. |
+| `[kind]`      | number   | The [kind](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#STACK_KIND) of item to check. <br>`Item.STACK_KIND.any` by default. |
 
 <br><br>
 
