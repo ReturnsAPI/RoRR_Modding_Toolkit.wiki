@@ -68,7 +68,7 @@ Player.add_callback(callback, id, func, [skill]) -> nil
 ```
 
 Registers an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#add_callback) to be added for the local player at the start of each run.  
-Alternatively, you can add callbacks through the `:` syntax (e.g., `player:onPostStep`).
+Alternatively, you can add callbacks through the `:` syntax (e.g., `Player:onPostStep`).
 
 <br><br>
 
