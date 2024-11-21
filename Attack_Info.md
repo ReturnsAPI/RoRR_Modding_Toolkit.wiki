@@ -9,7 +9,7 @@
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#instance-methods)
   * [`attack_info:use_raw_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#use_raw_damage)
-  * [`attack_info:add_offset`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#add_offset)
+  * [`attack_info:add_climb`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#add_climb)
   * [`attack_info:set_color`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_color)
   * [`attack_info:set_critical`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_critical)
   * [`attack_info:allow_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#allow_stun)
@@ -123,15 +123,15 @@ Attack_Info.ATTACK_FLAG = {
 
 <a name="wrap"></a>
 ```lua
-Attack_Info.wrap(damager) -> Damager object
+Attack_Info.wrap(value) -> Attack_Info object
 ```
 
-Returns a Damager object from the given damager struct.
+Returns an Attack_Info object from the given `attack_info` struct.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `damager`     | struct   | The damager ("attack_info") to wrap. |
+| `value`       | struct   | The `attack_info` struct to wrap. |
 
 <br><br>
 
@@ -144,7 +144,7 @@ Returns a Damager object from the given damager struct.
 attack_info:use_raw_damage() -> nil
 ```
 
-If called, the damager's damage will be treated as a raw value, and not as a damage coefficient of the actor.  
+If called, the attack's damage will be treated as a raw value, and not as a damage coefficient of the actor.  
 (e.g., `1.0` damage will literally deal 1 damage, and not 100% damage.)
 
 **Parameters:**  
@@ -152,24 +152,24 @@ None
 
 <br><br>
 
-<a name="add_offset"></a>
+<a name="add_climb"></a>
 ```lua
-attack_info:add_offset(offset) -> nil
-attack_info:add_offset(damager, [offset]) -> nil
+attack_info:add_climb(offset) -> nil
+attack_info:add_climb(attack_info, [offset]) -> nil
 ```
 
-Adds vertical offset to the damage number.  
+Adds vertical offset ("climb") to the damage number.  
 A positive value means upwards.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `offset`      | number   | The amount of vertical offset to add.
+| `offset`      | number   | The amount of `climb` to add.
 
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `damager`     | struct   | The damager to base off of.
-| `[offset]`    | number   | The amount of vertical offset to add from `damager`'s offset. <br>`10` by default.
+| `attack_info` | struct or Attack_Info object | The `attack_info` to base off of.
+| `[offset]`    | number   | The amount of `climb` to add from `attack_info`'s `climb`. <br>`10` by default.
 
 <br><br>
 
@@ -193,7 +193,7 @@ Sets the color for the damage number.
 attack_info:set_critical(bool) -> nil
 ```
 
-Sets the critical hit state of the Attack_Info.  
+Sets the critical hit state of the attack.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -207,7 +207,7 @@ Sets the critical hit state of the Attack_Info.
 attack_info:allow_stun() -> nil
 ```
 
-If called, the damager will be able to inflict stun even if `proc` is `false`.  
+If called, the attack will be able to inflict stun even if `proc` is `false`.  
 
 **Parameters:**  
 None
@@ -219,7 +219,7 @@ None
 attack_info:get_stun() -> number
 ```
 
-Returns the stun duration of the damager (in seconds).
+Returns the stun duration of the attack (in seconds).
 
 **Parameters:**  
 None
@@ -231,7 +231,7 @@ None
 attack_info:set_stun(seconds, [knockback_dir], [knockback_kind]) -> nil
 ```
 
-Sets the stun duration of the damager (in seconds).  
+Sets the stun duration of the attack (in seconds).  
 This also calls `attack_info:allow_stun` automatically.  
 
 **Parameters:**  
@@ -262,7 +262,7 @@ Returns `true` if the attack flag is active, and `false` otherwise.
 attack_info:set_attack_flags(flags, state) -> nil
 ```
 
-Sets attack flags for the Attack_Info. 
+Sets `attack_flags` for the attack.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
