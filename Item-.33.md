@@ -22,6 +22,7 @@
   * [`item:is_unlocked`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#is_unlocked)
   * [`item:add_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#add_achievement)
   * [`item:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#progress_achievement)
+  * [`item:is_loot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#is_loot)
   * [`item:toggle_loot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#toggle_loot)
 
 <br><br>
@@ -422,6 +423,19 @@ The item will be unlocked when the progress requirement is reached.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `[amount]`    | number | The amount of progress to add. <br>`1` by default. |
+
+<br><br>
+
+<a name="is_loot"></a>
+```lua
+item:is_loot() -> bool
+```
+
+Returns `true` if the item is in any loot pool,  
+and `false` otherwise. 
+
+**Parameters:**  
+None
 
 <br><br>
 
