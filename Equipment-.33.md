@@ -136,7 +136,7 @@ equipment:add_callback(callback, func) -> nil
 ```
 
 Registers a callback for the equipment.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment-.33#callbacks).
+Alternatively, you can add callbacks through the `:` syntax (e.g., `equipment:onUse`).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
