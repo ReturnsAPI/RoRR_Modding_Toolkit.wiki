@@ -225,7 +225,7 @@ Returns an Instance object from a numerical instance ID, or an invalid Instance 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `id `         | number   | The numerical instance ID. |
+| `id`          | number   | The numerical instance ID. |
 
 <br><br>
 
@@ -424,12 +424,12 @@ None
 
 <a name="add_callback"></a>
 ```lua
-instance:add_callback(callback, id, func, [skill], [all_damage]) -> nil
+instance:add_callback(callback, id, func, [skill]) -> nil
 ```
 
 Registers a callback for the instance.  
 Callbacks are removed on the instance's destruction.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#callbacks).
+Alternatively, you can add callbacks through the `:` syntax (e.g., `instance:onPostStep`).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -437,34 +437,41 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | `callback`    | string   | The type of callback to register (listed below). |
 | `id`          | string   | The identifier to register under. |
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
-| `skill`       | number or Skill object | The skill to register for. <br>Used by the onSkillUse callback. |
-| `[all_damage]` | function | Whether or not the callback should also be called by <br>damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
+| `[skill]`     | number or Skill object | The skill to register for. <br>Used by the `onSkillUse` callback. |
 
-**Instance Callbacks:**  
-| **Callback** |        **Arguments**       | **Description** |
-| ------------ | ---------------------------------- | --------------- |
-| "onPreStep"  | `inst`                     | Called every frame (pre-step). |
-| "onPostStep" | `inst`                     | Called every frame (post-step). |
-| "onDraw"     | `inst`                     | Called every frame (for drawing). |
-
-**Actor-specific Callbacks:**  
-`damager` is a [`Damager object`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).
-| **Callback** |        **Arguments**       | **Description** |
-| ------------ | ---------------------------------- | --------------- |
-| "onStatRecalc" | `actor`                  | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
-| "onPostStatRecalc" | `actor`              | Called after `onStatRecalc` has been called for all actors. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
-| "onSkillUse" | `actor`                    | Called whenever the skill passed in `skill_id` is used. |
-| "onBasicUse" | `actor`                    | Called whenever the primary skill is used. |
-| "onAttack"   | `actor, damager`           | Called whenever an attack damager that can proc is created. |
-| "onPostAttack" | `actor, damager`         | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
-| "onHit"      | `actor, victim, damager, hit_info`   | Called whenever an attack damager that can proc hits a target. |
-| "onKill"     | `actor, victim`            | Called when this actor kills a target. |
-| "onDamaged"  | `actor, damager`           | Called when this actor takes damage. |
-| "onDamageBlocked" | `actor, damager`      | Called when this actor blocks damage. |
-| "onHeal"     | `actor, amount`            | Called when this actor is healed.<br>`amount` is the raw heal value. |
-| "onShieldBreak" | `actor`                 | Called when this actor loses all their shield. |
-| "onInteract" | `actor, interactable`      | Called when this actor uses an interactable. |
-| "onEquipmentUse" | `actor, equipment`     | Called when this actor uses an equipment item. |
+**Callbacks:**  
+Non-Actor instances can only make use of `onPreStep`, `onPostStep`, and `onDraw`.
+**Callback** |            **Arguments**           | **Description** |
+------------ | ---------------------------------- | --------------- |
+`onPreStep` | `instance` | Called every frame. <br>_Technical:_ Non-Actors: `preStep` callback; Actors: Pre-hook of `step_actor`
+`onPostStep` | `instance` | Called every frame. <br>_Technical:_ Non-Actors: `postStep` callback; Actors: Post-hook of `step_actor`
+`onDraw` | `instance` | Called every frame (for drawing). <br>Meant for non-Actors. <br>_Technical:_ Pre-hook of `draw_hud`
+`onPreDraw` | `actor` | Called every frame (for drawing). <br>Actor-exclusive; pre-hook of `draw_actor`
+`onPostDraw` | `actor` | Called every frame (for drawing). <br>Actor-exclusive; post-hook of `draw_actor`
+`onStatRecalc` | `actor` | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
+`onPostStatRecalc` | `actor` | Called after all `onStatRecalc`s have been called. <br>Useful for multiplicative stat changes (e.g., Shaped Glass).
+`onAttackCreate` | `actor, attack_info` | Called whenever an attack is created.
+`onAttackCreateProc` | `actor, attack_info` | Called whenever a proccing attack is created.
+`onAttackHit` | `actor, victim, hit_info` | Called whenever an attack hits a target.
+`onAttackHandleEnd` | `actor, attack_info` | Called at the "end" of an attack.
+`onAttackHandleEndProc` | `actor, attack_info` | Called at the "end" of a proccing attack.
+`onDamageCalculate` | `actor, victim, damage, hit_info` | Called whenever an attack hits a target, before `onHitProc` and `onAttackHit`. <br>**return** a number value to modify `damage`. <br>_Technical:_ Pre-hook of `damager_calculate_damage`; `hit_info` is not finalized at this point.
+`onDamageCalculateProc` | `actor, victim, damage, hit_info` | Called whenever a proccing attack hits a target, before `onHitProc` and `onAttackHit`. <br>**return** a number value to modify `damage`. <br>_Technical:_ Pre-hook of `damager_calculate_damage`; `hit_info` is not finalized at this point.
+`onHitProc` | `actor, victim, hit_info` | Called whenever a proccing attack hits a target.
+`onKillProc` | `actor, victim` | Called whenever an attack kills a target.
+`onDamagedProc` | `actor, attacker, hit_info` | Called when this actor takes damage.
+`onDamageBlocked` | `actor, damage` | Called when this actor blocks/evades damage.
+`onHeal` | `actor, heal_amount` | Called when this actor is healed.
+`onShieldBreak` | `actor` | Called when this actor loses all their shield.
+`onInteractableActivate` | `actor, interactable` | Called when this actor uses an interactable.
+`onPickupCollected` | `actor, pickup_object` | Called when this actor picks up a dropped item or equipment.
+`onPrimaryUse` | `actor, active_skill` | Called whenever the primary skill is used.
+`onSecondaryUse` | `actor, active_skill` | Called whenever the secondary skill is used.
+`onUtilityUse` | `actor, active_skill` | Called whenever the utility skill is used.
+`onSpecialUse` | `actor, active_skill` | Called whenever the special skill is used.
+`onSkillUse` | `actor, active_skill` | Called whenever a specific skill is used.
+`onEquipmentUse` | `actor, equipment, direction` | Called when this actor uses an equipment item.
+`onStageStart` | `actor` | Called upon entering a new stage.
 
 <br><br>
 
