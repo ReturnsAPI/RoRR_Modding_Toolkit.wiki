@@ -159,7 +159,7 @@ Creates and returns a bullet attack instance.
 | `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[pierce_multiplier]` | number | Remaining damage is multiplied by this value per pierce. <br>Leave as `nil` for no piercing. |
 | `[hit_sprite]` | sprite | The sprite to use at the collision point of the attack. <br>`nil` by default (no sprite). |
-| `[tracer]`    | number | The [`Attack_Info.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#TRACER) to use. <br>`none` by default. |
+| `[tracer]`    | number | The [`Attack_Info.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#TRACER) to use. <br>`Attack_Info.TRACER.none` by default. |
 | `[no_proc]`   | number | If `true`, the attack will not proc. <br>`false` by default. |
 
 <br><br>
