@@ -64,7 +64,7 @@ Returns the Player object with the given name (for `oP` instances, the variable 
 
 <a name="add_callback"></a>
 ```lua
-Player.add_callback(callback, id, func, [skill], [all_damage]) -> nil
+Player.add_callback(callback, id, func, [skill]) -> nil
 ```
 
 Registers an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#add_callback) to be added for the local player at the start of each run.  
