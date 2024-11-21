@@ -67,8 +67,8 @@ Returns the Player object with the given name (for `oP` instances, the variable 
 Player.add_callback(callback, id, func, [skill], [all_damage]) -> nil
 ```
 
-Registers an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback) to be added for the local player at the start of each run.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#callbacks).
+Registers an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#add_callback) to be added for the local player at the start of each run.  
+Alternatively, you can add callbacks through the `:` syntax (e.g., `player:onPostStep`).
 
 <br><br>
 
