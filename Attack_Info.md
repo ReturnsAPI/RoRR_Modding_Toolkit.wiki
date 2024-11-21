@@ -11,6 +11,7 @@
   * [`attack_info:use_raw_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#use_raw_damage)
   * [`attack_info:add_climb`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#add_climb)
   * [`attack_info:set_color`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_color)
+  * [`attack_info:set_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_damage)
   * [`attack_info:set_critical`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_critical)
   * [`attack_info:allow_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#allow_stun)
   * [`attack_info:get_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#get_stun)
@@ -185,6 +186,20 @@ Sets the color for the damage number.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `col`         | number   | The color to set. |
+
+<br><br>
+
+<a name="set_damage"></a>
+```lua
+attack_info:set_damage(damage) -> nil
+```
+
+Sets the damage of the attack (before critical calculation).  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `damage`      | number   | The damage value to set. |
 
 <br><br>
 
