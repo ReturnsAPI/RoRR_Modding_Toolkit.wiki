@@ -1,4 +1,4 @@
-Player RMT objects are children of both [`Instance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#instance-methods) and [`Actor`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#instance-methods) objects, and can use their instance methods.
+Player RMT objects are children of both [`Instance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#instance-methods) and [`Actor`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#instance-methods) objects, and can use their instance methods.
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#static-methods)
   * [`Player.get_client()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#get_client)
