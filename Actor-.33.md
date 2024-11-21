@@ -158,8 +158,8 @@ Creates and returns a bullet attack instance.
 | `direction`   | number | The angle to fire the bullet in (in degrees). |
 | `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[pierce_multiplier]` | number | Remaining damage is multiplied by this value per pierce. <br>Leave as `nil` for no piercing. |
-| `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
-| `[tracer]`    | number | The [`Damager.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#TRACER) to use. <br>`none` by default. |
+| `[hit_sprite]` | sprite | The sprite to use at the collision point of the attack. <br>`nil` by default (no sprite). |
+| `[tracer]`    | number | The [`Attackk_Info.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#TRACER) to use. <br>`none` by default. |
 | `[no_proc]`   | number | If `true`, the attack will not proc. <br>`false` by default. |
 
 <br><br>
@@ -181,7 +181,7 @@ Creates and returns an explosion attack instance.
 | `height`      | number | The height of the explosion, centered at `y` (in pixels). |
 | `damage`      | number | The damage value of the explosion. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[explosion_sprite]` | sprite | The sprite to use for the explosion. <br>`nil` by default (no sprite). |
-| `[sparks_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `[sparks_sprite]` | sprite | The sprite to use at the collision point of the attack. <br>`nil` by default (no sprite). |
 | `[no_proc]`   | number | If `true`, the attack will not proc. <br>`false` by default. |
 
 <br><br>
@@ -205,7 +205,7 @@ This is used by the game to make some enemy attacks more fair (in terms of netwo
 | `height`      | number | The height of the explosion, centered at `y` (in pixels). |
 | `damage`      | number | The damage value of the explosion. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[explosion_sprite]` | sprite | The sprite to use for the explosion. <br>`nil` by default (no sprite). |
-| `[sparks_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `[sparks_sprite]` | sprite | The sprite to use at the collision point of the attack. <br>`nil` by default (no sprite). |
 | `[no_proc]`   | number | If `true`, the attack will not proc. <br>`false` by default. |
 
 <br><br>
@@ -223,10 +223,10 @@ Creates and returns a direct attack instance.
 | ------------- | -------- | --------------- |
 | `target`      | CInstance or Instance object | The actor to damage. |
 | `damage`      | number   | The damage value. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
-| `[direction]` | number   | The angle of the damager (in degrees). <br>`0` by default (pointing right). |
+| `[direction]` | number   | The angle of the attack (in degrees). <br>`0` by default (pointing right). |
 | `[x]`         | number   | The x position. <br>`target.x` by default. |
 | `[y]`         | number   | The y position. <br>`target.y` by default. |
-| `[hit_sprite]` | sprite  | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `[hit_sprite]` | sprite  | The sprite to use at the collision point of the attack. <br>`nil` by default (no sprite). |
 | `[no_proc]`   | number | If `true`, the attack will not proc. <br>`false` by default. |
 
 <br><br>
@@ -334,8 +334,8 @@ Inflicts stun ("knockback") on the actor.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `kind`        | number   | The [`kind`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND) of stun to apply. |
-| `direction` | number | The [`knockback direction`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_DIR) of the stun. |
+| `kind`        | number   | The [`kind`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_KIND) of stun to apply. |
+| `direction` | number | The [`knockback direction`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_DIR) of the stun. |
 | `duration` | number | The duration of the stun (in seconds). |
 
 <br><br>
