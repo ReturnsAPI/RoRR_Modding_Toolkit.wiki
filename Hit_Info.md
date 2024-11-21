@@ -1,4 +1,5 @@
-Hit_Info objects are "children" of [`Attack_Info`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#instance-methods) objects, and can use their instance methods.
+Hit_Info objects are "children" of [`Attack_Info`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#instance-methods) objects, and can use their instance methods,
+as well as get/set `attack_info` struct variables.
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Hit_Info#static-methods)
   * [`Hit_Info.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Hit_Info#wrap)
