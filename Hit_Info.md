@@ -37,7 +37,7 @@ Returns a Hit_Info object from the given `hit_info` struct.
 hit_info:use_raw_damage() -> nil
 ```
 
-_"Override" of__ `attack_info:use_raw_damage`  
+_"Override" of_ `attack_info:use_raw_damage`  
 
 If called, the attack's damage will be treated as a raw value, and not as a damage coefficient of the actor.  
 (e.g., `1.0` damage will literally deal 1 damage, and not 100% damage.)
@@ -52,7 +52,7 @@ None
 hit_info:set_damage(damage) -> nil
 ```
 
-_"Override" of__ `attack_info:set_damage`  
+_"Override" of_ `attack_info:set_damage`  
 
 Sets the damage of the attack (before critical calculation).  
 
@@ -68,7 +68,7 @@ Sets the damage of the attack (before critical calculation).
 hit_info:set_critical(bool) -> nil
 ```
 
-_"Override" of__ `attack_info:set_critical`  
+_"Override" of_ `attack_info:set_critical`  
 
 Sets the critical hit state of the attack.  
 
