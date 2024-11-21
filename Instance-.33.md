@@ -1,32 +1,32 @@
-* [**Tables**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#tables)
-  * [`Instance.chests`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#chests)
-  * [`Instance.shops`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#shops)
-  * [`Instance.teleporters`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#teleporters)
-  * [`Instance.projectiles`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#projectiles)
-  * [`Instance.worm_bodies`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#worm_bodies)
+* [**Tables**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#tables)
+  * [`Instance.chests`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#chests)
+  * [`Instance.shops`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#shops)
+  * [`Instance.teleporters`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#teleporters)
+  * [`Instance.projectiles`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#projectiles)
+  * [`Instance.worm_bodies`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#worm_bodies)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-methods)
-  * [`Instance.exists()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-exists)
-  * [`Instance.is()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#is)
-  * [`Instance.destroy()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-destroy)
-  * [`Instance.find()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#find)
-  * [`Instance.find_all()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#find_all)
-  * [`Instance.count()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#count)
-  * [`Instance.get_CInstance()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#get_CInstance)
-  * [`Instance.wrap()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#wrap)
-  * [`Instance.wrap_invalid()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#wrap_invalid)
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#static-methods)
+  * [`Instance.exists()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#static-exists)
+  * [`Instance.is()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#is)
+  * [`Instance.destroy()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#static-destroy)
+  * [`Instance.find()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#find)
+  * [`Instance.find_all()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#find_all)
+  * [`Instance.count()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#count)
+  * [`Instance.get_CInstance()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#get_CInstance)
+  * [`Instance.wrap()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#wrap)
+  * [`Instance.wrap_invalid()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#wrap_invalid)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#instance-methods)
-  * [`instance:exists()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#exists)
-  * [`instance:destroy()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#destroy)
-  * [`instance:same()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#same)
-  * [`instance:get_data()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#get_data)
-  * [`instance:is_colliding()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#is_colliding)
-  * [`instance:get_collisions()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#get_collisions)
-  * [`instance:draw_collision()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#draw_collision)
-  * [`instance:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback)
-  * [`instance:remove_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#remove_callback)
-  * [`instance:callback_exists()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#callback_exists)
+* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#instance-methods)
+  * [`instance:exists()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#exists)
+  * [`instance:destroy()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#destroy)
+  * [`instance:same()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#same)
+  * [`instance:get_data()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#get_data)
+  * [`instance:is_colliding()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#is_colliding)
+  * [`instance:get_collisions()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#get_collisions)
+  * [`instance:draw_collision()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#draw_collision)
+  * [`instance:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#add_callback)
+  * [`instance:remove_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#remove_callback)
+  * [`instance:callback_exists()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#callback_exists)
 
 <br><br>
 
@@ -96,7 +96,7 @@ Instance.exists(inst) -> bool
 ```
 
 Returns `true` if the instance exists, and `false` otherwise.  
-Also exists as an [instance method](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#exists).  
+Also exists as an [instance method](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#exists).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -133,7 +133,7 @@ Instance.destroy(inst) -> nil
 ```
 
 Destroys the specified instance.  
-Also exists as an [instance method](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#destroy).  
+Also exists as an [instance method](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#destroy).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -265,7 +265,7 @@ instance:exists() -> bool
 ```
 
 Returns `true` if the instance exists, and `false` otherwise.  
-Also exists as a [static method](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-exists).  
+Also exists as a [static method](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#static-exists).  
 
 **Parameters:**  
 None
@@ -286,7 +286,7 @@ instance:destroy() -> nil
 ```
 
 Destroys the instance.  
-Also exists as a [static method](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#static-destroy).  
+Also exists as a [static method](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#static-destroy).  
 
 **Parameters:**  
 None
