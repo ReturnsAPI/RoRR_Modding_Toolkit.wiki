@@ -11,6 +11,7 @@
   * [`attack_info:use_raw_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#use_raw_damage)
   * [`attack_info:add_climb`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#add_climb)
   * [`attack_info:set_color`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_color)
+  * [`attack_info:get_damage_nocrit`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#get_damage_nocrit)
   * [`attack_info:set_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_damage)
   * [`attack_info:set_critical`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_critical)
   * [`attack_info:allow_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#allow_stun)
@@ -186,6 +187,18 @@ Sets the color for the damage number.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `col`         | number   | The color to set. |
+
+<br><br>
+
+<a name="get_damage_nocrit"></a>
+```lua
+attack_info:get_damage_nocrit(damage) -> nil
+```
+
+Returns the damage of the attack (before critical calculation).  
+
+**Parameters:**  
+None
 
 <br><br>
 
