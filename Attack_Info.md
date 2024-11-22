@@ -266,7 +266,7 @@ This also calls `attack_info:allow_stun` automatically.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `seconds`     | number   | The duration to set (in seconds). |
-| `[knockback_dir]` | number | The [`Attack_Info.KNOCKBACK_DIR`ection](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_DIR) of the stun. |
+| `[knockback_dir]` | number | The [`Attack_Info.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_DIR)ection of the stun. |
 | `[knockback_kind]` | number | The [`Attack_Info.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_KIND) for the stun. |
 
 <br><br>
