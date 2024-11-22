@@ -216,7 +216,7 @@ Sets the loot tags of the equipment.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | number(s) | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.LOOT_TAG) to add.
+| `...`         | number(s) | A variable amount of [`Item.LOOT_TAG`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#LOOT_TAG)s to add.
 
 <br><br>
 
