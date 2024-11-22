@@ -296,7 +296,7 @@ end)
 
 item:onAttackCreateProc(function(actor, stack, attack_info)
     -- Increases skill attack damage by a flat 10
-    attack_info:set_damage(attack_info.damage + 10)
+    attack_info:set_damage(attack_info:get_damage_nocrit() + 10)
 end)
 ```
 
