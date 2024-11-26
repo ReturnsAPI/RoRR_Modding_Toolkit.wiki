@@ -82,7 +82,7 @@ Alternatively, you can add callbacks through the `:` syntax (e.g., `Actor:onStat
 `onHitProc` | `actor, victim, hit_info` | Called whenever a proccing attack hits a target.
 `onKillProc` | `actor, victim` | Called whenever an attack kills a target.
 `onDamagedProc` | `actor, attacker, hit_info` | Called when this actor takes damage.
-`onDamageBlocked` | `actor, damage` | Called when this actor blocks/evades damage.
+`onDamageBlocked` | `actor, source` | Called when this actor blocks/evades damage. <br>`source` is an Instance object, and has a `.attack_info`.
 `onHeal` | `actor, heal_amount` | Called when this actor is healed. <br>**return** a number to modify `heal_amount`. <br>_Technical:_ Pre-hook of `actor_heal_networked`
 `onShieldBreak` | `actor` | Called when this actor loses all their shield.
 `onInteractableActivate` | `actor, interactable` | Called when this actor uses an interactable.
