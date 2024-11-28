@@ -40,8 +40,8 @@ hit_info:use_raw_damage() -> nil
 
 _"Override" of_ `attack_info:use_raw_damage`  
 
-If called, the attack's damage will be treated as a raw value, and not as a damage coefficient of the actor.  
-(e.g., `1.0` damage will literally deal 1 damage, and not 100% damage.)
+If called, the attack's damage will be treated as if it was a raw value, and not based on the actor's damage.  
+_Technical:_ Divides `damage` by `parent.damage`.  
 
 **Parameters:**  
 None
