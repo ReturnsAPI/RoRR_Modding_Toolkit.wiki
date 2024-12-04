@@ -9,6 +9,7 @@ You can import it through r2modman Settings:
 ![r2mm](https://github.com/user-attachments/assets/37a1a251-ecbe-4bc7-ac34-98a0348216eb)
 
 3. Lastly, download and import both **GlobalExtensions** and **ObjectBrowser** from [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/tree/main/_ObjectBrowser).  
+Make sure the author and mod name are correct (case-sensitive) when importing (e.g., `ReturnOfModding` and `GlobalExtensions`/`ObjectBrowser`).  
 
 <br>
 
