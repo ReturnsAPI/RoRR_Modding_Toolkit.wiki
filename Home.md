@@ -15,7 +15,7 @@ local RMT = mods["RoRRModdingToolkit-RoRR_Modding_Toolkit"].setup()
 ```
 
 **For new modders:**  
-Install and import both [GlobalExtensions and ObjectBrowser](https://github.com/AndreLouisIssa/ReturnOfModding/tree/e65c1ad2aecde860d1be0d989adbe1ee7c651958/examples/plugins) if you want to see variables, vanilla functions, etc.  
+Download and import both [GlobalExtensions and ObjectBrowser](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/tree/main/_ObjectBrowser) if you want to see variables, vanilla functions, etc.  
 
 <br>
 
