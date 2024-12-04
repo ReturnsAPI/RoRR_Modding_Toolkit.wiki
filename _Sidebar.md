@@ -1,5 +1,7 @@
 - ### [Home](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki)
 
+    - [Getting Started](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Getting-Started)
+
     <details open>
     <summary><i>RMT Details and General<i></summary>
 
