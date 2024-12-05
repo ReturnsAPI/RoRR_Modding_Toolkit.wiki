@@ -1,16 +1,16 @@
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle-.33#enums)
-  * [`Particle.SYSTEM`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle-.33#SYSTEM)
-  * [`Particle.SHAPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle-.33#SHAPE)
+* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#enums)
+  * [`Particle.SYSTEM`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#SYSTEM)
+  * [`Particle.SHAPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#SHAPE)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle-.33#static-methods)
-  * [`Particle.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle-.33#new)
-  * [`Particle.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle-.33#find)
-  * [`Particle.find_all`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle-.33#find_all)
-  * [`Particle.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle-.33#wrap)
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#static-methods)
+  * [`Particle.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#new)
+  * [`Particle.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#find)
+  * [`Particle.find_all`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#find_all)
+  * [`Particle.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle-.33#instance-methods)
-  * [`particle:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle-.33#create)
-  * [`particle:set_...`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle-.33#set_...)
+* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#instance-methods)
+  * [`particle:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#create)
+  * [`particle:set_...`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#set_...)
 
 <br><br>
 
@@ -134,7 +134,7 @@ Spawns particles at a location.
 | `x`           | number   | The x spawn coordinate. |
 | `y`           | number   | The y spawn coordinate. |
 | `[count]`     | number   | The number of particles to spawn. <br>`1` by default. |
-| `[system]`    | number   | The [particle system](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle-.33#SYSTEM) to spawn them within. <br>`Particle.SYSTEM.above` by default. |
+| `[system]`    | number   | The [particle system](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#SYSTEM) to spawn them within. <br>`Particle.SYSTEM.above` by default. |
 
 <br><br>
 
