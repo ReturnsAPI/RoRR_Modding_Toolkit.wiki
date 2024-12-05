@@ -10,6 +10,7 @@
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#instance-methods)
   * [`particle:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#create)
+  * [`particle:create_color`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#create_color)
   * [`particle:set_...`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#set_...)
 
 <br><br>
@@ -133,6 +134,25 @@ Spawns particles at a location.
 | ------------- | -------- | --------------- |
 | `x`           | number   | The x spawn coordinate. |
 | `y`           | number   | The y spawn coordinate. |
+| `[count]`     | number   | The number of particles to spawn. <br>`1` by default. |
+| `[system]`    | number   | The [particle system](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#SYSTEM) to spawn them within. <br>`Particle.SYSTEM.above` by default. |
+
+<br><br>
+
+<a name="create"></a>
+```lua
+particle:create_color(x, y, color, [count], [system]) -> nil
+particle:create_colour(x, y, colour, [count], [system]) -> nil
+```
+
+Spawns colored particles at a location. 
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `x`           | number   | The x spawn coordinate. |
+| `y`           | number   | The y spawn coordinate. |
+| `color`       | number   | The color to use. |
 | `[count]`     | number   | The number of particles to spawn. <br>`1` by default. |
 | `[system]`    | number   | The [particle system](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle#SYSTEM) to spawn them within. <br>`Particle.SYSTEM.above` by default. |
 
