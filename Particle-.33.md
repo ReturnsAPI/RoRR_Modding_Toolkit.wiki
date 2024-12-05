@@ -140,7 +140,34 @@ Spawns particles at a location.
 
 <a name="set_..."></a>
 ```lua
-particle:set_shape -> nil
+particle:set_shape
+particle:set_sprite
+particle:set_subimage
+
+particle:set_size
+particle:set_size_x
+particle:set_size_y
+particle:set_scale
+
+particle:set_speed
+particle:set_direction
+particle:set_gravity
+particle:set_orientation
+
+particle:set_color_mix
+particle:set_color_rgb
+particle:set_color_hsv
+particle:set_color1
+particle:set_color2
+particle:set_color3
+particle:set_alpha1
+particle:set_alpha2
+particle:set_alpha3
+particle:set_blend
+
+particle:set_life
+particle:set_step
+particle:set_death
 ```
 
 Duplicate of [GML particle type functions](https://manual.gamemaker.io/beta/en/GameMaker_Language/GML_Reference/Drawing/Particles/Particle_Types/Particle_Types.htm).
