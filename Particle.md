@@ -139,7 +139,7 @@ Spawns particles at a location.
 
 <br><br>
 
-<a name="create"></a>
+<a name="create_color"></a>
 ```lua
 particle:create_color(x, y, color, [count], [system]) -> nil
 particle:create_colour(x, y, colour, [count], [system]) -> nil
