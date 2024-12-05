@@ -170,4 +170,4 @@ particle:set_step
 particle:set_death
 ```
 
-Duplicate of [GML particle type functions](https://manual.gamemaker.io/beta/en/GameMaker_Language/GML_Reference/Drawing/Particles/Particle_Types/Particle_Types.htm).
+Duplicate of [GML particle type](https://manual.gamemaker.io/beta/en/GameMaker_Language/GML_Reference/Drawing/Particles/Particle_Types/Particle_Types.htm) functions.
