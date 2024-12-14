@@ -56,7 +56,7 @@ Returns a(n) <Class> object of the thing to search for.
 
 Returns a table of <Class> objects matching the specified filter,  
 and a boolean that is `true` if the table is not empty.  
-If no filter is specified, returns every thing in the class array.  
+If no filter is specified, returns everything in the class array.  
 
 If left blank, `[property]` defaults to `.namespace`.  
 
