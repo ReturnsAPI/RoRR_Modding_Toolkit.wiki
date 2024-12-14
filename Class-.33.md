@@ -66,6 +66,12 @@ If left blank, `[property]` defaults to `.namespace`.
 | `filter`      |          | The value to filter by. |
 | `[property]`  | number   | The class property to check. <br>`.namespace` by default. |
 
+**Example(s):**
+```lua
+-- Find all uncommon items
+local items = Item.find_all(Item.TIER.uncommon, Item.ARRAY.tier)
+```
+
 <br><br>
 
 ```lua
