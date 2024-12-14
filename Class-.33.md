@@ -64,7 +64,7 @@ If left blank, `[property]` defaults to `.namespace`.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `filter`      |          | The value to filter by. |
-| `[property]`  | number   | The class property to check. <br>`.namespace` by default. |
+| `[property]`  | number   | The class property to check. <br>`<Class>.ARRAY.namespace` by default. |
 
 **Example(s):**
 ```lua
