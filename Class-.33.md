@@ -39,7 +39,7 @@ Each class has `find`, `find_all`, and `wrap` methods.
 <Class>.find(namespace, [identifier]) -> <Class> object
 ```
 
-Returns a(n) <Class> object of the thing to search for.
+Returns a(n) \<Class\> object of the thing to search for.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -54,7 +54,7 @@ Returns a(n) <Class> object of the thing to search for.
 <Class>.find_all(filter, [property]) -> table, bool
 ```
 
-Returns a table of <Class> objects matching the specified filter,  
+Returns a table of \<Class\> objects matching the specified filter,  
 and a boolean that is `true` if the table is not empty.  
 If no filter is specified, returns everything in the class array.  
 
@@ -81,7 +81,7 @@ local items = Item.find_all(Item.TIER.uncommon, Item.ARRAY.tier)
 <Class>.wrap(value) -> <Class> object
 ```
 
-Returns a(n) <Class> object from the given item ID.
+Returns a(n) \<Class\> object from the given item ID.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
