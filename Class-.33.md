@@ -62,7 +62,7 @@ If left blank, `[property]` defaults to `.namespace`.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `[filter]`    |          | The value to filter by. |
+| `[filter]`    |          | The value to filter by. <br>If empty, returns everything. |
 | `[property]`  | number   | The class property to check. <br>`<Class>.ARRAY.namespace` by default. |
 
 **Example(s):**
