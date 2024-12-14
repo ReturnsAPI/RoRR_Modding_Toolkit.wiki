@@ -27,6 +27,54 @@ Class.SURVIVOR               -- Survivor
 Class.SURVIVOR_LOG           -- Survivor_Log
 ```
 
+<br>
+
 ---
 
-test
+Each class has `find`, `find_all`, and `wrap` methods.
+
+<br><br>
+
+```lua
+<Class>.find(namespace, [identifier]) -> <Class> object
+```
+
+Returns a(n) <Class> object of the thing to search for.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `namespace`   | string   | The namespace to search in. <br>Alternatively, you can provide both arguments as one (e.g., `ror-infusion`). |
+| `[identifier]` | string  | The identifier to search for. <br>Optional if provided in `namespace` already. |
+
+<br><br>
+
+```lua
+<Class>.find_all() -> table, bool
+<Class>.find_all(filter, [property]) -> table, bool
+```
+
+Returns a table of <Class> objects matching the specified filter,  
+and a boolean that is `true` if the table is not empty.  
+If no filter is specified, returns every thing in the class array.  
+
+If left blank, `[property]` defaults to `.namespace`.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `filter`      |          | The value to filter by. |
+| `[property]`  | number   | The class property to check. <br>`.namespace` by default. |
+
+<br><br>
+
+```lua
+<Class>.wrap(value) -> <Class> object
+```
+
+Returns a(n) <Class> object from the given item ID.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `value`       | number   | The ID to wrap. |
