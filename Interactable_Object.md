@@ -43,7 +43,7 @@ None
 
 <br><br>
 
-<a name="add_callback"></a>
+<a name="onCheckCost"></a>
 ```lua
 interactable_object:onCheckCost(func) -> nil
 ```
