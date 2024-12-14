@@ -68,6 +68,9 @@ If left blank, `[property]` defaults to `.namespace`.
 
 **Example(s):**
 ```lua
+-- Find all vanilla buffs
+local buffs = Buff.find_all("ror")
+
 -- Find all uncommon items
 local items = Item.find_all(Item.TIER.uncommon, Item.ARRAY.tier)
 ```
