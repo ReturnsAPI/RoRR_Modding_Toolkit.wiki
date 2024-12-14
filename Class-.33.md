@@ -50,8 +50,7 @@ Returns a(n) \<Class\> object of the thing to search for.
 <br><br>
 
 ```lua
-<Class>.find_all() -> table, bool
-<Class>.find_all(filter, [property]) -> table, bool
+<Class>.find_all([filter], [property]) -> table, bool
 ```
 
 Returns a table of \<Class\> objects matching the specified filter,  
@@ -63,7 +62,7 @@ If left blank, `[property]` defaults to `.namespace`.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `filter`      |          | The value to filter by. |
+| `[filter]`    |          | The value to filter by. |
 | `[property]`  | number   | The class property to check. <br>`<Class>.ARRAY.namespace` by default. |
 
 **Example(s):**
