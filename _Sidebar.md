@@ -11,6 +11,7 @@
     - [GM](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/GM)
     - [Wrap](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Wrap)
     - [Mod](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Mod)
+    - [MP_Check](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/MP_Check)
 
     </details>
     <details open>
@@ -26,7 +27,7 @@
     <summary><i>Stage Creation<i></summary>
 
     - [Stage](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage)
-    - [Interactable](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable)
+    - [Interactable_Object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Object)
     - [Interactable_Card](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Card)
     - [Monster_Card](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card)
 
@@ -39,6 +40,7 @@
     - [Buff](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff)
     - [Artifact](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Artifact)
     - [Object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object)
+    - [Particle](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Particle)
     - [Difficulty](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty)
     - [Ending](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Ending)
 
@@ -49,7 +51,8 @@
     - [Instance](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance)
     - [Actor](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor)
     - [Player](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player)
-    - [Damager](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager) 
+    - [Attack_Info](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info)
+    - [Hit_Info](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Hit_Info)
 
     </details>
     <details open>
