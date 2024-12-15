@@ -20,11 +20,6 @@ Visit the [Getting Started](https://github.com/RoRRModdingToolkit/RoRR_Modding_T
 
 <br>
 
-TODO
-- Add examples for all functions
-
-<br>
-
 ## Changelog
 
 ### v1.2.0
