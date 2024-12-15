@@ -3,6 +3,8 @@ This class contains several functions involving tables and other miscellaneous u
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#static-methods)
   * [`Helper.log_hook`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#log_hook)
   * [`Helper.log_struct`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#log_struct)
+  * [`Helper.is_true`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#is_true)
+  * [`Helper.is_false`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#is_false)
   * [`Helper.chance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#chance)
   * [`Helper.ease_in`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#ease_in)
   * [`Helper.ease_out`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#ease_out)
@@ -50,6 +52,34 @@ Logs a struct to the console.
 | `struct`      | struct   | The struct to log. |
 | `[indent]`    | string   | Text to prefix each line with. |
 | `[no_borders]` | bool    | If `true`, top and bottom border lines will not surround the output. |
+
+<br><br>
+
+<a name="is_true"></a>
+```lua
+Helper.is_true(value) -> bool
+```
+
+Returns `true` if `value` is a true lua value, or `1`
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `value`       | bool or number | The value to check. |
+
+<br><br>
+
+<a name="is_false"></a>
+```lua
+Helper.is_false(value) -> bool
+```
+
+Returns `true` if `value` is a false lua value, or `0`
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `value`       | bool or number | The value to check. |
 
 <br><br>
 
