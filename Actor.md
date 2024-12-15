@@ -1,41 +1,39 @@
-Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#instance-methods) objects, and can use their instance methods.
+Actor objects are children of [`Instance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#instance-methods) objects, and can use their instance methods.
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#static-methods)
-  * [`Actor.add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_callback)
-  * [`Actor.remove_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#remove_callback)
-  * [`Actor.callback_exists`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callback_exists)
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#static-methods)
+  * [`Actor.add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#add_callback)
+  * [`Actor.remove_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#remove_callback)
+  * [`Actor.callback_exists`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#callback_exists)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#instance-methods)
-  * [`actor:is_grounded`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#is_grounded)
-  * [`actor:fire_bullet`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_bullet)
-  * [`actor:fire_explosion`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_explosion)
-  * [`actor:fire_explosion_local`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_explosion_local)
-  * [`actor:fire_direct`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#fire_direct)
-  * [`actor:kill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#kill)
-  * [`actor:heal`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#heal)
-  * [`actor:add_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_barrier)
-  * [`actor:set_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#set_barrier)
-  * [`actor:is_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#is_immune)
-  * [`actor:set_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#set_immune)
-  * [`actor:remove_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#remove_immune)
-  * [`actor:apply_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#apply_stun)
-  * [`actor:apply_dot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#apply_dot)
-  * [`actor:item_give`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#item_give)
-  * [`actor:item_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#item_remove)
-  * [`actor:item_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#item_stack_count)
-  * [`actor:buff_apply`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_apply)
-  * [`actor:buff_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_remove)
-  * [`actor:buff_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#buff_stack_count)
-  * [`actor:get_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_skill)
-  * [`actor:get_default_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_default_skill)
-  * [`actor:get_active_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#get_active_skill)
-  * [`actor:set_default_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#set_default_skill)
-  * [`actor:add_skill_override`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_skill_override)
-  * [`actor:remove_skill_override`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#remove_skill_override)
-  * [`actor:refresh_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#refresh_skill)
-  * [`actor:enter_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#enter_state)
-
-* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks)
+* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#instance-methods)
+  * [`actor:is_grounded`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#is_grounded)
+  * [`actor:fire_bullet`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#fire_bullet)
+  * [`actor:fire_explosion`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#fire_explosion)
+  * [`actor:fire_explosion_local`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#fire_explosion_local)
+  * [`actor:fire_direct`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#fire_direct)
+  * [`actor:kill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#kill)
+  * [`actor:heal`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#heal)
+  * [`actor:add_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#add_barrier)
+  * [`actor:set_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#set_barrier)
+  * [`actor:is_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#is_immune)
+  * [`actor:set_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#set_immune)
+  * [`actor:remove_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#remove_immune)
+  * [`actor:apply_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#apply_stun)
+  * [`actor:apply_dot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#apply_dot)
+  * [`actor:item_give`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#item_give)
+  * [`actor:item_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#item_remove)
+  * [`actor:item_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#item_stack_count)
+  * [`actor:buff_apply`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#buff_apply)
+  * [`actor:buff_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#buff_remove)
+  * [`actor:buff_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#buff_stack_count)
+  * [`actor:get_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#get_skill)
+  * [`actor:get_default_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#get_default_skill)
+  * [`actor:get_active_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#get_active_skill)
+  * [`actor:set_default_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#set_default_skill)
+  * [`actor:add_skill_override`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#add_skill_override)
+  * [`actor:remove_skill_override`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#remove_skill_override)
+  * [`actor:refresh_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#refresh_skill)
+  * [`actor:enter_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#enter_state)
 
 <br><br>
 
@@ -45,17 +43,17 @@ Actor RMT objects are children of [`Instance`](https://github.com/RoRRModdingToo
 
 <a name="add_callback"></a>
 ```lua
-Actor.add_callback(callback, id, func, [skill], [all_damage]) -> nil
+Actor.add_callback(callback, id, func, [skill]) -> nil
 ```
 
-**[!] If you only need to target a specific instance, add an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback) instead.**  
+**[!] If you only need to target a specific instance, add an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#add_callback) instead.**  
 **These callbacks will loop over every actor.**  
 
-**[!!] `onPreStep`, `onPostStep`, and `onDraw` can be very laggy.**  
+**[!!] `onPreStep`, `onPostStep`, `onPreDraw`, and `onPostDraw` can be very laggy.**  
 **Try to avoid using them.**
 
 Registers a callback for all actors.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#callbacks).
+Alternatively, you can add callbacks through the `:` syntax (e.g., `Actor:onStatRecalc`).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -63,30 +61,39 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | `callback`    | string   | The type of callback to register (listed below). |
 | `id`          | string   | The identifier to register under. |
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
-| `skill`       | number or Skill object | The skill to register for. <br>Used by the onSkillUse callback. |
-| `[all_damage]` | function | Whether or not the callback should also be called by <br>damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
+| `[skill]`     | number or Skill object | The skill to register for. <br>Used by the `onSkillUse` callback. |
 
 **Callbacks:**  
-`damager` is a [`Damager object`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).
-| **Callback** |        **Arguments**       | **Description** |
-| ------------ | ---------------------------------- | --------------- |
-| "onStatRecalc" | `actor`                  | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
-| "onPostStatRecalc" | `actor`              | Called after `onStatRecalc` has been called for all actors. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
-| "onSkillUse" | `actor`                    | Called whenever the skill passed in `skill_id` is used. |
-| "onBasicUse" | `actor`                    | Called whenever the primary skill is used. |
-| "onAttack"   | `actor, damager`           | Called whenever an attack damager that can proc is created. |
-| "onPostAttack" | `actor, damager`         | Called after an attack damager that can proc finishes. <br>The damager variable `kill_number` is set before this is called. |
-| "onHit"      | `actor, victim, damager, hit_info`   | Called whenever an attack damager that can proc hits a target. |
-| "onKill"     | `actor, victim`            | Called when this actor kills a target. |
-| "onDamaged"  | `actor, damager`           | Called when this actor takes damage. |
-| "onDamageBlocked" | `actor, damager`      | Called when this actor blocks damage. |
-| "onHeal"     | `actor, amount`            | Called when this actor is healed.<br>`amount` is the raw heal value. |
-| "onShieldBreak" | `actor`                 | Called when this actor loses all their shield. |
-| "onInteract" | `actor, interactable`      | Called when this actor uses an interactable. |
-| "onEquipmentUse" | `actor, equipment`     | Called when this actor uses an equipment item. |
-| "onPreStep"  | `actor`                    | Called every frame (pre-step). |
-| "onPostStep" | `actor`                    | Called every frame (post-step). |
-| "onDraw"     | `actor`                    | Called every frame (for drawing). |
+**Callback** |            **Arguments**           | **Description** |
+------------ | ---------------------------------- | --------------- |
+`onPreStep` | `actor` | Called every frame.
+`onPostStep` | `actor` | Called every frame.
+`onPreDraw` | `actor` | Called every frame (for drawing).
+`onPostDraw` | `actor` | Called every frame (for drawing).
+`onStatRecalc` | `actor` | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
+`onPostStatRecalc` | `actor` | Called after all `onStatRecalc`s have been called. <br>Useful for multiplicative stat changes (e.g., Shaped Glass).
+`onAttackCreate` | `actor, attack_info` | Called whenever an attack is created.
+`onAttackCreateProc` | `actor, attack_info` | Called whenever a proccing attack is created.
+`onAttackHit` | `actor, victim, hit_info` | Called whenever an attack hits a target.
+`onAttackHandleEnd` | `actor, attack_info` | Called at the "end" of an attack.
+`onAttackHandleEndProc` | `actor, attack_info` | Called at the "end" of a proccing attack.
+`onDamageCalculate` | `actor, victim, damage, hit_info` | Called whenever an attack hits a target, before `onHitProc` and `onAttackHit`. <br>**return** a number to modify `damage`. <br>_Technical:_ Pre-hook of `damager_calculate_damage`; `hit_info` is not finalized at this point.
+`onDamageCalculateProc` | `actor, victim, damage, hit_info` | Called whenever a proccing attack hits a target, before `onHitProc` and `onAttackHit`. <br>**return** a number to modify `damage`. <br>_Technical:_ Pre-hook of `damager_calculate_damage`; `hit_info` is not finalized at this point.
+`onHitProc` | `actor, victim, hit_info` | Called whenever a proccing attack hits a target.
+`onKillProc` | `actor, victim` | Called whenever an attack kills a target.
+`onDamagedProc` | `actor, attacker, hit_info` | Called when this actor takes damage.
+`onDamageBlocked` | `actor, damage` | Called when this actor blocks/evades damage.
+`onHeal` | `actor, heal_amount` | Called when this actor is healed. <br>**return** a number to modify `heal_amount`. <br>_Technical:_ Pre-hook of `actor_heal_networked`
+`onShieldBreak` | `actor` | Called when this actor loses all their shield.
+`onInteractableActivate` | `actor, interactable` | Called when this actor uses an interactable.
+`onPickupCollected` | `actor, pickup_object` | Called when this actor picks up a dropped item or equipment.
+`onPrimaryUse` | `actor, active_skill` | Called whenever the primary skill is used.
+`onSecondaryUse` | `actor, active_skill` | Called whenever the secondary skill is used.
+`onUtilityUse` | `actor, active_skill` | Called whenever the utility skill is used.
+`onSpecialUse` | `actor, active_skill` | Called whenever the special skill is used.
+`onSkillUse` | `actor, active_skill` | Called whenever a specific skill is used.
+`onEquipmentUse` | `actor, equipment, direction` | Called when this actor uses an equipment item.
+`onStageStart` | `actor` | Called upon entering a new stage.
 
 <br><br>
 
@@ -136,11 +143,11 @@ None
 
 <a name="fire_bullet"></a>
 ```lua
-actor:fire_bullet(x, y, range, direction, damage, [pierce_multiplier], [hit_sprite], [tracer]) -> Damager object, Instance object
+actor:fire_bullet(x, y, range, direction, damage, [pierce_multiplier], [hit_sprite], [tracer], [can_proc]) -> Instance object
 ```
 
-Creates and returns a bullet [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
-Also returns the actual attack instance as a second return value.  
+Creates and returns a bullet attack instance.  
+- `.attack_info` will return an Attack_Info object.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -151,18 +158,19 @@ Also returns the actual attack instance as a second return value.
 | `direction`   | number | The angle to fire the bullet in (in degrees). |
 | `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[pierce_multiplier]` | number | Remaining damage is multiplied by this value per pierce. <br>Leave as `nil` for no piercing. |
-| `[hit_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
-| `[tracer]`    | number | The [`Damager.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#TRACER) to use. <br>`none` by default. |
+| `[hit_sprite]` | sprite | The sprite to use at the collision point of the attack. <br>`nil` by default (no sprite). |
+| `[tracer]`    | number | The [`Attack_Info.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#TRACER) to use. <br>`Attack_Info.TRACER.none` by default. |
+| `[can_proc]`  | bool   | If `false`, the attack will not proc. <br>`true` by default. |
 
 <br><br>
 
 <a name="fire_explosion"></a>
 ```lua
-actor:fire_explosion(x, y, width, height, damage, [explosion_sprite], [sparks_sprite]) -> Damager object, Instance object
+actor:fire_explosion(x, y, width, height, damage, [explosion_sprite], [sparks_sprite], [can_proc]) -> Instance object
 ```
 
-Creates and returns an explosion [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
-Also returns the actual attack instance as a second return value.  
+Creates and returns an explosion attack instance.  
+- `.attack_info` will return an Attack_Info object.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -173,17 +181,18 @@ Also returns the actual attack instance as a second return value.
 | `height`      | number | The height of the explosion, centered at `y` (in pixels). |
 | `damage`      | number | The damage value of the explosion. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[explosion_sprite]` | sprite | The sprite to use for the explosion. <br>`nil` by default (no sprite). |
-| `[sparks_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `[sparks_sprite]` | sprite | The sprite to use at the collision point of the attack. <br>`nil` by default (no sprite). |
+| `[can_proc]`  | bool   | If `false`, the attack will not proc. <br>`true` by default. |
 
 <br><br>
 
 <a name="fire_explosion_local"></a>
 ```lua
-actor:fire_explosion_local(x, y, width, height, damage, [explosion_sprite], [sparks_sprite]) -> Damager object, Instance object
+actor:fire_explosion_local(x, y, width, height, damage, [explosion_sprite], [sparks_sprite], [can_proc]) -> Instance object
 ```
 
-Creates and returns an _unsynced_ explosion [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
-Also returns the actual attack instance as a second return value.  
+Creates and returns an _unsynced_ explosion attack instance.  
+- `.attack_info` will return an Attack_Info object. 
 
 This is used by the game to make some enemy attacks more fair (in terms of network latency).  
 
@@ -196,27 +205,29 @@ This is used by the game to make some enemy attacks more fair (in terms of netwo
 | `height`      | number | The height of the explosion, centered at `y` (in pixels). |
 | `damage`      | number | The damage value of the explosion. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[explosion_sprite]` | sprite | The sprite to use for the explosion. <br>`nil` by default (no sprite). |
-| `[sparks_sprite]` | sprite | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `[sparks_sprite]` | sprite | The sprite to use at the collision point of the attack. <br>`nil` by default (no sprite). |
+| `[can_proc]`  | bool   | If `false`, the attack will not proc. <br>`true` by default. |
 
 <br><br>
 
 <a name="fire_direct"></a>
 ```lua
-actor:fire_direct(target, damage, [direction], [x], [y], [hit_sprite]) -> Damager object, Instance object
+actor:fire_direct(target, damage, [direction], [x], [y], [hit_sprite], [can_proc]) -> Instance object
 ```
 
-Deals direct damage to a target, and returns the [Damager object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).  
-Also returns the actual attack instance as a second return value.  
+Creates and returns a direct attack instance.  
+- `.attack_info` will return an Attack_Info object.
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `target`      | CInstance or Instance object | The actor to damage. |
 | `damage`      | number   | The damage value. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
-| `[direction]` | number   | The angle of the damager (in degrees). <br>`0` by default (pointing right). |
+| `[direction]` | number   | The angle of the attack (in degrees). <br>`0` by default (pointing right). |
 | `[x]`         | number   | The x position. <br>`target.x` by default. |
 | `[y]`         | number   | The y position. <br>`target.y` by default. |
-| `[hit_sprite]` | sprite  | The sprite to use at the collision point of the damager. <br>`nil` by default (no sprite). |
+| `[hit_sprite]` | sprite  | The sprite to use at the collision point of the attack. <br>`nil` by default (no sprite). |
+| `[can_proc]`  | bool   | If `false`, the attack will not proc. <br>`true` by default. |
 
 <br><br>
 
@@ -323,8 +334,8 @@ Inflicts stun ("knockback") on the actor.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `kind`        | number   | The [`kind`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND) of stun to apply. |
-| `direction` | number | The [`knockback direction`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_DIR) of the stun. |
+| `kind`        | number   | The [`kind`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_KIND) of stun to apply. |
+| `direction` | number | The [`knockback direction`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_DIR) of the stun. |
 | `duration` | number | The duration of the stun (in seconds). |
 
 <br><br>
@@ -350,7 +361,7 @@ Inflicts DoT (damage over time) to the actor.
 
 <a name="item_give"></a>
 ```lua
-actor:item_give(item, [count], [temp]) -> nil
+actor:item_give(item, [count], [kind]) -> nil
 ```
 
 Gives stacks of the specified item to the actor.
@@ -360,13 +371,13 @@ Gives stacks of the specified item to the actor.
 | ------------- | -------- | --------------- |
 | `item`        | number or Item object | The item to give. |
 | `[count]`     | number   | The amount of stacks to give. <br>`1` by default. |
-| `[temp]`      | bool     | If `true`, temporary items will be given instead. <br>`false` by default. |
+| `[kind]`      | number   | The [kind](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#STACK_KIND) of item to give. <br>`Item.STACK_KIND.normal` by default. |
 
 <br><br>
 
 <a name="item_remove"></a>
 ```lua
-actor:item_remove(item, [count], [temp]) -> nil
+actor:item_remove(item, [count], [kind]) -> nil
 ```
 
 Removes stacks of the specified item from the actor.
@@ -376,13 +387,13 @@ Removes stacks of the specified item from the actor.
 | ------------- | -------- | --------------- |
 | `item`        | number or Item object | The item to remove. |
 | `[count]`     | number   | The amount of stacks to remove. <br>`1` by default. |
-| `[temp]`      | bool     | If `true`, temporary items will be removed instead. <br>`false` by default. |
+| `[kind]`      | number   | The [kind](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#STACK_KIND) of item to remove. <br>`Item.STACK_KIND.normal` by default. |
 
 <br><br>
 
 <a name="item_stack_count"></a>
 ```lua
-actor:item_stack_count(item, [item_type]) -> number
+actor:item_stack_count(item, [kind]) -> number
 ```
 
 Returns the number of stacks of the specified item the actor has.  
@@ -391,7 +402,7 @@ Returns the number of stacks of the specified item the actor has.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `item`        | number or Item object | The item to check. |
-| `[item_type]` | number   | The [`Item.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TYPE) to check. <br>If `nil`, returns the total sum of real and temporary stacks. |
+| `[kind]`      | number   | The [kind](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#STACK_KIND) of item to check. <br>`Item.STACK_KIND.any` by default. |
 
 <br><br>
 
@@ -576,36 +587,3 @@ Sets a new state for the actor.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `state`       | number or State object | The [state](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/State) to enter. |
-
-<br><br>
-
----
-
-## Callbacks
-
-**[!] If you only need to target a specific instance, add an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback) instead.**  
-**These callbacks will loop over every actor.**  
-
-Alternative to [`Actor.add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_callback).  
-(`func` parameters can be found there)  
-
-`skill` : The skill to check the usage of.  
-`all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
-
-`Actor:onStatRecalc(id, func)`  
-`Actor:onPostStatRecalc(id, func)`  
-`Actor:onSkillUse(id, func, skill)`  
-`Actor:onBasicUse(id, func)`  
-`Actor:onAttack(id, func, all_damage)`  
-`Actor:onPostAttack(id, func, all_damage)`  
-`Actor:onHit(id, func, all_damage)`  
-`Actor:onKill(id, func)`  
-`Actor:onDamaged(id, func)`  
-`Actor:onDamageBlocked(id, func)`  
-`Actor:onHeal(id, func)`  
-`Actor:onShieldBreak(id, func)`  
-`Actor:onInteract(id, func)`  
-`Actor:onEquipmentUse(id, func)`  
-`Actor:onPreStep(id, func)`  
-`Actor:onPostStep(id, func)`  
-`Actor:onDraw(id, func)`  
