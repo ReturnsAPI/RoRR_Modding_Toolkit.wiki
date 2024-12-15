@@ -14,6 +14,7 @@ This class contains several functions involving tables and other miscellaneous u
   * [`Helper.table_to_string`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#table_to_string)
   * [`Helper.string_to_table`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#string_to_table)
   * [`Helper.mixed_hyperbolic`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#mixed_hyperbolic)
+  * [`Helper.read_json`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#read_json)
 
 <br><br>
 
@@ -217,3 +218,17 @@ The first stack will always equal the stack %, and not slightly under (as is wit
 | `stack_count` | number   | The stack count. |
 | `chance`      | number   | The proc chance/scaling/etc. per stack, between 0 and 1. |
 | `[base_chance]` | number | A base % value (between 0 and 1), should the additional <br>stack value be different from the first stack. |
+
+<br><br>
+
+<a name="read_json"></a>
+```lua
+Helper.read_json(filepath) -> table
+```
+
+Reads and parses a json file into a lua table.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `filepath`    | string   | The json file to read. |
