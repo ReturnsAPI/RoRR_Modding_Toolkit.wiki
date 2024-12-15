@@ -18,9 +18,8 @@
   * [`equipment:is_unlocked`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#is_unlocked)
   * [`equipment:add_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#add_achievement)
   * [`equipment:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#progress_achievement)
+  * [`equipment:is_loot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#is_loot)
   * [`equipment:toggle_loot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#toggle_loot)
-
-* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#callbacks)
 
 <br><br>
 
@@ -134,11 +133,11 @@ Spawns and returns an equipment drop.
 
 <a name="add_callback"></a>
 ```lua
-equipment:add_callback(callback, func, [all_damage]) -> nil
+equipment:add_callback(callback, func) -> nil
 ```
 
 Registers a callback for the equipment.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#callbacks).
+Alternatively, you can add callbacks through the `:` syntax (e.g., `equipment:onUse`).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -147,15 +146,37 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
 
 **Callbacks:**  
-| **Callback** |            **Arguments**           | **Description** |
-| ------------ | ---------------------------------- | --------------- |
-| "onPickup"   | `actor`                            | Called when the equipment is picked up. |
-| "onDrop"     | `actor, new`                       | Called when the equipment is dropped. <br>`new` is the Equipment object of the new equipment picked up. |
-| "onUse"      | `actor`                            | Called when this actor uses the equipment. |
-| "onStatRecalc" | `actor`                          | Called when this actor's stats are recalculated. <br>Use this for items that modify stats. |
-| "onPostStatRecalc" | `actor`                      | Called after `onStatRecalc` has been called for all items. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
-| "onStep"     | `actor`                            | Called every frame. |
-| "onDraw"     | `actor`                            | Called every frame (for drawing). |
+**Callback** |            **Arguments**           | **Description** |
+------------ | ---------------------------------- | --------------- |
+`onPickup` | `actor` | Called when the equipment is picked up.
+`onDrop` | `actor, new_equipment` | Called when the equipment is swapped out. <br>`new_equipment` is an Equipment object. |
+`onUse` | `actor` | Called when this actor uses the equipment.
+`onPreStep` | `actor` | Called every frame.
+`onPostStep` | `actor` | Called every frame.
+`onPreDraw` | `actor` | Called every frame (for drawing).
+`onPostDraw` | `actor` | Called every frame (for drawing).
+`onStatRecalc` | `actor` | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
+`onPostStatRecalc` | `actor` | Called after all `onStatRecalc`s have been called. <br>Useful for multiplicative stat changes (e.g., Shaped Glass).
+`onAttackCreate` | `actor, attack_info` | Called whenever an attack is created.
+`onAttackCreateProc` | `actor, attack_info` | Called whenever a proccing attack is created.
+`onAttackHit` | `actor, victim, hit_info` | Called whenever an attack hits a target.
+`onAttackHandleEnd` | `actor, attack_info` | Called at the "end" of an attack.
+`onAttackHandleEndProc` | `actor, attack_info` | Called at the "end" of a proccing attack.
+`onDamageCalculate` | `actor, victim, damage, hit_info` | Called whenever an attack hits a target, before `onHitProc` and `onAttackHit`. <br>**return** a number to modify `damage`. <br>_Technical:_ Pre-hook of `damager_calculate_damage`; `hit_info` is not finalized at this point.
+`onDamageCalculateProc` | `actor, victim, damage, hit_info` | Called whenever a proccing attack hits a target, before `onHitProc` and `onAttackHit`. <br>**return** a number to modify `damage`. <br>_Technical:_ Pre-hook of `damager_calculate_damage`; `hit_info` is not finalized at this point.
+`onHitProc` | `actor, victim, hit_info` | Called whenever a proccing attack hits a target.
+`onKillProc` | `actor, victim` | Called whenever an attack kills a target.
+`onDamagedProc` | `actor, attacker, hit_info` | Called when this actor takes damage.
+`onDamageBlocked` | `actor, damage` | Called when this actor blocks/evades damage.
+`onHeal` | `actor, heal_amount` | Called when this actor is healed. <br>**return** a number to modify `heal_amount`. <br>_Technical:_ Pre-hook of `actor_heal_networked`
+`onShieldBreak` | `actor` | Called when this actor loses all their shield.
+`onInteractableActivate` | `actor, interactable` | Called when this actor uses an interactable.
+`onPickupCollected` | `actor, pickup_object` | Called when this actor picks up a dropped item or equipment.
+`onPrimaryUse` | `actor, active_skill` | Called whenever the primary skill is used.
+`onSecondaryUse` | `actor, active_skill` | Called whenever the secondary skill is used.
+`onUtilityUse` | `actor, active_skill` | Called whenever the utility skill is used.
+`onSpecialUse` | `actor, active_skill` | Called whenever the special skill is used.
+`onStageStart` | `actor` | Called upon entering a new stage.
 
 <br><br>
 
@@ -195,7 +216,7 @@ Sets the loot tags of the equipment.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | number(s) | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#Item.LOOT_TAG) to add.
+| `...`         | number(s) | A variable amount of [`Item.LOOT_TAG`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG)s to add.
 
 <br><br>
 
@@ -270,6 +291,19 @@ The equipment will be unlocked when the progress requirement is reached.
 
 <br><br>
 
+<a name="is_loot"></a>
+```lua
+equipment:is_loot() -> bool
+```
+
+Returns `true` if the equipment is in any loot pool,  
+and `false` otherwise. 
+
+**Parameters:**  
+None
+
+<br><br>
+
 <a name="toggle_loot"></a>
 ```lua
 equipment:toggle_loot(enabled) -> nil
@@ -282,20 +316,3 @@ It does so by adding/removing from its loot pools.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `enabled`     | bool     | `true` - The equipment can appear as loot. <br>`false` - The equipment cannot appear as loot. |
-
-<br><br>
-
----
-
-## Callbacks
-
-Alternative to [`equipment:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#equipment:add_callback).  
-(`func` parameters can be found there)  
-
-`equipment:onPickup(func)`  
-`equipment:onDrop(func)`  
-`equipment:onUse(func)`  
-`equipment:onStatRecalc(func)`  
-`equipment:onPostStatRecalc(func)`  
-`equipment:onStep(func)`  
-`equipment:onDraw(func)`  
