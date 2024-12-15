@@ -90,11 +90,14 @@ Example usage :
 my_colour = Color.from_hex(0xff00ff) --magenta
 my_colour_2 = Color(0xff0000) --red
 ```
+
 <br>
+
 <a name="FHSV"></a>
 ```lua
 Color.from_hsv(h,s,v) -> number
 ```
+
 Returns a calculated Gamemaker color from hsv values.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
