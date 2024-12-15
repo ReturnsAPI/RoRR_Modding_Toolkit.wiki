@@ -27,13 +27,15 @@ DS Lists should always be destroyed once they are no longer in use.
 
 <a name="new"></a>
 ```lua
-List.new() -> List object
+List.new([table]) -> List object
 ```
 
 Returns a List object of a newly created GameMaker DS list.  
 
 **Parameters:**  
-None
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `[table]`     | table    | A lua table to convert into a list. |
 
 <br><br>
 
