@@ -26,6 +26,7 @@ This object type allows for easier manipulation of GameMaker arrays.
 <a name="new"></a>
 ```lua
 Array.new([size], [value]) -> Array object
+Array.new(table) -> Array object
 ```
 
 Returns an Array object of a newly created GameMaker array.  
@@ -35,6 +36,10 @@ Returns an Array object of a newly created GameMaker array.
 | ------------- | -------- | --------------- |
 | `[size]`      | number   | The size of the array. <br>`0` by default. |
 | `[value]`     | any      | The value to populate the array with. <br>`0` by default. |
+
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `table`       | table    | A lua table to convert into an array. |
 
 <br><br>
 
