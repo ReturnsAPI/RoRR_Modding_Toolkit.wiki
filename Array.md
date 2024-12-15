@@ -192,8 +192,8 @@ Returns `true` if the array contains the specified value.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `value`       | any      | The value to search for. |
-| `[offset]`    | number   | The starting index of a subset to search in (`0`-based). |
-| `[length]`    | number   | The length of a subset to search in. |
+| `[offset]`    | number   | The starting index of a subset to search in (`0`-based). <br>`0` by default. |
+| `[length]`    | number   | The length of a subset to search in. <br>`array length` by default. |
 
 <br><br>
 
