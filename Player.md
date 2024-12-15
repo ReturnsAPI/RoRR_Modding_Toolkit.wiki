@@ -1,4 +1,4 @@
-Player RMT objects are children of both [`Instance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#instance-methods) and [`Actor`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#instance-methods) objects, and can use their instance methods.
+Player objects are children of both [`Instance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#instance-methods) and [`Actor`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#instance-methods) objects, and can use their instance methods.
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#static-methods)
   * [`Player.get_client()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#get_client)
@@ -64,11 +64,11 @@ Returns the Player object with the given name (for `oP` instances, the variable 
 
 <a name="add_callback"></a>
 ```lua
-Player.add_callback(callback, id, func, [skill], [all_damage]) -> nil
+Player.add_callback(callback, id, func, [skill]) -> nil
 ```
 
 Registers an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback) to be added for the local player at the start of each run.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#callbacks).
+Alternatively, you can add callbacks through the `:` syntax (e.g., `Player:onPostStep`).
 
 <br><br>
 
@@ -167,33 +167,3 @@ The second return value is either `true` (right) or `false` (left).
 
 **Parameters:**  
 None
-
-<br><br>
-
----
-
-## Callbacks
-
-Alternative to [`Player.add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player#add_callback).  
-(`func` parameters can be found [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#add_callback))  
-
-`skill` : The skill to check the usage of.  
-`all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
-
-`Player:onPreStep(id, func)`  
-`Player:onPostStep(id, func)`  
-`Player:onDraw(id, func)`  
-`Player:onStatRecalc(id, func)`  
-`Player:onPostStatRecalc(id, func)`  
-`Player:onSkillUse(id, func, skill)`  
-`Player:onBasicUse(id, func)`  
-`Player:onAttack(id, func, all_damage)`  
-`Player:onPostAttack(id, func, all_damage)`  
-`Player:onHit(id, func, all_damage)`  
-`Player:onKill(id, func)`  
-`Player:onDamaged(id, func)`  
-`Player:onDamageBlocked(id, func)`  
-`Player:onHeal(id, func)`  
-`Player:onShieldBreak(id, func)`  
-`Player:onInteract(id, func)`  
-`Player:onEquipmentUse(id, func)`  
