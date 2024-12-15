@@ -11,7 +11,7 @@
     - [GM](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/GM)
     - [Wrap](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Wrap)
     - [Mod](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Mod)
-    - [MP_Check](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/MP_Check)
+    - [MP Check](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/MP-Check)
 
     </details>
     <details open>
