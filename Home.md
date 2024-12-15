@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.1.32` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.0` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -26,6 +26,39 @@ TODO
 <br>
 
 ## Changelog
+
+### v1.2.0
+* Added Attack_Info class
+* Added Hit_Info class
+* Added Particle class
+* All class arrays : Added default `find_all` implementation
+    * Item : Original `find_all` implementation removed
+* Item, Equipment, Buff, Instance, Actor, Player
+    * Several callbacks renamed (e.g., `onPickup` -> `onAcquired`) and rewritten.
+        * Namely, callbacks that passed "`damager`" will now either pass `attack_info` or `hit_info`.
+    * Added callbacks `onPickupCollected` and `onDamageCalculate`
+* Item
+    * Replaced `TYPE` with `STACK_KIND`; affects `actor:item_give`, etc. as well.
+    * `find_all` now returns _every_ item if no filter is provided.
+* Item, Equipment : Added `is_loot`
+* Callback : Fixed `remove` not actually doing anything.
+    * Also fixed various `remove_callbacks` that may or may not have been broken.
+* Actor : `fire_` methods now have an optional `can_proc` bool argument (default `true`).
+    * `fire_` methods also return the attack instance only now.
+    * `buff_remove` now calls `recalculate_stats` when removing stacks.
+* Helper
+    * Added `is_true` and `is_false`
+    * Added `read_json`
+* Instance : Fixed `get_data` pulling a different table in certain circumstances.
+* Array, List : `new` overload: can now supply a lua table as a single argument.
+* Monster_Log : `new` now takes in `namespace, identifier` instead of a monster card.
+* Alarm
+    * `create` now returns the alarm table.
+    * Added `destroy`
+* Array : `contains` last 2 args are now optional.
+* Interactable_Object : Renamed from Interactable, and now only adds one extra callback.
+* Minor optimizations in various callbacks.
+* Now prevents online play if any (RMT-dependent) incompatible mods are loaded.
 
 ### v1.1.32
 * Actor : Added `apply_dot`
