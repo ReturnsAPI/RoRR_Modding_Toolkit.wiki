@@ -41,7 +41,6 @@ Player.get_host() -> Player object or Instance object
 ```
 
 Returns the Player object of the lobby host, or an invalid Instance object.
-Returns `nil` if not online.
 
 **Parameters:**  
 None
