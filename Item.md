@@ -2,7 +2,7 @@
   * [`Item.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#ARRAY)
   * [`Item.TIER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER)
   * [`Item.LOOT_TAG`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG)
-  * [`Item.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TYPE)
+  * [`Item.STACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#STACK_KIND)
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
   * [`Item.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#new)
@@ -22,9 +22,8 @@
   * [`item:is_unlocked`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#is_unlocked)
   * [`item:add_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#add_achievement)
   * [`item:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#progress_achievement)
+  * [`item:is_loot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#is_loot)
   * [`item:toggle_loot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#toggle_loot)
-
-* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks)
 
 <br><br>
 
@@ -83,12 +82,14 @@ Item.LOOT_TAG = {
 }
 ```
 
-<a name="TYPE"></a>
+<a name="STACK_KIND"></a>
 ```lua
-Item.TYPE = {
-    all         = 0,
-    real        = 1,
-    temporary   = 2
+Item.STACK_KIND = {
+    normal          = 0,
+    temporary_blue  = 1,
+    temporary_red   = 2,
+    any             = 3,
+    temporary_any   = 4
 }
 ```
 
@@ -239,56 +240,63 @@ local drop = item:create(100, 100, player)    -- Spawns a Meat Nugget item drop 
 
 <a name="add_callback"></a>
 ```lua
-item:add_callback(callback, func, [all_damage]) -> nil
+item:add_callback(callback, func) -> nil
 ```
 
 Registers a callback for the item.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#callbacks).
+Alternatively, you can add callbacks through the `:` syntax (e.g., `item:onAcquire`).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `callback`    | string   | The type of callback to register (listed below). |
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
-| `[all_damage]` | function | Whether or not the callback should also be called by <br>damagers whose `proc` is `false`. <br>Used by `onAttack`, `onPostAttack`, and `onHit`. |
 
 **Callbacks:**  
-`damager` is a [`Damager object`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager).
-| **Callback** |            **Arguments**           | **Description** |
-| ------------ | ---------------------------------- | --------------- |
-| "onPickup"   | `actor, stack_count`               | Called when a stack is added. <br>`stack_count` is the amount after pickup. |
-| "onRemove"   | `actor, stack_count`               | Called when a stack is removed. <br>`stack_count` is the amount before removal. |
-| "onStatRecalc" | `actor, stack_count`             | Called when this actor's stats are recalculated. <br>Use this for items that modify stats. |
-| "onPostStatRecalc" | `actor, stack_count`         | Called after `onStatRecalc` has been called for all items. <br>Useful for multiplicative stat changes (e.g., Shaped Glass). |
-| "onBasicUse" | `actor, stack_count`               | Called whenever the primary skill is used. |
-| "onAttack"   | `actor, damager, stack_count`      | Called whenever an attack damager is created. |
-| "onPostAttack" | `actor, damager, stack_count`    | Called after an attack damager finishes. <br>The damager variable `kill_number` is set before this is called. |
-| "onHit"      | `actor, victim, damager, stack_count, hit_info` | Called whenever an attack damager that can proc hits a target. |
-| "onKill"     | `actor, victim, stack_count`       | Called when this actor kills a target. |
-| "onDamaged"  | `actor, damager, stack_count`      | Called when this actor takes damage. |
-| "onDamageBlocked" | `actor, damager, stack_count` | Called when this actor blocks damage. |
-| "onHeal"     | `actor, amount, stack_count`       | Called when this actor is healed.<br>`amount` is the raw heal value. |
-| "onShieldBreak" | `actor, stack_count`            | Called when this actor loses all their shield. |
-| "onInteract" | `actor, interactable, stack_count` | Called when this actor uses an interactable. |
-| "onEquipmentUse" | `actor, equipment, stack_count` | Called when this actor uses an equipment item. |
-| "onNewStage" | `actor, stack_count`           | Called upon entering a new stage. |
-| "onPreStep"  | `actor, stack_count`           | Called every frame. |
-| "onStep"     | `actor, stack_count`           | Called every frame. |
-| "onPreDraw"  | `actor, stack_count`           | Called every frame (for drawing). |
-| "onDraw"     | `actor, stack_count`           | Called every frame (for drawing). |
+**Callback** |            **Arguments**           | **Description** |
+------------ | ---------------------------------- | --------------- |
+`onAcquire` | `actor, stack` | Called when a stack is added. <br>`stack` is the amount after pickup.
+`onRemove` | `actor, stack` | Called when a stack is removed. <br>`stack` is the amount before removal.
+`onPreStep` | `actor, stack` | Called every frame.
+`onPostStep` | `actor, stack` | Called every frame.
+`onPreDraw` | `actor, stack` | Called every frame (for drawing).
+`onPostDraw` | `actor, stack` | Called every frame (for drawing).
+`onStatRecalc` | `actor, stack` | Called when this actor's stats are recalculated. <br>Use this to modify stats. |
+`onPostStatRecalc` | `actor, stack` | Called after all `onStatRecalc`s have been called. <br>Useful for multiplicative stat changes (e.g., Shaped Glass).
+`onAttackCreate` | `actor, stack, attack_info` | Called whenever an attack is created.
+`onAttackCreateProc` | `actor, stack, attack_info` | Called whenever a proccing attack is created.
+`onAttackHit` | `actor, victim, stack, hit_info` | Called whenever an attack hits a target.
+`onAttackHandleEnd` | `actor, stack, attack_info` | Called at the "end" of an attack.
+`onAttackHandleEndProc` | `actor, stack, attack_info` | Called at the "end" of a proccing attack.
+`onDamageCalculate` | `actor, victim, stack, damage, hit_info` | Called whenever an attack hits a target, before `onHitProc` and `onAttackHit`. <br>**return** a number to modify `damage`. <br>_Technical:_ Pre-hook of `damager_calculate_damage`; `hit_info` is not finalized at this point.
+`onDamageCalculateProc` | `actor, victim, stack, damage, hit_info` | Called whenever a proccing attack hits a target, before `onHitProc` and `onAttackHit`. <br>**return** a number to modify `damage`. <br>_Technical:_ Pre-hook of `damager_calculate_damage`; `hit_info` is not finalized at this point.
+`onHitProc` | `actor, victim, stack, hit_info` | Called whenever a proccing attack hits a target.
+`onKillProc` | `actor, victim, stack` | Called whenever an attack kills a target.
+`onDamagedProc` | `actor, attacker, stack, hit_info` | Called when this actor takes damage.
+`onDamageBlocked` | `actor, stack, damage` | Called when this actor blocks/evades damage.
+`onHeal` | `actor, stack, heal_amount` | Called when this actor is healed. <br>**return** a number to modify `heal_amount`. <br>_Technical:_ Pre-hook of `actor_heal_networked`
+`onShieldBreak` | `actor, stack` | Called when this actor loses all their shield.
+`onInteractableActivate` | `actor, stack, interactable` | Called when this actor uses an interactable.
+`onPickupCollected` | `actor, stack, pickup_object` | Called when this actor picks up a dropped item or equipment.
+`onPrimaryUse` | `actor, stack, active_skill` | Called whenever the primary skill is used.
+`onSecondaryUse` | `actor, stack, active_skill` | Called whenever the secondary skill is used.
+`onUtilityUse` | `actor, stack, active_skill` | Called whenever the utility skill is used.
+`onSpecialUse` | `actor, stack, active_skill` | Called whenever the special skill is used.
+`onEquipmentUse` | `actor, stack, equipment, direction` | Called when this actor uses an equipment item.
+`onStageStart` | `actor, stack` | Called upon entering a new stage.
 
 **Example(s):**
 ```lua
 local item = Item.new("myMod", "myItem")
 
-item:add_callback("onPickup", function(actor, stack)
+item:add_callback("onAcquire", function(actor, stack)
     -- Heals the actor by 10 health on pickup
     actor:heal(10)
 end)
 
-item:add_callback("onAttack", function(actor, damager, stack)
-    -- Increases the attack's damage by a flat 10
-    damager.damage = damager.damage + 10
+item:onAttackCreateProc(function(actor, stack, attack_info)
+    -- Increases skill attack damage by a flat 10
+    attack_info:set_damage(attack_info:get_damage_nocrit() + 10)
 end)
 ```
 
@@ -363,7 +371,7 @@ Sets the loot tags of the item.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | number(s) | A variable amount of [loot tags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG) to add.
+| `...`         | number(s) | A variable amount of [`Item.LOOT_TAG`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG)s to add.
 
 **Example(s):**
 ```lua
@@ -418,6 +426,19 @@ The item will be unlocked when the progress requirement is reached.
 
 <br><br>
 
+<a name="is_loot"></a>
+```lua
+item:is_loot() -> bool
+```
+
+Returns `true` if the item is in any loot pool,  
+and `false` otherwise. 
+
+**Parameters:**  
+None
+
+<br><br>
+
 <a name="toggle_loot"></a>
 ```lua
 item:toggle_loot(enabled) -> nil
@@ -430,48 +451,3 @@ It does so by adding/removing from its loot pools.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `enabled`     | bool     | `true` - The item can appear as loot. <br>`false` - The item cannot appear as loot. |
-
-<br><br>
-
----
-
-## Callbacks
-
-Alternative to [`item:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#add_callback).  
-(`func` parameters can be found there)  
-
-`all_damage` : If `true`, triggers on damagers whose `proc` is `false`.  
-
-`item:onPickup(func)`  
-`item:onRemove(func)`  
-`item:onStatRecalc(func)`  
-`item:onPostStatRecalc(func)`  
-`item:onBasicUse(func)`  
-`item:onAttack(func, all_damage)`  
-`item:onPostAttack(func, all_damage)`  
-`item:onHit(func, all_damage)`  
-`item:onKill(func)`  
-`item:onDamaged(func)`  
-`item:onDamageBlocked(func)`  
-`item:onHeal(func)`  
-`item:onShieldBreak(func)`  
-`item:onInteract(func)`  
-`item:onEquipmentUse(func)`  
-`item:onNewStage(func)`  
-`item:onStep(func)`  
-`item:onDraw(func)`  
-
-**Example(s):**
-```lua
-local item = Item.new("myMod", "myItem")
-
-item:onPickup(function(actor, stack)
-    -- Heals the actor by 10 health on pickup
-    actor:heal(10)
-end)
-
-item:onAttack(function(actor, damager, stack)
-    -- Increases the attack's damage by a flat 10
-    damager.damage = damager.damage + 10
-end)
-```
