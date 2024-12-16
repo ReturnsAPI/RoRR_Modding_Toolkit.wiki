@@ -90,7 +90,7 @@ Returns a(n) \<Class\> object from the given item ID.
 <br><br>
 
 ```lua
-<Class>.ARRAY.
+<Class>.ARRAY.<property>
 
 
 [Array.Achievement]
