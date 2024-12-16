@@ -69,7 +69,7 @@ Notable variables:
 
 Internally, `active == 0` is uninteracted/ready for use, and `active == 2` is when the interactable is finished being used.  
 `active == 1` varies; for example, it happens instantaneously for `.interactable`, but for `.interactableCrate` it is when the item UI is open.  
-EDIT: `interactableCrates` seem to skip `active == 2`, and vanish at `active == 3`.  
+EDIT: `.interactableCrate`s seem to skip `active == 2`, and vanish at `active == 3`.  
 
 ```lua
 -- Create Object
