@@ -72,7 +72,7 @@ obj.obj_depth   = 1
 -- Create Interactable Card
 -- These are the values for a small chest
 local card = Interactable_Card.new("myMod", "myInteractable")
-card.object_id = obj
+card.object_id                      = obj
 card.required_tile_space            = 0
 card.spawn_cost                     = 50
 card.spawn_weight                   = 8
