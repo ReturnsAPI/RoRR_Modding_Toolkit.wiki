@@ -8,6 +8,8 @@ as well as getting and setting [`Object.ARRAY`](https://github.com/RoRRModdingTo
   * [`interactable_object:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Object#clear_callbacks)
   * [`interactable_object:onCheckCost`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Object#onCheckCost)
 
+* [**Example**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Object#example)
+
 <br><br>
 
 ---
@@ -54,3 +56,30 @@ Registers an `onCheckCost` callback for this custom object.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `func`        | function | The function to register. <br>The arguments for it are `inst, actor, cost, cost_type, can_activate`. <br>**return** a boolean to modify `can_activate`. <br>_Technical:_ Post-hook of `interactable_check_cost` |
+
+<br><br>
+
+---
+
+<a name="example"></a>
+```lua
+-- Create Object
+local obj = Object.new("myMod", "myInteractable", Object.PARENT.interactable)
+obj.obj_sprite  = <sprite>
+obj.obj_depth   = 1
+
+-- Create Interactable Card
+-- These are the values for a small chest
+local card = Interactable_Card.new("myMod", "myInteractable")
+card.object_id = obj
+card.required_tile_space            = 0
+card.spawn_cost                     = 50
+card.spawn_weight                   = 8
+card.default_spawn_rarity_override  = 1
+
+-- Add Interactable Card to stages
+local stages = Stage.find_all()
+for _, stage in ipairs(stages) do
+    stage:add_interactable(card)
+end
+```
