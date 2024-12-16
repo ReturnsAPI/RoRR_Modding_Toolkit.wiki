@@ -63,6 +63,9 @@ Registers an `onCheckCost` callback for this custom object.
 
 ## Example
 
+Internally, `active == 0` is ready for use, and `active == 2` is when the interactable is used.  
+`active == 1` varies; not really usable for `.interactable`, but for `.interactableCrate` it is when the item UI is open.  
+
 ```lua
 -- Create Object
 local obj = Object.new("myMod", "myInteractable", Object.PARENT.interactable)
