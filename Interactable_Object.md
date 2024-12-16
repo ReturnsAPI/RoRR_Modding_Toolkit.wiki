@@ -86,4 +86,10 @@ local stages = Stage.find_all()
 for _, stage in ipairs(stages) do
     stage:add_interactable(card)
 end
+
+-- Heal the activator for 10 health
+obj:onStep(function(inst)
+    local actor = inst.activator
+    actor:heal(10)
+end)
 ```
