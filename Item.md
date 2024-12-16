@@ -277,7 +277,7 @@ Alternatively, you can add callbacks through the `:` syntax (e.g., `item:onAcqui
 `onHeal` | `actor, stack, heal_amount` | Called when this actor is healed. <br>**return** a number to modify `heal_amount`. <br>_Technical:_ Pre-hook of `actor_heal_networked`
 `onShieldBreak` | `actor, stack` | Called when this actor loses all their shield.
 `onInteractableActivate` | `actor, stack, interactable` | Called when this actor uses an interactable.
-`onPickupCollected` | `actor, stack, pickup_object` | Called when this actor picks up a dropped item or equipment.
+`onPickupCollected` | `actor, stack, pickup_instance` | Called when this actor picks up a dropped item or equipment.
 `onPrimaryUse` | `actor, stack, active_skill` | Called whenever the primary skill is used.
 `onSecondaryUse` | `actor, stack, active_skill` | Called whenever the secondary skill is used.
 `onUtilityUse` | `actor, stack, active_skill` | Called whenever the utility skill is used.
