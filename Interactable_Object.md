@@ -89,7 +89,9 @@ end
 
 -- Heal the activator for 10 health
 obj:onStep(function(inst)
-    local actor = inst.activator
-    actor:heal(10)
+    if active == 1.0 then
+        local actor = inst.activator
+        actor:heal(10)
+    end
 end)
 ```
