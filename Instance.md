@@ -464,7 +464,7 @@ Non-Actor instances can only make use of `onPreStep`, `onPostStep`, and `onDraw`
 `onHeal` | `actor, heal_amount` | Called when this actor is healed. <br>**return** a number to modify `heal_amount`. <br>_Technical:_ Pre-hook of `actor_heal_networked`
 `onShieldBreak` | `actor` | Called when this actor loses all their shield.
 `onInteractableActivate` | `actor, interactable` | Called when this actor uses an interactable.
-`onPickupCollected` | `actor, pickup_object` | Called when this actor picks up a dropped item or equipment.
+`onPickupCollected` | `actor, pickup_instance` | Called when this actor picks up a dropped item or equipment.
 `onPrimaryUse` | `actor, active_skill` | Called whenever the primary skill is used.
 `onSecondaryUse` | `actor, active_skill` | Called whenever the secondary skill is used.
 `onUtilityUse` | `actor, active_skill` | Called whenever the utility skill is used.
