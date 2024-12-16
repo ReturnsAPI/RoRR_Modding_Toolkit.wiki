@@ -61,7 +61,8 @@ Registers an `onCheckCost` callback for this custom object.
 
 ---
 
-<a name="example"></a>
+## Example
+
 ```lua
 -- Create Object
 local obj = Object.new("myMod", "myInteractable", Object.PARENT.interactable)
