@@ -34,3 +34,10 @@ Returns the corresponding [`Net.TYPE`](https://github.com/RoRRModdingToolkit/RoR
 
 **Parameters:**  
 None
+
+**Example(s):**
+```lua
+if Net.get_type() == Net.TYPE.host then
+    -- Run host-only code
+end
+```
