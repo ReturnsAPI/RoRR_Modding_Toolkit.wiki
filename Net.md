@@ -13,7 +13,7 @@
 <a name="TYPE"></a>
 ```lua
 Net.TYPE = {
-    single      = 0,
+    single      = 0,  -- Offline
     host        = 1,
     client      = 2
 }
