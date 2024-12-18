@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.2` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.3` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -21,6 +21,10 @@ Visit the [Getting Started](https://github.com/RoRRModdingToolkit/RoRR_Modding_T
 <br>
 
 ## Changelog
+
+### v1.2.3
+* Fixed online lobbies crashing when "Allow rule voting" was enabled with custom difficulties.
+* Net : Changed internals for `get_type` (and by extension `is_single`, `is_host`, `is_client`).
 
 ### v1.2.2
 * Net : Added `is_single`, `is_host`, `is_client`
