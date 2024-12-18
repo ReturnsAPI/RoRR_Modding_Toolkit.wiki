@@ -15,6 +15,7 @@ This class contains several functions involving tables and other miscellaneous u
   * [`Helper.string_to_table`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#string_to_table)
   * [`Helper.mixed_hyperbolic`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#mixed_hyperbolic)
   * [`Helper.read_json`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#read_json)
+  * [`Helper.sync_crate_contents`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Helper#sync_crate_contents)
 
 <br><br>
 
@@ -232,3 +233,22 @@ Reads and parses a json file into a lua table.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `filepath`    | string   | The json file to read. |
+
+<br><br>
+
+<a name="sync_crate_contents"></a>
+```lua
+Helper.sync_crate_contents(crate) -> nil
+```
+
+Syncs the item contents of a given crate.  
+Can be run as either host or client.  
+Does nothing in singleplayer.  
+
+NOTE: If this packet arrives before the base game syncs a crate's creation, it will not work.  
+If this is to be run on the same frame a crate is created (i.e., alongside creation), consider putting it in a 1-frame alarm.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `crate`       | CInstance or Instance object | The crate to sync. |
