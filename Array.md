@@ -15,6 +15,7 @@ This object type allows for easier manipulation of GameMaker arrays.
   * [`array:delete`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#delete)
   * [`array:clear`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#clear)
   * [`array:contains`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#contains)
+  * [`array:find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#find)
   * [`array:sort`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#sort)
 
 <br><br>
@@ -199,6 +200,20 @@ Returns `true` if the array contains the specified value.
 | `value`       | any      | The value to search for. |
 | `[offset]`    | number   | The starting index of a subset to search in (`0`-based). <br>`0` by default. |
 | `[length]`    | number   | The length of a subset to search in. <br>`array length` by default. |
+
+<br><br>
+
+<a name="find"></a>
+```lua
+array:find(value) -> number
+```
+
+Returns the position of the first instance of the specified value.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `value`       | any      | The value to search for. |
 
 <br><br>
 
