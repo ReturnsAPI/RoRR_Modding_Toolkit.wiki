@@ -184,7 +184,9 @@ Item.spawn_crate(x, y, tier, [items]) -> Instance object
 ```
 
 Spawns a command crate at the specified position.  
-The contents of the crate can be replaced with an array of Item IDs/Item objects.
+The contents of the crate can be replaced with an array of Item IDs/Item objects.  
+
+If run as the host in an online session, the crate contents will automatically be synced.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
