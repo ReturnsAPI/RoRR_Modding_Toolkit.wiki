@@ -129,8 +129,8 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 **Callbacks:**  
 | **Callback** | **Arguments** | **Description** |
 | ------------ | ------------- | --------------- |
-| "onActive"   | None          | Called when the difficulty is changed to this one. <br>Only applies at the start of and during a run. |
-| "onInactive" | None          | Called when the difficulty is changed to another one. <br>Only applies at the end of and during a run. |
+| "onActive"   | None          | Called when the difficulty is changed to this one. <br>Called at the start of a run, after stage initialization. |
+| "onInactive" | None          | Called when the difficulty is changed to another one. <br>Called at the start of a run, after stage initialization. |
 | "onStep"     | None          | Called every frame. |
 | "onDraw"     | None          | Called every frame (for drawing). |
 
