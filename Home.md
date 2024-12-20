@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.3` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.4` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -21,6 +21,11 @@ Visit the [Getting Started](https://github.com/RoRRModdingToolkit/RoRR_Modding_T
 <br>
 
 ## Changelog
+
+### v1.2.4
+* Difficulty : Removed all class callbacks entirely
+    * Mostly redundant; just add a Callback and check with `is_active`
+    * Also lack of control over `onActive`/`onInactive`
 
 ### v1.2.3
 * Fixed online lobbies crashing when "Allow rule voting" was enabled with custom difficulties.
