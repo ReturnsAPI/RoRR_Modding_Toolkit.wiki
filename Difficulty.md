@@ -8,8 +8,6 @@
 
 * [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#instance-methods)
   * [`difficulty:is_active`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#is_active)
-  * [`difficulty:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#add_callback)
-  * [`difficulty:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#clear_callbacks)
   * [`difficulty:set_text`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_text)
   * [`difficulty:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_sprite)
   * [`difficulty:set_primary_color`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_primary_color)
@@ -17,8 +15,6 @@
   * [`difficulty:set_scaling`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_scaling)
   * [`difficulty:set_monsoon_or_higher`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_monsoon_or_higher)
   * [`difficulty:set_allow_blight_spawns`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_allow_blight_spawns)
-
-* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#callbacks)
 
 <br><br>
 
@@ -106,42 +102,6 @@ difficulty:is_active() -> bool
 ```
 
 Returns `true` if the difficulty is active in the current run.
-
-**Parameters:**  
-None
-
-<br><br>
-
-<a name="add_callback"></a>
-```lua
-difficulty:add_callback(callback, func) -> nil
-```
-
-Registers a callback for the difficulty.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#callbacks).
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `callback`    | string   | The type of callback to register (listed below). |
-| `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
-
-**Callbacks:**  
-| **Callback** | **Arguments** | **Description** |
-| ------------ | ------------- | --------------- |
-| "onActive"   | None          | Called when the difficulty is changed to this one. <br>Called at the start of a run, after stage initialization. |
-| "onInactive" | None          | Called when the difficulty is changed to another one. <br>Called at the start of a run, after stage initialization. |
-| "onStep"     | None          | Called every frame. |
-| "onDraw"     | None          | Called every frame (for drawing). |
-
-<br><br>
-
-<a name="clear_callbacks"></a>
-```lua
-difficulty:clear_callbacks() -> nil
-```
-
-Removes all callbacks associated with the difficulty. 
 
 **Parameters:**  
 None
@@ -259,15 +219,3 @@ If `true`, Blighted elites will be able to spawn.
 | `allow_blight_spawns` | bool | Sets `allow_blight_spawns`.
 
 <br><br>
-
----
-
-## Callbacks
-
-Alternative to [`difficulty:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#add_callback).  
-(`func` parameters can be found there)    
-
-`difficulty:onActive(func)`  
-`difficulty:onInactive(func)`  
-`difficulty:onStep(func)`  
-`difficulty:onDraw(func)`  
