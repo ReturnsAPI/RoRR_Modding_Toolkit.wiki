@@ -1,4 +1,4 @@
-This module provides more compact sprite loading and error handling.
+This class provides more compact sprite loading and error handling.
 
 <br>
 
