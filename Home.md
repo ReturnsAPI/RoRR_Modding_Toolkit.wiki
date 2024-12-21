@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.4` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.5` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -21,6 +21,14 @@ Visit the [Getting Started](https://github.com/RoRRModdingToolkit/RoRR_Modding_T
 <br>
 
 ## Changelog
+
+### v1.2.5
+* Item, Equipment, Buff, Instance, Actor, Player
+    * Removed `onDamageCalculate` and `onDamageCalculateProc` callbacks due to errors (`hit_info` does not exist for client attacks for whatever reason).
+* Resources
+    * Calling `sprite_load` for an existing sprite now allows you to modify the sprite's origin.
+    * Removed `sprite_duplicate` since sprites really should not be cloned that way (no namespace-identifier lookup).
+    * `sfx_load` now returns the existing sound ID for a namespace-identifier that already exists.
 
 ### v1.2.4
 * Difficulty : Removed all class callbacks entirely
