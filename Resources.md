@@ -31,23 +31,6 @@ Returns sprite_id `0` if the sprite could not be loaded.
 <br><br>
 
 ```lua
-Resources.sprite_duplicate(id, [x_offset], [y_offset], [speed]) -> number
-```
-
-Duplicates an existing sprite and returns the sprite_id.  
-Returns sprite_id `0` if the sprite could not be duplicated.
-
-**Parameters:**  
-| **Parameter** | **Type** | **Description** |
-| ------------- | -------- | --------------- |
-| `id`          | number   | The numerical id of the sprite asset.
-| `[x_offset]`  | number   | Indicates the new x position of the origin in the sprite. <br>`the x_offset of the original sprite` by default.
-| `[y_offset]`  | number   | Indicates the new y position of the origin in the sprite. <br>`the y_offset of the original sprite` by default.
-| `[speed]`     | number   | The animation speed of the sprite, in sprites per frame. <br>`the animation speed of the original sprite` by default.
-
-<br><br>
-
-```lua
 Resources.sfx_load(namespace, identifier, path) -> number
 ```
 
