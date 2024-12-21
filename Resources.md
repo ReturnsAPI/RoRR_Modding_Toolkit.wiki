@@ -11,6 +11,7 @@ Resources.sprite_load(namespace, identifier, path, [img_num], [x_orig], [y_orig]
 ```
 
 Creates a new sprite from path and returns the sprite_id.  
+Returns an existing sprite ID if it already exists with that nsid.  
 Returns sprite_id `0` if the sprite could not be loaded.
 
 **Parameters:**  
@@ -34,7 +35,8 @@ Returns sprite_id `0` if the sprite could not be loaded.
 Resources.sfx_load(namespace, identifier, path) -> number
 ```
 
-Loads a sound file and returns the asset_id.
+Loads a sound file and returns the asset_id.  
+Returns an existing sound ID if it already exists with that nsid.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
