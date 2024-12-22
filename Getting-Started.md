@@ -9,7 +9,6 @@ You can import it through r2modman Settings:
 
 3. Lastly, download and import both **GlobalExtensions** and **ObjectBrowser** from [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/tree/main/_ObjectBrowser).  
 These will be useful for viewing the game's internals.  
-
 Make sure the author and mod name are correct (case-sensitive) when importing  
 (e.g., `ReturnOfModding` and `GlobalExtensions`/`ObjectBrowser`).  
 
