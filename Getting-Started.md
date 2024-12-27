@@ -31,3 +31,20 @@ Do not zip the folder, but rather the files themselves:
 
 3. Upload it on [Thunderstore](https://thunderstore.io/c/risk-of-rain-returns/create/).  
 Make sure to select **Risk of Rain Returns** (and not Risk of Rain 2 accidentally!)  
+
+<br>
+
+## `manifest.json` template
+
+```lua
+{
+    "name": "",
+    "version_number": "1.0.0",
+    "website_url": "",
+    "description": "",
+    "dependencies": [
+        "ReturnOfModding-ReturnOfModding-1.0.56",
+        "RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.6"
+    ]
+}
+```
