@@ -1,4 +1,4 @@
-These callbacks will return `self, other, result, args` as is (unwrapped) from a `callback_execute` hook.
+These callbacks will return `self, other, result, args` as is (unwrapped) from a `callback_execute` post-hook.
 
 <br><br>
 
