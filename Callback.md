@@ -1,5 +1,6 @@
 ## Enums
 
+<a name="TYPE"></a>
 ```lua
 Callback.TYPE
     onLoad, postLoad, onStep, preStep, postStep, 
