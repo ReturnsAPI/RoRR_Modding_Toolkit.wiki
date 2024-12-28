@@ -87,7 +87,8 @@ Replaces old callback with same ID if it already exists.
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
 
 **Callbacks:**  
-Arguments are listed in order for each callback.
+Arguments are listed in order for each callback.  
+Empty means no arguments.  
 **Callback** | **Arguments**
 ------------ | -------------
 `onLoad` | 
@@ -115,24 +116,24 @@ Arguments are listed in order for each callback.
 `onEnemyInit` | `actor` (Actor)
 `onEliteInit` | `actor` (Actor)
 `onDeath` | `actor` (Actor) <br>`out_of_bounds` (bool) - `true` if the actor died by falling out of bounds
-`onPlayerInit` | 
-`onPlayerStep` | 
-`prePlayerHUDDraw` | 
-`onPlayerHUDDraw` | 
-`onPlayerInventoryUpdate` | 
-`onPlayerDeath` | 
-`onCheckpointRespawn` | 
-`onInputPlayerDeviceUpdate` | 
-`onPickupCollected` | 
-`onPickupRoll` | 
-`onEquipmentUse` | 
-`postEquipmentUse` | 
-`onInteractableActivate` | 
-`onHitProc` | 
-`onDamagedProc` | 
-`onKillProc` | 
-`net_message_onReceived` | 
-`console_onCommand` | 
+`onPlayerInit` | `player` (Player)
+`onPlayerStep` | `player` (Player)
+`prePlayerHUDDraw` | `player` (Player) <br>`hud_x` (number) <br>`hud_y` (number)
+`onPlayerHUDDraw` | `player` (Player) <br>`hud_x` (number) <br>`hud_y` (number)
+`onPlayerInventoryUpdate` | `player` (Player)
+`onPlayerDeath` | `player` (Player)
+`onCheckpointRespawn` | `player` (Player)
+`onInputPlayerDeviceUpdate` | `arg1` (number) - Unknown
+`onPickupCollected` | `pickup_instance` (Instance) <br>`player` (Player)
+`onPickupRoll` | `pickup` (??) - Unknown
+`onEquipmentUse` | `player` (Player) <br>`equipment` (Equipment) <br>`arg3` (bool) - Unknown <br>`direction` (number) - Either `1` or `-1`
+`postEquipmentUse` | `player` (Player) <br>`equipment` (Equipment) <br>`arg3` (bool) - Unknown <br>`direction` (number) - Either `1` or `-1`
+`onInteractableActivate` | `interactable` (Instance) <br>`player` (Player)
+`onHitProc` | `actor` (Actor) <br>`victim` (Actor) <br>`hit_info` (Hit_Info)
+`onDamagedProc` | `actor` (Actor) <br>`hit_info` (Hit_Info)
+`onKillProc` | `victim` (Actor) <br>`actor` (Actor) - The attacking actor
+`net_message_onReceived` | `packet` (Packet) <br>`message` (Message) <br>`buffer_pos` (number) <br>`sending_player` (Player)
+`console_onCommand` | `string` (String)
 
 <br><br>
 
