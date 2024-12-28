@@ -89,24 +89,23 @@ Replaces old callback with same ID if it already exists.
 
 **Callbacks:**  
 Arguments are listed in order for each callback.  
-Empty means no arguments.  
 **Callback** | **Arguments**
 ------------ | -------------
-`onLoad` | 
-`postLoad` | 
-`onStep` | 
-`preStep` | 
-`postStep` | 
-`onDraw` | 
-`preHUDDraw` | 
-`onHUDDraw` | 
-`postHUDDraw` | 
-`camera_onViewCameraUpdate` | 
-`onScreenRefresh` | 
-`onGameStart` | 
-`onGameEnd` | 
-`onDirectorPopulateSpawnArrays` | 
-`onStageStart` | 
+`onLoad` | None
+`postLoad` | None
+`onStep` | None
+`preStep` | None
+`postStep` | None
+`onDraw` | None
+`preHUDDraw` | None
+`onHUDDraw` | None
+`postHUDDraw` | None
+`camera_onViewCameraUpdate` | None
+`onScreenRefresh` | None
+`onGameStart` | None
+`onGameEnd` | None
+`onDirectorPopulateSpawnArrays` | None
+`onStageStart` | None
 `onSecond` | `arg1` (number) - Unknown <br>`arg2` (number) - Unknown
 `onMinute` | `arg1` (number) - Unknown <br>`arg2` (number) - Unknown
 `onAttackCreate` | `attack_info` (Attack_Info)
