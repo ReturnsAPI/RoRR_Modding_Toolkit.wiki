@@ -1,6 +1,19 @@
 this page is currently being edited  
 view [Callback_Raw](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback_Raw) page for 1.2.6 callback
 
+---
+
+* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#enums)
+  * [`Callback.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#TYPE)
+
+* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#static-methods)
+  * [`Callback.add`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#add)
+  * [`Callback.remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#remove)
+
+<br><br>
+
+---
+
 ## Enums
 
 <a name="TYPE"></a>
@@ -58,6 +71,7 @@ Callback.TYPE = {
 
 ## Static Methods
 
+<a name="add"></a>
 ```lua
 Callback.add(callback, id, func) -> nil
 ```
@@ -121,6 +135,7 @@ Replaces old callback with same ID if it already exists.
 
 <br><br>
 
+<a name="remove"></a>
 ```lua
 Callback.remove(id) -> nil
 ```
