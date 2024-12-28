@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.6` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.7` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -21,6 +21,11 @@ Visit the [Getting Started](https://github.com/RoRRModdingToolkit/RoRR_Modding_T
 <br>
 
 ## Changelog
+
+### v1.2.7
+* Callback
+    * Previously existing class renamed to Callback_Raw.
+    * Callback now passes wrapped args.
 
 ### v1.2.6
 * Item, Equipment : `toggle_loot` and related methods can now modify pools while in a run.
