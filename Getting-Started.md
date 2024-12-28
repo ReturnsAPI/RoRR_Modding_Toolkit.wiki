@@ -44,7 +44,7 @@ Make sure to select **Risk of Rain Returns** (and not Risk of Rain 2 accidentall
     "description": "This is a mod for Risk of Rain Returns.",
     "dependencies": [
         "ReturnOfModding-ReturnOfModding-1.0.56",
-        "RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.7"
+        "RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.8"
     ]
 }
 ```
