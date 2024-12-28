@@ -12,7 +12,7 @@ Replaces old callback with same ID if it already exists.
 | ------------- | -------- | --------------- |
 | `callback`    | string   | The [`Callback.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#TYPE) to register. |
 | `id`          | string   | The identifier to register under. |
-| `func`        | function | The function to register. <br>The arguments for it should be `(self, other, result, args)`. |
+| `func`        | function | The function to register. <br>The arguments for it should be `self, other, result, args`. |
 
 <br><br>
 
