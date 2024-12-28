@@ -5,16 +5,51 @@ view [Callback_Raw](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/w
 
 <a name="TYPE"></a>
 ```lua
-Callback.TYPE
-    onLoad, postLoad, onStep, preStep, postStep, 
-    onDraw, preHUDDraw, onHUDDraw, postHUDDraw, camera_onViewCameraUpdate, 
-    onScreenRefresh, onGameStart, onGameEnd, onDirectorPopulateSpawnArrays, 
-    onStageStart, onSecond, onMinute, onAttackCreate, onAttackHit, onAttackHandleStart, 
-    onAttackHandleEnd, onDamageBlocked, onEnemyInit, onEliteInit, onDeath, onPlayerInit, onPlayerStep, 
-    prePlayerHUDDraw, onPlayerHUDDraw, onPlayerInventoryUpdate, onPlayerDeath, 
-    onCheckpointRespawn, onInputPlayerDeviceUpdate, onPickupCollected, onPickupRoll, onEquipmentUse, postEquipmentUse, onInteractableActivate, 
-    onHitProc, onDamagedProc, onKillProc, 
-    net_message_onReceived, console_onCommand
+Callback.TYPE = {
+    onLoad                          = 0,
+    postLoad                        = 1,
+    onStep                          = 2,
+    preStep                         = 3,
+    postStep                        = 4,
+    onDraw                          = 5,
+    preHUDDraw                      = 6,
+    onHUDDraw                       = 7,
+    postHUDDraw                     = 8,
+    camera_onViewCameraUpdate       = 9,
+    onScreenRefresh                 = 10,
+    onGameStart                     = 11,
+    onGameEnd                       = 12,
+    onDirectorPopulateSpawnArrays   = 13,
+    onStageStart                    = 14,
+    onSecond                        = 15,
+    onMinute                        = 16,
+    onAttackCreate                  = 17,
+    onAttackHit                     = 18,
+    onAttackHandleStart             = 19,
+    onAttackHandleEnd               = 20,
+    onDamageBlocked                 = 21,
+    onEnemyInit                     = 22,
+    onEliteInit                     = 23,
+    onDeath                         = 24,
+    onPlayerInit                    = 25,
+    onPlayerStep                    = 26,
+    prePlayerHUDDraw                = 27,
+    onPlayerHUDDraw                 = 28,
+    onPlayerInventoryUpdate         = 29,
+    onPlayerDeath                   = 30,
+    onCheckpointRespawn             = 31,
+    onInputPlayerDeviceUpdate       = 32,
+    onPickupCollected               = 33,
+    onPickupRoll                    = 34,
+    onEquipmentUse                  = 35,
+    postEquipmentUse                = 36,
+    onInteractableActivate          = 37,
+    onHitProc                       = 38,
+    onDamagedProc                   = 39,
+    onKillProc                      = 40,
+    net_message_onReceived          = 41,
+    console_onCommand               = 42
+}
 ```
 
 <br><br>
