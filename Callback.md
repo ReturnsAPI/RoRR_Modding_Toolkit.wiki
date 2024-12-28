@@ -1,5 +1,6 @@
-this page is currently being edited  
 view [Callback_Raw](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback_Raw) page for 1.2.6 callback
+
+<br>
 
 ---
 
