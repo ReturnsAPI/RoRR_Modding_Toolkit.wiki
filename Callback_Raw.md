@@ -1,3 +1,7 @@
+These callbacks will return `self, other, result, args` as is (unwrapped) from a `callback_execute` hook.
+
+---
+
 ## Static Methods
 
 ```lua
