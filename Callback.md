@@ -1,9 +1,3 @@
-view [Callback_Raw](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback_Raw) page for 1.2.6 callback
-
-<br>
-
----
-
 * [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#enums)
   * [`Callback.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#TYPE)
 
