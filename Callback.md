@@ -87,6 +87,7 @@ Replaces old callback with same ID if it already exists.
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
 
 **Callbacks:**  
+Arguments are listed in order for each callback.
 **Callback** | **Arguments**
 ------------ | -------------
 `onLoad` | 
@@ -104,16 +105,16 @@ Replaces old callback with same ID if it already exists.
 `onGameEnd` | 
 `onDirectorPopulateSpawnArrays` | 
 `onStageStart` | 
-`onSecond` | 
-`onMinute` | 
-`onAttackCreate` | 
-`onAttackHit` | 
-`onAttackHandleStart` | 
-`onAttackHandleEnd` | 
-`onDamageBlocked` | 
-`onEnemyInit` | 
-`onEliteInit` | 
-`onDeath` | 
+`onSecond` | `arg1` (number) - Unknown <br>`arg2` (number) - Unknown
+`onMinute` | `arg1` (number) - Unknown <br>`arg2` (number) - Unknown
+`onAttackCreate` | `attack_info` (Attack_Info)
+`onAttackHit` | `hit_info` (Hit_Info)
+`onAttackHandleStart` | `attack_info` (Attack_Info)
+`onAttackHandleEnd` | `attack_info` (Attack_Info)
+`onDamageBlocked` | `player` (Player) <br>`damage_block_type` (??) - Unknown <br>`damage` (number) - Amount of damage blocked
+`onEnemyInit` | `actor` (Actor)
+`onEliteInit` | `actor` (Actor)
+`onDeath` | `actor` (Actor) <br>`out_of_bounds` (bool) - `true` if the actor died by falling out of bounds
 `onPlayerInit` | 
 `onPlayerStep` | 
 `prePlayerHUDDraw` | 
