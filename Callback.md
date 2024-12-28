@@ -83,6 +83,7 @@ Replaces old callback with same ID if it already exists.
 
 **Callbacks:**  
 Arguments are listed in order for each callback.  
+**[*]** If you figure out what the unknown args are, please ping **@Klehrik**.  
 **Callback** | **Arguments**
 ------------ | -------------
 `onLoad` | None
