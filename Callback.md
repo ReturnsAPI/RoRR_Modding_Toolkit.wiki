@@ -101,8 +101,8 @@ Arguments are listed in order for each callback.
 `onGameEnd` | None
 `onDirectorPopulateSpawnArrays` | None
 `onStageStart` | None
-`onSecond` | `arg1` (number) - Unknown <br>`arg2` (number) - Unknown
-`onMinute` | `arg1` (number) - Unknown <br>`arg2` (number) - Unknown
+`onSecond` | `minute` (number) - Current minute on the timer <br>`second` (number) - Current second on the timer
+`onMinute` | `minute` (number) - Current minute on the timer <br>`second` (number) - Current second on the timer
 `onAttackCreate` | `attack_info` (Attack_Info)
 `onAttackHit` | `hit_info` (Hit_Info)
 `onAttackHandleStart` | `attack_info` (Attack_Info)
