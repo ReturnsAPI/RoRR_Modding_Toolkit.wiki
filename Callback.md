@@ -76,6 +76,48 @@ Replaces old callback with same ID if it already exists.
 **Callback** | **Arguments**
 ------------ | -------------
 `onLoad` | 
+`postLoad` | 
+`onStep` | 
+`preStep` | 
+`postStep` | 
+`onDraw` | 
+`preHUDDraw` | 
+`onHUDDraw` | 
+`postHUDDraw` | 
+`camera_onViewCameraUpdate` | 
+`onScreenRefresh` | 
+`onGameStart` | 
+`onGameEnd` | 
+`onDirectorPopulateSpawnArrays` | 
+`onStageStart` | 
+`onSecond` | 
+`onMinute` | 
+`onAttackCreate` | 
+`onAttackHit` | 
+`onAttackHandleStart` | 
+`onAttackHandleEnd` | 
+`onDamageBlocked` | 
+`onEnemyInit` | 
+`onEliteInit` | 
+`onDeath` | 
+`onPlayerInit` | 
+`onPlayerStep` | 
+`prePlayerHUDDraw` | 
+`onPlayerHUDDraw` | 
+`onPlayerInventoryUpdate` | 
+`onPlayerDeath` | 
+`onCheckpointRespawn` | 
+`onInputPlayerDeviceUpdate` | 
+`onPickupCollected` | 
+`onPickupRoll` | 
+`onEquipmentUse` | 
+`postEquipmentUse` | 
+`onInteractableActivate` | 
+`onHitProc` | 
+`onDamagedProc` | 
+`onKillProc` | 
+`net_message_onReceived` | 
+`console_onCommand` | 
 
 <br><br>
 
