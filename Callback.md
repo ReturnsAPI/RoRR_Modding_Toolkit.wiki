@@ -77,7 +77,7 @@ Replaces old callback with same ID if it already exists.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `callback`    | number or string | The [`Callback.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#TYPE) to register. |
+| `callback`    | number or string | The [`Callback.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#TYPE) to register. <br>e.g., `Callback.TYPE.onDeath` or `"onDeath"` |
 | `id`          | string   | The identifier to register under. |
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
 
