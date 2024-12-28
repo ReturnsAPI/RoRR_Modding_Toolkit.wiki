@@ -1,3 +1,6 @@
+this page is currently being edited  
+view [Callback_Raw](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback_Raw) page for 1.2.6 callback
+
 ## Enums
 
 <a name="TYPE"></a>
@@ -30,7 +33,7 @@ Replaces old callback with same ID if it already exists.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `callback`    | string   | The `Callback.TYPE` to register. |
+| `callback`    | string   | The [`Callback.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#TYPE) to register. |
 | `id`          | string   | The identifier to register under. |
 | `func`        | function | The function to register. <br>The arguments for it should be `(self, other, result, args)`. |
 
