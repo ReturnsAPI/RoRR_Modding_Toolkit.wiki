@@ -1,5 +1,3 @@
-page update in progress
-
 Actor objects are children of [`Instance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#instance-methods) objects, and can use their instance methods.
 
 * [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#static-methods)
@@ -35,6 +33,11 @@ Actor objects are children of [`Instance`](https://github.com/RoRRModdingToolkit
   * [`actor:add_skill_override`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#add_skill_override)
   * [`actor:remove_skill_override`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#remove_skill_override)
   * [`actor:refresh_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#refresh_skill)
+  * [`actor:freeze_default_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#freeze_default_skill)
+  * [`actor:freeze_active_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#freeze_active_skill)
+  * [`actor:freeze_other_overrides`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#freeze_other_overrides)
+  * [`actor:override_default_skill_cooldown`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#override_default_skill_cooldown)
+  * [`actor:override_active_skill_cooldown`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#override_active_skill_cooldown)
   * [`actor:enter_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor#enter_state)
 
 <br><br>
@@ -573,6 +576,85 @@ If the skill has multiple stocks, it will replenish one.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to refresh. |
+
+<br><br>
+
+<a name="freeze_default_skill"></a>
+```lua
+actor:freeze_default_skill(slot) -> nil
+```
+
+Freezes the cooldown of the default skill.  
+This must be called _once per frame_.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to freeze. |
+
+<br><br>
+
+<a name="freeze_active_skill"></a>
+```lua
+actor:freeze_active_skill(slot) -> nil
+```
+
+Freezes the cooldown of the active skill.  
+This must be called _once per frame_.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to freeze. |
+
+<br><br>
+
+<a name="freeze_other_overrides"></a>
+```lua
+actor:freeze_other_overrides(slot) -> nil
+```
+
+If multiple skill overrides exist for a slot, freezes the cooldowns of all non-active ones.  
+This must be called _once per frame_.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to freeze. |
+
+<br><br>
+
+<a name="override_default_skill_cooldown"></a>
+```lua
+actor:override_default_skill_cooldown(slot, value) -> nil
+```
+
+Overrides the cooldown of the default skill.  
+Intended to be called once at the start of a cooldown cycle.  
+Does nothing if there is no current cooldown.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to override the cooldown of. |
+| `value`       | number   | The new cooldown value (in frames). |
+
+<br><br>
+
+<a name="override_active_skill_cooldown"></a>
+```lua
+actor:override_active_skill_cooldown(slot, value) -> nil
+```
+
+Overrides the cooldown of the active skill.  
+Intended to be called once at the start of a cooldown cycle.  
+Does nothing if there is no current cooldown.  
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to override the cooldown of. |
+| `value`       | number   | The new cooldown value (in frames). |
 
 <br><br>
 
