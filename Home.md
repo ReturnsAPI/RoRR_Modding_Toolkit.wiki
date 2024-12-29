@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.9` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.10` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -21,6 +21,13 @@ Visit the [Getting Started](https://github.com/RoRRModdingToolkit/RoRR_Modding_T
 <br>
 
 ## Changelog
+
+### v1.2.10
+* Player : Removed internal callback that automatically froze default skill cooldown while an override was active.
+    * Even though this is most likely desired in 99% of cases, it is better to allow the user control over it.
+* Actor
+    * Added `freeze_default_skill`, `freeze_active_skill`, and `freeze_other_overrides` (to aid with the above)
+    * Added `override_default_skill_cooldown` and `override_active_skill_cooldown`
 
 ### v1.2.9
 * Actor : `fire_` methods now default to `sNone` instead of `-1` if no sprite is provided.
