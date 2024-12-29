@@ -18,6 +18,7 @@ Packet.new() -> Packet object
 ```
 
 Creates and returns a new Packet object.  
+**[!]** This should be run during or after Initialize.  
 
 **Parameters:**  
 None
