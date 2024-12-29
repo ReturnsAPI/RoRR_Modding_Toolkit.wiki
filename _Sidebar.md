@@ -8,7 +8,7 @@
     - [RMT Objects (Wrappers)](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/RMT-Objects-(Wrappers))
     - [Specific Modding Info](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Specific-Modding-Info)
     - [Class](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Class)
-    - [GM](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/GM)
+    - [GM and Global](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/GM-and-Global)
     - [Wrap](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Wrap)
     - [Callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback)
     - [Callback_Raw](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback_Raw)
