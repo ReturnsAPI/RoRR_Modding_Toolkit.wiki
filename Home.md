@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.8` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.9` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -21,6 +21,11 @@ Visit the [Getting Started](https://github.com/RoRRModdingToolkit/RoRR_Modding_T
 <br>
 
 ## Changelog
+
+### v1.2.9
+* Actor : `fire_` methods now default to `sNone` instead of `-1` if no sprite is provided.
+    * Otherwise damage numbers do not show for clients.
+* Added Global class; this is just a shortform of `GM.variable_global_get/set`.
 
 ### v1.2.8
 * Callback, Callback_Raw : `add` can now accept numbers from `Callback.TYPE` enum.
