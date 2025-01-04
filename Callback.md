@@ -121,8 +121,8 @@ Arguments are listed in order for each callback.
 `onInputPlayerDeviceUpdate` | `arg1` (number) - Unknown
 `onPickupCollected` | `pickup_instance` (Instance) <br>`player` (Player)
 `onPickupRoll` | `pickup` (??) - Unknown
-`onEquipmentUse` | `player` (Player) <br>`equipment` (Equipment) <br>`arg3` (bool) - Unknown <br>`direction` (number) - Either `1` or `-1`
-`postEquipmentUse` | `player` (Player) <br>`equipment` (Equipment) <br>`arg3` (bool) - Unknown <br>`direction` (number) - Either `1` or `-1`
+`onEquipmentUse` | `player` (Player) <br>`equipment` (Equipment) <br>`embryo` (bool) - Beating Embryo double effect <br>`direction` (number) - Either `1` or `-1`
+`postEquipmentUse` | `player` (Player) <br>`equipment` (Equipment) <br>`embryo` (bool) - Beating Embryo double effect <br>`direction` (number) - Either `1` or `-1`
 `onInteractableActivate` | `interactable` (Instance) <br>`player` (Player)
 `onHitProc` | `actor` (Actor) <br>`victim` (Actor) <br>`hit_info` (Hit_Info)
 `onDamagedProc` | `actor` (Actor) <br>`hit_info` (Hit_Info)
