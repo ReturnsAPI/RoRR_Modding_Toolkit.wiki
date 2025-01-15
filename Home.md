@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.11` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.12` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -21,6 +21,17 @@ Visit the [Getting Started](https://github.com/RoRRModdingToolkit/RoRR_Modding_T
 <br>
 
 ## Changelog
+
+### v1.2.12
+* Fixed Cognition artifact incorrectly spawning with custom actors.
+* Object : Added `allow_cognant`.
+* Message
+    * Added `read`/`write` for `double`.
+    * Removed `read`/`write` for `uhalf`.
+* Buff : Buff array extension now uses `init_actor_default` and runs only once per actor.
+* Skill
+    * Added `onStep` callback, which uses the vanilla callback system.
+    * Removed previously existing `onPreStep` and `onPostStep`.
 
 ### v1.2.11
 * Alarm : Fixed `create` args being `nil` for args past the first one.
