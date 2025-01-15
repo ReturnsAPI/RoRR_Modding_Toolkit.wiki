@@ -102,8 +102,7 @@ Returns the skill object with the specified namespace and identifier, or nil if 
 ```lua
 skill:onCanActivate(func) -> nil
 skill:onActivate(func) -> nil
-skill:onPreStep(func) -> nil
-skill:onPostStep(func) -> nil
+skill:onStep(func) -> nil
 skill:onEquipped(func) -> nil
 skill:onUnequipped(func) -> nil
 ```
