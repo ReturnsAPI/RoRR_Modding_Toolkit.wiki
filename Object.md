@@ -15,6 +15,7 @@
   * [`object:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#set_sprite)
   * [`object:get_depth`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#get_depth)
   * [`object:set_depth`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#set_depth)
+  * [`object:allow_cognant`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#allow_cognant)
 
 * [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#callbacks)
 
@@ -216,6 +217,20 @@ Does not retroactively apply to already created instances.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `depth`       | number   | The depth to set. |
+
+<br><br>
+
+<a name="allow_cognant"></a>
+```lua
+object:allow_cognant(bool) -> nil
+```
+
+Set whether or not a clone of the actor is to be spawned on death if artifact of Cognition is active.
+
+**Parameters:**  
+| **Parameter** | **Type** | **Description** |
+| ------------- | -------- | --------------- |
+| `bool`        | bool     | `true` - A clone may spawn. <br>`false` - A clone may not spawn. |
 
 <br><br>
 
