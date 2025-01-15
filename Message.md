@@ -44,10 +44,10 @@ message:write_instance(value) -> nil
 message:write_short(value)    -> nil
 message:write_ushort(value)   -> nil
 message:write_half(value)     -> nil
-message:write_uhalf(value)    -> nil
 message:write_int(value)      -> nil
 message:write_uint(value)     -> nil
 message:write_float(value)    -> nil
+message:write_double()        -> nil
 ```
 
 Writes a value to the message buffer.
@@ -67,10 +67,10 @@ message:read_instance() -> Instance object
 message:read_short()    -> number
 message:read_ushort()   -> number
 message:read_half()     -> number
-message:read_uhalf()    -> number
 message:read_int()      -> number
 message:read_uint()     -> number
 message:read_float()    -> number
+message:read_double()   -> number
 ```
 
 Reads a value from the message buffer.  
