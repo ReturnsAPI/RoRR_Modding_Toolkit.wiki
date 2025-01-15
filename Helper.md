@@ -62,7 +62,8 @@ Logs a struct to the console.
 Helper.is_true(value) -> bool
 ```
 
-Returns `true` if `value` is a true lua value, or `1`
+Returns `true` if `value` is a true lua value, or `1`.  
+NOTE: Just use `gm.bool` instead actually.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -76,7 +77,8 @@ Returns `true` if `value` is a true lua value, or `1`
 Helper.is_false(value) -> bool
 ```
 
-Returns `true` if `value` is a false lua value, or `0`
+Returns `true` if `value` is a false lua value, or `0`.  
+NOTE: Just use `gm.bool` instead actually.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
