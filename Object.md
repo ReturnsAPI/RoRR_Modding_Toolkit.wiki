@@ -151,6 +151,8 @@ Alternatively, you can add callbacks through [`callback methods`](https://github
 | "onDestroy"  | `inst`        | Called before the instance is destroyed. |
 | "onStep"     | `inst`        | Called every frame. |
 | "onDraw"     | `inst`        | Called every frame (for drawing). |
+| "onSerialize" | `inst, msg`  | Called when the instance's variables need to be sent over the network. |
+| "onDeserialize" | `inst, msg`| Called when the instance's variables need to be read from the network. |
 
 <br><br>
 
@@ -245,3 +247,5 @@ Alternative to [`object:add_callback()`](https://github.com/RoRRModdingToolkit/R
 `object:onDestroy(func)`  
 `object:onStep(func)`  
 `object:onDraw(func)`  
+`object:onSerialize(func, msg)`  
+`object:onDeserialize(func, msg)`  
