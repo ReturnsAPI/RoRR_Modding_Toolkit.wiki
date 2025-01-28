@@ -118,7 +118,7 @@ end
 Instance.is(value) -> bool
 ```
 
-Returns `true` if `value` is a `sol.CInstance`, and `false` otherwise.  
+Returns `true` if `value` is a `sol.CInstance` that exists, and `false` otherwise.  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
