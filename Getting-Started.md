@@ -17,8 +17,8 @@ Make sure the author and mod name are correct (case-sensitive) when importing
 ## Modding
 * Use ObjectBrowser to view instances, functions, etc. in the game.
 * Feel free to reference existing mods.
-* [Info on "wrappers"](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/RMT-Objects-(Wrappers))
-* [Specific modding info](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Specific-Modding-Info)
+* [Info on "wrappers"](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/RMT-Objects-(Wrappers))
+* [Specific modding info](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Specific-Modding-Info)
 
 <br>
 
