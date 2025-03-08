@@ -1,5 +1,7 @@
 This page is a work in progress. If you have any questions about using this, please contact @Umigatari on the modding discord for help.
 
+[Survivor modding guide](https://gitlab.com/DixieDev/rorr-survivor-modding-guide) by DixiE
+
 <br>
 
 ## Survivor Creation Process 
