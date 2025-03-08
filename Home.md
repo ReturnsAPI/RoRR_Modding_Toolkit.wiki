@@ -18,6 +18,8 @@ local RMT = mods["RoRRModdingToolkit-RoRR_Modding_Toolkit"].setup()
 Download and import both [GlobalExtensions and ObjectBrowser](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/tree/main/_ObjectBrowser) (by [AndreLouisIssa](https://github.com/AndreLouisIssa)) if you want to see variables, vanilla functions, etc.  
 Visit the [Getting Started](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Getting-Started) page for a basic rundown.  
 
+**Notice:** RoRR Modding Toolkit will be superceded by ReturnsAPI at some point in the future, which will be mostly similar in syntax but with some differences.
+
 <br>
 
 ## Changelog
