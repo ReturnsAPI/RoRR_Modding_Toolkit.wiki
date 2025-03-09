@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.14` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.15` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -23,6 +23,9 @@ Visit the [Getting Started](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/w
 <br>
 
 ## Changelog
+
+### v1.2.15
+* Fixed incorrect health regen values in survivor logs.
 
 ### v1.2.14
 * Updated repo links.
