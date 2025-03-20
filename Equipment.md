@@ -150,7 +150,7 @@ Alternatively, you can add callbacks through the `:` syntax (e.g., `equipment:on
 ------------ | ---------------------------------- | --------------- |
 `onPickup` | `actor` | Called when the equipment is picked up.
 `onDrop` | `actor, new_equipment` | Called when the equipment is swapped out. <br>`new_equipment` is an Equipment object. |
-`onUse` | `actor` | Called when this actor uses the equipment.
+`onUse` | `actor, embryo` | Called when this actor uses the equipment. <br>`embryo` is `true` when Beating Embryo procs. |
 `onPreStep` | `actor` | Called every frame.
 `onPostStep` | `actor` | Called every frame.
 `onPreDraw` | `actor` | Called every frame (for drawing).
