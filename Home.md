@@ -1,6 +1,6 @@
 Documentation for RoRR Modding Toolkit.  
 
-Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.17` as a dependency in `manifest.json`.
+Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.18` as a dependency in `manifest.json`.
 
 To auto-add RMT class references directly to your workspace, place the following line in your code:  
 ```lua
@@ -23,6 +23,17 @@ Visit the [Getting Started](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/w
 <br>
 
 ## Changelog
+
+### v1.2.18
+* Instance : Fixed a crash with `exists` where the CInstance was bad for some reason.
+
+### v1.2.17
+* Buff : Internal optimization for a few common callbacks.
+* Item : Internal optimization for a few common callbacks.
+
+### v1.2.16
+* Interactable_Object : Fixed error when `clear_callbacks` runs with no `onCheckCost` callbacks registered
+* Equipment : `onUse` now provides `embryo` boolean
 
 ### v1.2.15
 * Fixed incorrect health regen values in survivor logs.
