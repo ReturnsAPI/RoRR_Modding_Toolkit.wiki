@@ -153,12 +153,13 @@ and a boolean that is `true` if the table is not empty.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `filter`      | string or number | Namespace (e.g., `ror`) or [`Item.TIER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER) |
+| `filter`      | string or number or bool | Namespace (e.g., `ror`) or [`Item.TIER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER) or true or false for the `is_hidden` property, etc|
+| `property`    | string   | An item property [`Item.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#ARRAY) |
 
 **Example(s):**
 ```lua
-local common = Item.find_all(Item.TIER.common)    -- Returns a table of Item objects of all common (white) items
-local ror = Item.find_all("ror")                  -- Returns a table of Item objects of all vanilla items
+local common = Item.find_all(Item.TIER.common, "tier")    -- Returns a table of Item objects of all common (white) items
+local ror = Item.find_all("ror", "namespace")                  -- Returns a table of Item objects of all vanilla items
 ```
 
 <br><br>
