@@ -158,8 +158,9 @@ and a boolean that is `true` if the table is not empty.
 
 **Example(s):**
 ```lua
-local common = Item.find_all(Item.TIER.common, "tier")    -- Returns a table of Item objects of all common (white) items
-local ror = Item.find_all("ror", "namespace")                  -- Returns a table of Item objects of all vanilla items
+local common = Item.find_all(Item.TIER.common, "tier")   -- Returns a table of Item objects of all common (white) items
+local ror = Item.find_all("ror", "namespace")            -- Returns a table of Item objects of all vanilla items
+local hidden = Item.find_all(true, "is_hidden")          -- Returns a table of Item objects of all hidden items
 ```
 
 <br><br>
