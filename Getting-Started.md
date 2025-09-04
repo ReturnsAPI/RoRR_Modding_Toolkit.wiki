@@ -3,11 +3,11 @@ This is just general information, and _not_ for anything specific (e.g., "How to
 ## Setup
 1. Install **r2modman** if you haven't already ([Thunderstore](https://thunderstore.io/c/risk-of-rain-returns/p/ebkr/r2modman/), [GitHub](https://github.com/ebkr/r2modmanPlus/releases)).  
 
-2. Download the mod template [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/blob/main/MyName-MyMod.zip).  
+2. Download the mod template [here](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/blob/main/MyName-MyMod.zip).  
 You can import it through r2modman Settings:  
 ![r2mm](https://github.com/user-attachments/assets/37a1a251-ecbe-4bc7-ac34-98a0348216eb)
 
-3. Lastly, download and import both **GlobalExtensions** and **ObjectBrowser** from [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/tree/main/_ObjectBrowser).  
+3. Lastly, download and import both **GlobalExtensions** and **ObjectBrowser** from [here](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/tree/main/_ObjectBrowser).  
 These will be useful for viewing the game's internals.  
 Make sure the author and mod name are correct (case-sensitive) when importing  
 (e.g., `ReturnOfModding` and `GlobalExtensions`/`ObjectBrowser`).  

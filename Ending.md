@@ -1,12 +1,12 @@
 This class is still being figured out, and is just a property wrapper for now.  
 
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Ending#enums)
-  * [`Ending.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Ending#ARRAY)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Ending#enums)
+  * [`Ending.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Ending#ARRAY)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Ending#static-methods)
-  * [`Ending.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Ending#new)
-  * [`Ending.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Ending#find)
-  * [`Ending.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Ending#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Ending#static-methods)
+  * [`Ending.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Ending#new)
+  * [`Ending.find`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Ending#find)
+  * [`Ending.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Ending#wrap)
 
 <br><br>
 

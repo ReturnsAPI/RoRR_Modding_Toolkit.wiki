@@ -1,23 +1,23 @@
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#enums)
-  * [`Object.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#ARRAY)
-  * [`Object.PARENT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#PARENT)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#enums)
+  * [`Object.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#ARRAY)
+  * [`Object.PARENT`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#PARENT)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#static-methods)
-  * [`Object.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#new)
-  * [`Object.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#find)
-  * [`Object.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#static-methods)
+  * [`Object.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#new)
+  * [`Object.find`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#find)
+  * [`Object.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#instance-methods)
-  * [`object:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#create)
-  * [`object:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#add_callback)
-  * [`object:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#clear_callbacks)
-  * [`object:get_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#get_sprite)
-  * [`object:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#set_sprite)
-  * [`object:get_depth`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#get_depth)
-  * [`object:set_depth`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#set_depth)
-  * [`object:allow_cognant`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#allow_cognant)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#instance-methods)
+  * [`object:create`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#create)
+  * [`object:add_callback`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#add_callback)
+  * [`object:clear_callbacks`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#clear_callbacks)
+  * [`object:get_sprite`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#get_sprite)
+  * [`object:set_sprite`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#set_sprite)
+  * [`object:get_depth`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#get_depth)
+  * [`object:set_depth`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#set_depth)
+  * [`object:allow_cognant`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#allow_cognant)
 
-* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#callbacks)
+* [**Callbacks**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#callbacks)
 
 <br><br>
 
@@ -78,7 +78,7 @@ Returns the new Object object, or the existing one if it already exists.
 | ------------- | -------- | --------------- |
 | `namespace`   | string   | The namespace for the custom object. |
 | `identifier`  | string   | The identifier for the custom object. |
-| `[parent]`    | number   | The [`Object.PARENT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#PARENT) of the custom object. |
+| `[parent]`    | number   | The [`Object.PARENT`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#PARENT) of the custom object. |
 
 <br><br>
 
@@ -136,7 +136,7 @@ object:add_callback(callback, func) -> nil
 ```
 
 Registers a callback for the **custom** object.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#callbacks).
+Alternatively, you can add callbacks through [`callback methods`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#callbacks).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -190,7 +190,7 @@ Sets the sprite of the object.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `sprite`      | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Resources).
+| `sprite`      | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Resources).
 
 <br><br>
 
@@ -240,7 +240,7 @@ Set whether or not a clone of the actor is to be spawned on death if artifact of
 
 ## Callbacks
 
-Alternative to [`object:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#add_callback).  
+Alternative to [`object:add_callback()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#add_callback).  
 (`func` parameters can be found there)    
 
 `object:onCreate(func)`  

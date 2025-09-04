@@ -1,13 +1,13 @@
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Message#static-methods)
-  * [`Message.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Message#get_type)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Message#static-methods)
+  * [`Message.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Message#get_type)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Message#instance-methods)
-  * [`message:write`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Message#write)
-  * [`message:read`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Message#read)
-  * [`message:send_to_all`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Message#send_to_all)
-  * [`message:send_direct`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Message#send_direct)
-  * [`message:send_exclude`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Message#send_exclude)
-  * [`message:send_to_host`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Message#send_to_host)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Message#instance-methods)
+  * [`message:write`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Message#write)
+  * [`message:read`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Message#read)
+  * [`message:send_to_all`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Message#send_to_all)
+  * [`message:send_direct`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Message#send_direct)
+  * [`message:send_exclude`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Message#send_exclude)
+  * [`message:send_to_host`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Message#send_to_host)
 
 <br><br>
 

@@ -1,25 +1,25 @@
 **[!] This class will be changed or deprecated at some point in the future.**
 
-Interactable RMT objects are children of [`Object`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#instance-methods) objects, and can use their instance methods,  
-as well as getting and setting [`Object.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#ARRAY) values.
+Interactable RMT objects are children of [`Object`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#instance-methods) objects, and can use their instance methods,  
+as well as getting and setting [`Object.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#ARRAY) values.
 
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#enums)
-  * [`Interactable.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#ARRAY)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#enums)
+  * [`Interactable.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#ARRAY)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#static-methods)
-  * [`Interactable.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#new)
-  * [`Interactable.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#static-methods)
+  * [`Interactable.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#new)
+  * [`Interactable.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#instance-methods)
-  * [`interactable:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#add_callback)
-  * [`interactable:get_card`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#get_card)
-  * [`interactable:add_to_stage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#add_to_stage)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#instance-methods)
+  * [`interactable:add_callback`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#add_callback)
+  * [`interactable:get_card`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#get_card)
+  * [`interactable:add_to_stage`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#add_to_stage)
 
-* [**Instance Methods (Interactable Instance)**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#instance-methods-interactable-instance)
-  * [`interactable:get_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#get_state)
-  * [`interactable:set_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#set_state)
+* [**Instance Methods (Interactable Instance)**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#instance-methods-interactable-instance)
+  * [`interactable:get_state`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#get_state)
+  * [`interactable:set_state`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#set_state)
 
-* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#callbacks)
+* [**Callbacks**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#callbacks)
 
 <br><br>
 
@@ -87,8 +87,8 @@ interactable:add_callback(callback, func, [state]) -> nil
 ```
 
 Registers a callback for the interactable.  
-Alternatively, you can add callbacks through [`callback methods`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#callbacks).  
-You can also register [Object callbacks](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#add_callback).
+Alternatively, you can add callbacks through [`callback methods`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#callbacks).  
+You can also register [Object callbacks](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#add_callback).
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -98,7 +98,7 @@ You can also register [Object callbacks](https://github.com/RoRRModdingToolkit/R
 | `[state]`     | number   | The state to register. <br>Used by `onStateStep` and `onStateDraw`. |
 
 **Callbacks:**  
-You can view `damager` variables [here](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/damager).
+You can view `damager` variables [here](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/damager).
 | **Callback** |            **Arguments**           | **Description** |
 | ------------ | ---------------------------------- | --------------- |
 | "onActivate" | `interactable, actor`              | Called when an actor activates the interactable. |
@@ -139,7 +139,7 @@ Adds the interactable's card to a stage's card pool.
 
 ## Instance Methods (Interactable Instance)
 
-These are for spawned versions of interactables, which are children of [`Instance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance#instance-methods) and can use their instance methods.  
+These are for spawned versions of interactables, which are children of [`Instance`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Instance#instance-methods) and can use their instance methods.  
 
 The "state" referred to below is called `.active` in the GameMaker instance's variables.
 
@@ -177,7 +177,7 @@ The interactable can only be activated if state is `0`.
 
 ## Callbacks
 
-Alternative to [`interactable:add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable#add_callback).  
+Alternative to [`interactable:add_callback()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable#add_callback).  
 (`func` parameters can be found there)  
 
 `interactable:onActivate(func)`  

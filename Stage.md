@@ -1,27 +1,27 @@
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#enums)
-  * [`Stage.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#ARRAY)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#enums)
+  * [`Stage.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#ARRAY)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#static-methods)
-  * [`Stage.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#new)
-  * [`Stage.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#find)
-  * [`Stage.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#static-methods)
+  * [`Stage.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#new)
+  * [`Stage.find`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#find)
+  * [`Stage.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#instance-methods)
-  * [`stage:set_index`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_index)
-  * [`stage:add_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_room)
-  * [`stage:get_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#get_room)
-  * [`stage:add_interactable`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_interactable)
-  * [`stage:add_interactable_loop`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_interactable_loop)
-  * [`stage:clear_interactables`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#clear_interactables)
-  * [`stage:add_monster`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_monster)
-  * [`stage:add_monster_loop`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_monster_loop)
-  * [`stage:clear_monsters`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#clear_monsters)
-  * [`stage:set_log_icon`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_icon)
-  * [`stage:set_log_view_start`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_view_start)
-  * [`stage:set_log_hidden`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_log_hidden)
-  * [`stage:set_title_screen_properties`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#set_title_screen_properties)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#instance-methods)
+  * [`stage:set_index`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#set_index)
+  * [`stage:add_room`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#add_room)
+  * [`stage:get_room`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#get_room)
+  * [`stage:add_interactable`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#add_interactable)
+  * [`stage:add_interactable_loop`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#add_interactable_loop)
+  * [`stage:clear_interactables`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#clear_interactables)
+  * [`stage:add_monster`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#add_monster)
+  * [`stage:add_monster_loop`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#add_monster_loop)
+  * [`stage:clear_monsters`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#clear_monsters)
+  * [`stage:set_log_icon`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#set_log_icon)
+  * [`stage:set_log_view_start`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#set_log_view_start)
+  * [`stage:set_log_hidden`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#set_log_hidden)
+  * [`stage:set_title_screen_properties`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#set_title_screen_properties)
 
-* [**Example**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#example)
+* [**Example**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#example)
 
 <br><br>
 
@@ -68,7 +68,7 @@ Creates a new stage with the given namespace and identifier if it does not alrea
 Returns the new Stage object, or the existing one if it already exists.  
 
 A stage contains a collection of rooms (i.e., variants).  
-By default, new stages have no rooms in them, which must be added with [`add_room`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Stage#add_room).  
+By default, new stages have no rooms in them, which must be added with [`add_room`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Stage#add_room).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |

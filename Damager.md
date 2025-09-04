@@ -1,28 +1,28 @@
 This is referred to as `attack_info` by the game.  
 **[!]** Will be restructured at some point in time.  
 
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#enums)
-  * [`Damager.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND)
-  * [`Damager.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_DIR)
-  * [`Damager.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#TRACER)
-  * [`Damager.ATTACK_FLAG`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#ATTACK_FLAG)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#enums)
+  * [`Damager.KNOCKBACK_KIND`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND)
+  * [`Damager.KNOCKBACK_DIR`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_DIR)
+  * [`Damager.TRACER`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#TRACER)
+  * [`Damager.ATTACK_FLAG`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#ATTACK_FLAG)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#static-methods)
-  * [`Damager.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#static-methods)
+  * [`Damager.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#instance-methods)
-  * [`damager:use_raw_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#use_raw_damage)
-  * [`damager:add_offset`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#add_offset)
-  * [`damager:set_color`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_color)
-  * [`damager:set_critical`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_critical)
-  * [`damager:set_proc`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_proc)
-  * [`damager:allow_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#allow_stun)
-  * [`damager:get_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#get_stun)
-  * [`damager:set_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_stun)
-  * [`damager:get_attack_flag`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#get_attack_flag)
-  * [`damager:set_attack_flags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#set_attack_flags)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#instance-methods)
+  * [`damager:use_raw_damage`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#use_raw_damage)
+  * [`damager:add_offset`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#add_offset)
+  * [`damager:set_color`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#set_color)
+  * [`damager:set_critical`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#set_critical)
+  * [`damager:set_proc`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#set_proc)
+  * [`damager:allow_stun`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#allow_stun)
+  * [`damager:get_stun`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#get_stun)
+  * [`damager:set_stun`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#set_stun)
+  * [`damager:get_attack_flag`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#get_attack_flag)
+  * [`damager:set_attack_flags`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#set_attack_flags)
 
-* [**Variables**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#variables)
+* [**Variables**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#variables)
 
 <br><br>
 
@@ -256,8 +256,8 @@ This also calls `damager:allow_stun` automatically.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `seconds`     | number   | The duration to set (in seconds). |
-| `[knockback_dir]` | number | The [`Damager.KNOCKBACK_DIR`ection](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_DIR) of the stun. |
-| `[knockback_kind]` | number | The [`Damager.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND) for the stun. |
+| `[knockback_dir]` | number | The [`Damager.KNOCKBACK_DIR`ection](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_DIR) of the stun. |
+| `[knockback_kind]` | number | The [`Damager.KNOCKBACK_KIND`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#KNOCKBACK_KIND) for the stun. |
 
 <br><br>
 
@@ -271,7 +271,7 @@ Returns `true` if the attack flag is active, and `false` otherwise.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `flag`        | number   | The [flag](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#ATTACK_FLAG) to check. |
+| `flag`        | number   | The [flag](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#ATTACK_FLAG) to check. |
 
 <br><br>
 
@@ -285,7 +285,7 @@ Sets attack flags for the damager.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `flags`       | table    | A table of [flags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Damager#ATTACK_FLAG) to modify. |
+| `flags`       | table    | A table of [flags](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Damager#ATTACK_FLAG) to modify. |
 | `state`       | bool     | `true` - Enable flags <br>`false` - Disable flags |
 
 <br><br>

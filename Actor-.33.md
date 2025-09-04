@@ -1,39 +1,39 @@
-Actor objects are children of [`Instance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#instance-methods) objects, and can use their instance methods.
+Actor objects are children of [`Instance`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Instance-.33#instance-methods) objects, and can use their instance methods.
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#static-methods)
-  * [`Actor.add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#add_callback)
-  * [`Actor.remove_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#remove_callback)
-  * [`Actor.callback_exists`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#callback_exists)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#static-methods)
+  * [`Actor.add_callback`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#add_callback)
+  * [`Actor.remove_callback`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#remove_callback)
+  * [`Actor.callback_exists`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#callback_exists)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#instance-methods)
-  * [`actor:is_grounded`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#is_grounded)
-  * [`actor:fire_bullet`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#fire_bullet)
-  * [`actor:fire_explosion`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#fire_explosion)
-  * [`actor:fire_explosion_local`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#fire_explosion_local)
-  * [`actor:fire_direct`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#fire_direct)
-  * [`actor:kill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#kill)
-  * [`actor:heal`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#heal)
-  * [`actor:add_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#add_barrier)
-  * [`actor:set_barrier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#set_barrier)
-  * [`actor:is_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#is_immune)
-  * [`actor:set_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#set_immune)
-  * [`actor:remove_immune`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#remove_immune)
-  * [`actor:apply_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#apply_stun)
-  * [`actor:apply_dot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#apply_dot)
-  * [`actor:item_give`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#item_give)
-  * [`actor:item_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#item_remove)
-  * [`actor:item_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#item_stack_count)
-  * [`actor:buff_apply`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#buff_apply)
-  * [`actor:buff_remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#buff_remove)
-  * [`actor:buff_stack_count`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#buff_stack_count)
-  * [`actor:get_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#get_skill)
-  * [`actor:get_default_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#get_default_skill)
-  * [`actor:get_active_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#get_active_skill)
-  * [`actor:set_default_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#set_default_skill)
-  * [`actor:add_skill_override`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#add_skill_override)
-  * [`actor:remove_skill_override`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#remove_skill_override)
-  * [`actor:refresh_skill`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#refresh_skill)
-  * [`actor:enter_state`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#enter_state)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#instance-methods)
+  * [`actor:is_grounded`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#is_grounded)
+  * [`actor:fire_bullet`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#fire_bullet)
+  * [`actor:fire_explosion`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#fire_explosion)
+  * [`actor:fire_explosion_local`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#fire_explosion_local)
+  * [`actor:fire_direct`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#fire_direct)
+  * [`actor:kill`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#kill)
+  * [`actor:heal`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#heal)
+  * [`actor:add_barrier`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#add_barrier)
+  * [`actor:set_barrier`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#set_barrier)
+  * [`actor:is_immune`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#is_immune)
+  * [`actor:set_immune`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#set_immune)
+  * [`actor:remove_immune`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#remove_immune)
+  * [`actor:apply_stun`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#apply_stun)
+  * [`actor:apply_dot`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#apply_dot)
+  * [`actor:item_give`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#item_give)
+  * [`actor:item_remove`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#item_remove)
+  * [`actor:item_stack_count`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#item_stack_count)
+  * [`actor:buff_apply`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#buff_apply)
+  * [`actor:buff_remove`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#buff_remove)
+  * [`actor:buff_stack_count`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#buff_stack_count)
+  * [`actor:get_skill`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#get_skill)
+  * [`actor:get_default_skill`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#get_default_skill)
+  * [`actor:get_active_skill`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#get_active_skill)
+  * [`actor:set_default_skill`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#set_default_skill)
+  * [`actor:add_skill_override`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#add_skill_override)
+  * [`actor:remove_skill_override`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#remove_skill_override)
+  * [`actor:refresh_skill`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#refresh_skill)
+  * [`actor:enter_state`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#enter_state)
 
 <br><br>
 
@@ -46,7 +46,7 @@ Actor objects are children of [`Instance`](https://github.com/RoRRModdingToolkit
 Actor.add_callback(callback, id, func, [skill]) -> nil
 ```
 
-**[!] If you only need to target a specific instance, add an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#add_callback) instead.**  
+**[!] If you only need to target a specific instance, add an [Instance callback](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Instance-.33#add_callback) instead.**  
 **These callbacks will loop over every actor.**  
 
 **[!!] `onPreStep`, `onPostStep`, `onPreDraw`, and `onPostDraw` can be very laggy.**  
@@ -159,7 +159,7 @@ Creates and returns a bullet attack instance.
 | `damage`      | number | The damage value of the bullet. <br>This is a scaling value of the `actor`'s base damage. <br>`1.0` is 100% damage. |
 | `[pierce_multiplier]` | number | Remaining damage is multiplied by this value per pierce. <br>Leave as `nil` for no piercing. |
 | `[hit_sprite]` | sprite | The sprite to use at the collision point of the attack. <br>`nil` by default (no sprite). |
-| `[tracer]`    | number | The [`Attack_Info.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#TRACER) to use. <br>`Attack_Info.TRACER.none` by default. |
+| `[tracer]`    | number | The [`Attack_Info.TRACER`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#TRACER) to use. <br>`Attack_Info.TRACER.none` by default. |
 | `[can_proc]`  | bool   | If `false`, the attack will not proc. <br>`true` by default. |
 
 <br><br>
@@ -334,8 +334,8 @@ Inflicts stun ("knockback") on the actor.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `kind`        | number   | The [`kind`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_KIND) of stun to apply. |
-| `direction` | number | The [`knockback direction`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_DIR) of the stun. |
+| `kind`        | number   | The [`kind`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_KIND) of stun to apply. |
+| `direction` | number | The [`knockback direction`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_DIR) of the stun. |
 | `duration` | number | The duration of the stun (in seconds). |
 
 <br><br>
@@ -371,7 +371,7 @@ Gives stacks of the specified item to the actor.
 | ------------- | -------- | --------------- |
 | `item`        | number or Item object | The item to give. |
 | `[count]`     | number   | The amount of stacks to give. <br>`1` by default. |
-| `[kind]`      | number   | The [kind](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#STACK_KIND) of item to give. <br>`Item.STACK_KIND.normal` by default. |
+| `[kind]`      | number   | The [kind](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item-.33#STACK_KIND) of item to give. <br>`Item.STACK_KIND.normal` by default. |
 
 <br><br>
 
@@ -387,7 +387,7 @@ Removes stacks of the specified item from the actor.
 | ------------- | -------- | --------------- |
 | `item`        | number or Item object | The item to remove. |
 | `[count]`     | number   | The amount of stacks to remove. <br>`1` by default. |
-| `[kind]`      | number   | The [kind](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#STACK_KIND) of item to remove. <br>`Item.STACK_KIND.normal` by default. |
+| `[kind]`      | number   | The [kind](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item-.33#STACK_KIND) of item to remove. <br>`Item.STACK_KIND.normal` by default. |
 
 <br><br>
 
@@ -402,7 +402,7 @@ Returns the number of stacks of the specified item the actor has.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `item`        | number or Item object | The item to check. |
-| `[kind]`      | number   | The [kind](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item-.33#STACK_KIND) of item to check. <br>`Item.STACK_KIND.any` by default. |
+| `[kind]`      | number   | The [kind](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item-.33#STACK_KIND) of item to check. <br>`Item.STACK_KIND.any` by default. |
 
 <br><br>
 
@@ -461,7 +461,7 @@ Returns the Skill object of the currently active skill in the specified slot.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to check. |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to check. |
 
 <br><br>
 
@@ -475,7 +475,7 @@ Returns the struct of the default skill in the specified slot.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to check. |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to check. |
 
 **Struct fields:**
 |       **Field**       | **Type** | **Description** |
@@ -490,7 +490,7 @@ Returns the struct of the default skill in the specified slot.
 | max_stock             | number   | The maximum stock.
 | name                  | string   | The translation string for the name (e.g., `skill.banditX.name`).
 | skill_id              | number   | The ID of the skill.
-| slot_index            | number   | The current [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) of the skill.
+| slot_index            | number   | The current [`Skill.SLOT`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Skill#SLOT) of the skill.
 | sprite                | sprite   | The sprite to use for the skill icon.
 | stock                 | number   | The current stock.
 | subimage              | number   | The image_index of the sprite to use.
@@ -508,7 +508,7 @@ Returns the struct of the active skill in the specified slot.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to check. |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to check. |
 
 <br><br>
 
@@ -522,7 +522,7 @@ Sets the default skill for the specified slot.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to set. |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to set. |
 | `skill`       | number or Skill object | The skill to set. |
 
 <br><br>
@@ -539,7 +539,7 @@ Otherwise only replaces if it has the highest priority.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to add to. |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to add to. |
 | `skill`       | number or Skill object | The skill to add as an override. |
 | `[priority]`  | number   | Higher values take priority over other overrides. <br>`0` by default. |
 
@@ -555,7 +555,7 @@ Removes a skill override.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to remove from. |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to remove from. |
 | `skill`       | number or Skill object | The skill to remove from being an override. |
 | `[priority]`  | number   | This doesn't seem to be required, but it is an optional argument anyway. |
 
@@ -572,7 +572,7 @@ If the skill has multiple stocks, it will replenish one.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `slot`        | number   | The [`Skill.SLOT`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to refresh. |
+| `slot`        | number   | The [`Skill.SLOT`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Skill#SLOT) to refresh. |
 
 <br><br>
 
@@ -586,4 +586,4 @@ Sets a new state for the actor.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `state`       | number or State object | The [state](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/State) to enter. |
+| `state`       | number or State object | The [state](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/State) to enter. |

@@ -1,14 +1,14 @@
-Interactable_Object objects are children of [`Object`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#instance-methods) objects, and can use their instance methods,  
-as well as getting and setting [`Object.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Object#ARRAY) values.
+Interactable_Object objects are children of [`Object`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#instance-methods) objects, and can use their instance methods,  
+as well as getting and setting [`Object.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Object#ARRAY) values.
 
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Object#enums)
-  * [`Interactable_Object.COST_TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Object#COST_TYPE)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable_Object#enums)
+  * [`Interactable_Object.COST_TYPE`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable_Object#COST_TYPE)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Object#instance-methods)
-  * [`interactable_object:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Object#clear_callbacks)
-  * [`interactable_object:onCheckCost`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Object#onCheckCost)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable_Object#instance-methods)
+  * [`interactable_object:clear_callbacks`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable_Object#clear_callbacks)
+  * [`interactable_object:onCheckCost`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable_Object#onCheckCost)
 
-* [**Example**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Object#example)
+* [**Example**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable_Object#example)
 
 <br><br>
 

@@ -1,14 +1,14 @@
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#enums)
-  * [`Buff.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#ARRAY)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Buff#enums)
+  * [`Buff.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Buff#ARRAY)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#static-methods)
-  * [`Buff.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#new)
-  * [`Buff.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#find)
-  * [`Buff.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Buff#static-methods)
+  * [`Buff.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Buff#new)
+  * [`Buff.find`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Buff#find)
+  * [`Buff.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Buff#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#instance-methods)
-  * [`buff:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#add_callback)
-  * [`buff:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Buff#clear_callbacks)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Buff#instance-methods)
+  * [`buff:add_callback`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Buff#add_callback)
+  * [`buff:clear_callbacks`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Buff#clear_callbacks)
 
 <br><br>
 

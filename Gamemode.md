@@ -1,13 +1,13 @@
 This class is still being figured out, and is just a property wrapper for now.  
 ** Removed from sidebar for now.
 
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Gamemode#enums)
-  * [`Gamemode.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Gamemode#ARRAY)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Gamemode#enums)
+  * [`Gamemode.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Gamemode#ARRAY)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Gamemode#static-methods)
-  * [`Gamemode.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Gamemode#new)
-  * [`Gamemode.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Gamemode#find)
-  * [`Gamemode.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Gamemode#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Gamemode#static-methods)
+  * [`Gamemode.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Gamemode#new)
+  * [`Gamemode.find`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Gamemode#find)
+  * [`Gamemode.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Gamemode#wrap)
 
 <br><br>
 

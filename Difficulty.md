@@ -1,20 +1,20 @@
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#enums)
-  * [`Difficulty.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#ARRAY)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#enums)
+  * [`Difficulty.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#ARRAY)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#static-methods)
-  * [`Difficulty.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#new)
-  * [`Difficulty.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#find)
-  * [`Difficulty.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#static-methods)
+  * [`Difficulty.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#new)
+  * [`Difficulty.find`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#find)
+  * [`Difficulty.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#instance-methods)
-  * [`difficulty:is_active`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#is_active)
-  * [`difficulty:set_text`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_text)
-  * [`difficulty:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_sprite)
-  * [`difficulty:set_primary_color`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_primary_color)
-  * [`difficulty:set_sound`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_sound)
-  * [`difficulty:set_scaling`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_scaling)
-  * [`difficulty:set_monsoon_or_higher`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_monsoon_or_higher)
-  * [`difficulty:set_allow_blight_spawns`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Difficulty#set_allow_blight_spawns)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#instance-methods)
+  * [`difficulty:is_active`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#is_active)
+  * [`difficulty:set_text`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#set_text)
+  * [`difficulty:set_sprite`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#set_sprite)
+  * [`difficulty:set_primary_color`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#set_primary_color)
+  * [`difficulty:set_sound`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#set_sound)
+  * [`difficulty:set_scaling`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#set_scaling)
+  * [`difficulty:set_monsoon_or_higher`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#set_monsoon_or_higher)
+  * [`difficulty:set_allow_blight_spawns`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Difficulty#set_allow_blight_spawns)
 
 <br><br>
 
@@ -114,7 +114,7 @@ difficulty:set_text(name, description) -> nil
 ```
 
 Directly sets the name and description for the difficulty.  
-(However, it is recommended to use [language](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Language) files for localization swapping).  
+(However, it is recommended to use [language](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Language) files for localization swapping).  
 
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
@@ -151,7 +151,7 @@ Sets the difficulty color.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `R`           | number   | The red hex value. <br>You can alternatively supply a color directly (from [Color](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color) or otherwise). |
+| `R`           | number   | The red hex value. <br>You can alternatively supply a color directly (from [Color](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Color) or otherwise). |
 | `[G]`         | number   | The green hex value. |
 | `[B]`         | number   | The blue hex value. |
 

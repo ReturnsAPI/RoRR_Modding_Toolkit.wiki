@@ -1,22 +1,22 @@
 This object type allows for easier manipulation of GameMaker arrays.
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#static-methods)
-  * [`Array.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#new)
-  * [`Array.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#static-methods)
+  * [`Array.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#new)
+  * [`Array.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#instance-methods)
-  * [`array:get`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#get)
-  * [`array:set`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#set)
-  * [`array:size`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#size)
-  * [`array:resize`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#resize)
-  * [`array:push`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#push)
-  * [`array:pop`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#pop)
-  * [`array:insert`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#insert)
-  * [`array:delete`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#delete)
-  * [`array:clear`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#clear)
-  * [`array:contains`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#contains)
-  * [`array:find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#find)
-  * [`array:sort`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Array#sort)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#instance-methods)
+  * [`array:get`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#get)
+  * [`array:set`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#set)
+  * [`array:size`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#size)
+  * [`array:resize`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#resize)
+  * [`array:push`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#push)
+  * [`array:pop`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#pop)
+  * [`array:insert`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#insert)
+  * [`array:delete`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#delete)
+  * [`array:clear`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#clear)
+  * [`array:contains`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#contains)
+  * [`array:find`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#find)
+  * [`array:sort`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Array#sort)
 
 <br><br>
 

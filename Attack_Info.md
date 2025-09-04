@@ -1,26 +1,26 @@
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#enums)
-  * [`Attack_Info.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_KIND)
-  * [`Attack_Info.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_DIR)
-  * [`Attack_Info.TRACER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#TRACER)
-  * [`Attack_Info.ATTACK_FLAG`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#ATTACK_FLAG)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#enums)
+  * [`Attack_Info.KNOCKBACK_KIND`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_KIND)
+  * [`Attack_Info.KNOCKBACK_DIR`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_DIR)
+  * [`Attack_Info.TRACER`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#TRACER)
+  * [`Attack_Info.ATTACK_FLAG`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#ATTACK_FLAG)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#static-methods)
-  * [`Attack_Info.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#static-methods)
+  * [`Attack_Info.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#instance-methods)
-  * [`attack_info:use_raw_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#use_raw_damage)
-  * [`attack_info:add_climb`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#add_climb)
-  * [`attack_info:set_color`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_color)
-  * [`attack_info:get_damage_nocrit`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#get_damage_nocrit)
-  * [`attack_info:set_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_damage)
-  * [`attack_info:set_critical`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_critical)
-  * [`attack_info:allow_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#allow_stun)
-  * [`attack_info:get_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#get_stun)
-  * [`attack_info:set_stun`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_stun)
-  * [`attack_info:get_attack_flag`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#get_attack_flag)
-  * [`attack_info:set_attack_flags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#set_attack_flags)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#instance-methods)
+  * [`attack_info:use_raw_damage`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#use_raw_damage)
+  * [`attack_info:add_climb`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#add_climb)
+  * [`attack_info:set_color`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#set_color)
+  * [`attack_info:get_damage_nocrit`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#get_damage_nocrit)
+  * [`attack_info:set_damage`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#set_damage)
+  * [`attack_info:set_critical`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#set_critical)
+  * [`attack_info:allow_stun`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#allow_stun)
+  * [`attack_info:get_stun`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#get_stun)
+  * [`attack_info:set_stun`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#set_stun)
+  * [`attack_info:get_attack_flag`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#get_attack_flag)
+  * [`attack_info:set_attack_flags`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#set_attack_flags)
 
-* [**Variables**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#variables)
+* [**Variables**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#variables)
 
 <br><br>
 
@@ -266,8 +266,8 @@ This also calls `attack_info:allow_stun` automatically.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `seconds`     | number   | The duration to set (in seconds). |
-| `[knockback_dir]` | number | The [`Attack_Info.KNOCKBACK_DIR`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_DIR)ection of the stun. |
-| `[knockback_kind]` | number | The [`Attack_Info.KNOCKBACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_KIND) for the stun. |
+| `[knockback_dir]` | number | The [`Attack_Info.KNOCKBACK_DIR`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_DIR)ection of the stun. |
+| `[knockback_kind]` | number | The [`Attack_Info.KNOCKBACK_KIND`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#KNOCKBACK_KIND) for the stun. |
 
 <br><br>
 
@@ -281,7 +281,7 @@ Returns `true` if the attack flag is active, and `false` otherwise.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `flag`        | number   | The [flag](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#ATTACK_FLAG) to check. |
+| `flag`        | number   | The [flag](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#ATTACK_FLAG) to check. |
 
 <br><br>
 
@@ -295,7 +295,7 @@ Sets `attack_flags` for the attack.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `flags`       | table    | A table of [flags](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#ATTACK_FLAG) to modify. |
+| `flags`       | table    | A table of [flags](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#ATTACK_FLAG) to modify. |
 | `state`       | bool     | `true` - Enable flags <br>`false` - Disable flags |
 
 <br><br>

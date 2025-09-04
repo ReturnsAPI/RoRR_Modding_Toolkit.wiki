@@ -1,13 +1,13 @@
-Hit_Info objects are "children" of [`Attack_Info`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Attack_Info#instance-methods) objects, and can use their instance methods,  
+Hit_Info objects are "children" of [`Attack_Info`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Attack_Info#instance-methods) objects, and can use their instance methods,  
 as well as get/set `attack_info` struct variables.
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Hit_Info#static-methods)
-  * [`Hit_Info.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Hit_Info#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Hit_Info#static-methods)
+  * [`Hit_Info.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Hit_Info#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Hit_Info#instance-methods)
-  * [`hit_info:use_raw_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Hit_Info#use_raw_damage)
-  * [`hit_info:set_damage`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Hit_Info#set_damage)
-  * [`hit_info:set_critical`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Hit_Info#set_critical)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Hit_Info#instance-methods)
+  * [`hit_info:use_raw_damage`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Hit_Info#use_raw_damage)
+  * [`hit_info:set_damage`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Hit_Info#set_damage)
+  * [`hit_info:set_critical`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Hit_Info#set_critical)
 
 <br><br>
 

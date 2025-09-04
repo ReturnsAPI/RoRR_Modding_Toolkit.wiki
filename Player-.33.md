@@ -1,21 +1,21 @@
-Player objects are children of both [`Instance`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#instance-methods) and [`Actor`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Actor-.33#instance-methods) objects, and can use their instance methods.
+Player objects are children of both [`Instance`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Instance-.33#instance-methods) and [`Actor`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Actor-.33#instance-methods) objects, and can use their instance methods.
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#static-methods)
-  * [`Player.get_client()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#get_client)
-  * [`Player.get_host()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#get_host)
-  * [`Player.get_from_name()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#get_from_name)
-  * [`Player.add_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#add_callback)
-  * [`Player.remove_callback()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#remove_callback)
-  * [`Player.callback_exists()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#callback_exists)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#static-methods)
+  * [`Player.get_client()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#get_client)
+  * [`Player.get_host()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#get_host)
+  * [`Player.get_from_name()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#get_from_name)
+  * [`Player.add_callback()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#add_callback)
+  * [`Player.remove_callback()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#remove_callback)
+  * [`Player.callback_exists()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#callback_exists)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#instance-methods)
-  * [`player:get_equipment()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#get_equipment)
-  * [`player:set_equipment()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#set_equipment)
-  * [`player:get_equipment_cooldown()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#get_equipment_cooldown)
-  * [`player:reduce_equipment_cooldown()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#reduce_equipment_cooldown)
-  * [`player:get_equipment_use_direction()`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#get_equipment_use_direction)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#instance-methods)
+  * [`player:get_equipment()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#get_equipment)
+  * [`player:set_equipment()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#set_equipment)
+  * [`player:get_equipment_cooldown()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#get_equipment_cooldown)
+  * [`player:reduce_equipment_cooldown()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#reduce_equipment_cooldown)
+  * [`player:get_equipment_use_direction()`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#get_equipment_use_direction)
 
-* [**Callbacks**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Player-.33#callbacks)
+* [**Callbacks**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Player-.33#callbacks)
 
 <br><br>
 
@@ -67,7 +67,7 @@ Returns the Player object with the given name (for `oP` instances, the variable 
 Player.add_callback(callback, id, func, [skill]) -> nil
 ```
 
-Registers an [Instance callback](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Instance-.33#add_callback) to be added for the local player at the start of each run.  
+Registers an [Instance callback](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Instance-.33#add_callback) to be added for the local player at the start of each run.  
 Alternatively, you can add callbacks through the `:` syntax (e.g., `Player:onPostStep`).
 
 <br><br>
@@ -109,7 +109,7 @@ Returns `true` if a callback with that id exists.
 player:get_equipment() -> Equipment object
 ```
 
-Returns the [Equipment object](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment) of the player's current equipment.
+Returns the [Equipment object](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment) of the player's current equipment.
 
 **Parameters:**  
 None

@@ -1,10 +1,10 @@
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Packet#static-methods)
-  * [`Packet.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Packet#get_type)
-  * [`Packet.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Packet#register)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Packet#static-methods)
+  * [`Packet.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Packet#get_type)
+  * [`Packet.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Packet#register)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Packet#instance-methods)
-  * [`packet:message_begin`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Packet#message_begin)
-  * [`packet:onReceived`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Packet#onReceived)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Packet#instance-methods)
+  * [`packet:message_begin`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Packet#message_begin)
+  * [`packet:onReceived`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Packet#onReceived)
 
 <br><br>
 

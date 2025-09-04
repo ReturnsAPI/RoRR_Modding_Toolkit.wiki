@@ -1,14 +1,14 @@
 This module provides helper color functions
 
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#static-methods)
-  * [`Color.from_rgb`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#FRGB)
-  * [`Color.from_hex`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#FHEX)
-  * [`Color.to_hex`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#TOHEX)
-  * [`Color.to_rgb`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#TORGB)
-  * [`Color.to_hsv`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#TOHSV)
-  * [`Color.hsv_to_rgb`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#HSVRGB)
-  * [`Color.rgb_to_hsv`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Color#RGBHSV)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Color#static-methods)
+  * [`Color.from_rgb`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Color#FRGB)
+  * [`Color.from_hex`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Color#FHEX)
+  * [`Color.to_hex`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Color#TOHEX)
+  * [`Color.to_rgb`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Color#TORGB)
+  * [`Color.to_hsv`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Color#TOHSV)
+  * [`Color.hsv_to_rgb`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Color#HSVRGB)
+  * [`Color.rgb_to_hsv`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Color#RGBHSV)
 
 ## Enums
 

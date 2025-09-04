@@ -1,11 +1,11 @@
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#enums)
-  * [`Net.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#TYPE)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Net#enums)
+  * [`Net.TYPE`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Net#TYPE)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#static-methods)
-  * [`Net.get_type`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#get_type)
-  * [`Net.is_single`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#is_single)
-  * [`Net.is_host`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#is_host)
-  * [`Net.is_client`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#is_client)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Net#static-methods)
+  * [`Net.get_type`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Net#get_type)
+  * [`Net.is_single`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Net#is_single)
+  * [`Net.is_host`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Net#is_host)
+  * [`Net.is_client`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Net#is_client)
 
 <br><br>
 
@@ -33,7 +33,7 @@ Net.TYPE = {
 Net.get_type() -> number
 ```
 
-Returns the corresponding [`Net.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Net#TYPE) based on the current network status.
+Returns the corresponding [`Net.TYPE`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Net#TYPE) based on the current network status.
 
 **Parameters:**  
 None

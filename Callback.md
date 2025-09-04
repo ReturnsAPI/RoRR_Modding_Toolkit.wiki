@@ -1,9 +1,9 @@
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#enums)
-  * [`Callback.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#TYPE)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Callback#enums)
+  * [`Callback.TYPE`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Callback#TYPE)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#static-methods)
-  * [`Callback.add`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#add)
-  * [`Callback.remove`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#remove)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Callback#static-methods)
+  * [`Callback.add`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Callback#add)
+  * [`Callback.remove`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Callback#remove)
 
 <br><br>
 
@@ -77,7 +77,7 @@ Replaces old callback with same ID if it already exists.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `callback`    | number or string | The [`Callback.TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Callback#TYPE) to register. <br>e.g., `Callback.TYPE.onDeath` or `"onDeath"` |
+| `callback`    | number or string | The [`Callback.TYPE`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Callback#TYPE) to register. <br>e.g., `Callback.TYPE.onDeath` or `"onDeath"` |
 | `id`          | string   | The identifier to register under. |
 | `func`        | function | The function to register. <br>The arguments for it are callback-dependent (listed below). |
 

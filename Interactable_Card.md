@@ -1,10 +1,10 @@
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Card#enums)
-  * [`Interactable_Card.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Card#ARRAY)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable_Card#enums)
+  * [`Interactable_Card.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable_Card#ARRAY)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Card#static-methods)
-  * [`Interactable_Card.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Card#new)
-  * [`Interactable_Card.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Card#find)
-  * [`Interactable_Card.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Interactable_Card#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable_Card#static-methods)
+  * [`Interactable_Card.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable_Card#new)
+  * [`Interactable_Card.find`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable_Card#find)
+  * [`Interactable_Card.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Interactable_Card#wrap)
 
 <br><br>
 

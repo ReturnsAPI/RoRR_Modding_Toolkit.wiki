@@ -1,29 +1,29 @@
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#enums)
-  * [`Item.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#ARRAY)
-  * [`Item.TIER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER)
-  * [`Item.LOOT_TAG`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG)
-  * [`Item.STACK_KIND`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#STACK_KIND)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#enums)
+  * [`Item.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#ARRAY)
+  * [`Item.TIER`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#TIER)
+  * [`Item.LOOT_TAG`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG)
+  * [`Item.STACK_KIND`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#STACK_KIND)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#static-methods)
-  * [`Item.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#new)
-  * [`Item.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#find)
-  * [`Item.find_all`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#find_all)
-  * [`Item.get_random`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#get_random)
-  * [`Item.spawn_crate`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#spawn_crate)
-  * [`Item.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#static-methods)
+  * [`Item.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#new)
+  * [`Item.find`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#find)
+  * [`Item.find_all`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#find_all)
+  * [`Item.get_random`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#get_random)
+  * [`Item.spawn_crate`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#spawn_crate)
+  * [`Item.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
-  * [`item:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#create)
-  * [`item:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#add_callback)
-  * [`item:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#clear_callbacks)
-  * [`item:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#set_sprite)
-  * [`item:set_tier`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#set_tier)
-  * [`item:set_loot_tags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#set_loot_tags)
-  * [`item:is_unlocked`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#is_unlocked)
-  * [`item:add_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#add_achievement)
-  * [`item:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#progress_achievement)
-  * [`item:is_loot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#is_loot)
-  * [`item:toggle_loot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#toggle_loot)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#instance-methods)
+  * [`item:create`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#create)
+  * [`item:add_callback`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#add_callback)
+  * [`item:clear_callbacks`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#clear_callbacks)
+  * [`item:set_sprite`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#set_sprite)
+  * [`item:set_tier`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#set_tier)
+  * [`item:set_loot_tags`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#set_loot_tags)
+  * [`item:is_unlocked`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#is_unlocked)
+  * [`item:add_achievement`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#add_achievement)
+  * [`item:progress_achievement`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#progress_achievement)
+  * [`item:is_loot`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#is_loot)
+  * [`item:toggle_loot`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#toggle_loot)
 
 <br><br>
 
@@ -153,7 +153,7 @@ and a boolean that is `true` if the table is not empty.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `filter`      | string or number or bool | Namespace (e.g., `ror`) or [`Item.TIER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER) or true or false for the `is_hidden` property, etc|
+| `filter`      | string or number or bool | Namespace (e.g., `ror`) or [`Item.TIER`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#TIER) or true or false for the `is_hidden` property, etc|
 | `property`    | number   | An item property [`Item.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#ARRAY). If left empty, will default to filtering `namespace` |
 
 **Example(s):**
@@ -177,7 +177,7 @@ There are no weightings between multiple tiers.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | number   | A variable amount of [tiers](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER). <br>If unspecified, picks from all items. |
+| `...`         | number   | A variable amount of [tiers](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#TIER). <br>If unspecified, picks from all items. |
 
 <br><br>
 
@@ -196,7 +196,7 @@ If run as the host in an online session, the crate contents will automatically b
 | ------------- | -------- | --------------- |
 | `x`           | number   | The x position to spawn at.
 | `y`           | number   | The y position to spawn at.
-| `tier`        | number   | The [`Item.TIER`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER) of the crate. <br>Determines appearance and default contents.
+| `tier`        | number   | The [`Item.TIER`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#TIER) of the crate. <br>Determines appearance and default contents.
 | `[items]`     | table    | The contents to replace the base item pool with.
 
 <br><br>
@@ -327,7 +327,7 @@ Sets the sprite of the item and its log (if it exists).
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `sprite`      | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Resources).
+| `sprite`      | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Resources).
 
 **Example(s):**
 ```lua
@@ -352,7 +352,7 @@ Sets the tier of the item and performs relevant actions:
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `tier`        | number   | The [tier](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#TIER) to set it to.
+| `tier`        | number   | The [tier](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#TIER) to set it to.
 
 **Example(s):**
 ```lua
@@ -374,7 +374,7 @@ Sets the loot tags of the item.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | number(s) | A variable amount of [`Item.LOOT_TAG`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG)s to add.
+| `...`         | number(s) | A variable amount of [`Item.LOOT_TAG`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG)s to add.
 
 **Example(s):**
 ```lua

@@ -1,23 +1,23 @@
 This object type allows for easier manipulation of GameMaker DS Lists.  
 DS Lists should always be destroyed once they are no longer in use.  
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#static-methods)
-  * [`List.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#new)
-  * [`List.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#static-methods)
+  * [`List.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#new)
+  * [`List.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#instance-methods)
-  * [`list:exists`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#exists)
-  * [`list:destroy`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#destroy)
-  * [`list:get`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#get)
-  * [`list:set`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#set)
-  * [`list:size`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#size)
-  * [`list:add`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#add)
-  * [`list:insert`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#insert)
-  * [`list:delete`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#delete)
-  * [`list:clear`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#clear)
-  * [`list:contains`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#contains)
-  * [`list:find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#find)
-  * [`list:sort`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/List#sort)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#instance-methods)
+  * [`list:exists`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#exists)
+  * [`list:destroy`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#destroy)
+  * [`list:get`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#get)
+  * [`list:set`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#set)
+  * [`list:size`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#size)
+  * [`list:add`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#add)
+  * [`list:insert`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#insert)
+  * [`list:delete`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#delete)
+  * [`list:clear`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#clear)
+  * [`list:contains`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#contains)
+  * [`list:find`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#find)
+  * [`list:sort`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/List#sort)
 
 <br><br>
 

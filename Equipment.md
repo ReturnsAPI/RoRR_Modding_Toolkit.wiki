@@ -1,25 +1,25 @@
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#enums)
-  * [`Equipment.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#ARRAY)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#enums)
+  * [`Equipment.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#ARRAY)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#static-methods)
-  * [`Equipment.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#new)
-  * [`Equipment.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#find)
-  * [`Equipment.get_random`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#get_random)
-  * [`Equipment.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#static-methods)
+  * [`Equipment.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#new)
+  * [`Equipment.find`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#find)
+  * [`Equipment.get_random`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#get_random)
+  * [`Equipment.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#wrap)
 
-* [**Instance Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#instance-methods)
-  * [`equipment:create`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#create)
-  * [`equipment:add_callback`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#add_callback)
-  * [`equipment:clear_callbacks`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#clear_callbacks)
-  * [`equipment:set_sprite`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#set_sprite)
-  * [`equipment:set_loot_tags`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#set_loot_tags)
-  * [`equipment:set_cooldown`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#set_cooldown)
-  * [`equipment:set_passive`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#set_passive)
-  * [`equipment:is_unlocked`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#is_unlocked)
-  * [`equipment:add_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#add_achievement)
-  * [`equipment:progress_achievement`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#progress_achievement)
-  * [`equipment:is_loot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#is_loot)
-  * [`equipment:toggle_loot`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Equipment#toggle_loot)
+* [**Instance Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#instance-methods)
+  * [`equipment:create`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#create)
+  * [`equipment:add_callback`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#add_callback)
+  * [`equipment:clear_callbacks`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#clear_callbacks)
+  * [`equipment:set_sprite`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#set_sprite)
+  * [`equipment:set_loot_tags`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#set_loot_tags)
+  * [`equipment:set_cooldown`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#set_cooldown)
+  * [`equipment:set_passive`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#set_passive)
+  * [`equipment:is_unlocked`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#is_unlocked)
+  * [`equipment:add_achievement`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#add_achievement)
+  * [`equipment:progress_achievement`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#progress_achievement)
+  * [`equipment:is_loot`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#is_loot)
+  * [`equipment:toggle_loot`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Equipment#toggle_loot)
 
 <br><br>
 
@@ -200,7 +200,7 @@ Sets the sprite of the equipment and its log (if it exists).
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `sprite`      | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Resources).
+| `sprite`      | sprite   | The GameMaker sprite resource. <br>A new one can be added via [`Resources.sprite_load`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Resources).
 
 <br><br>
 
@@ -214,7 +214,7 @@ Sets the loot tags of the equipment.
 **Parameters:**  
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
-| `...`         | number(s) | A variable amount of [`Item.LOOT_TAG`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG)s to add.
+| `...`         | number(s) | A variable amount of [`Item.LOOT_TAG`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Item#LOOT_TAG)s to add.
 
 <br><br>
 

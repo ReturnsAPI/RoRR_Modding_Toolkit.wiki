@@ -1,11 +1,11 @@
-* [**Enums**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card#enums)
-  * [`Monster_Card.ARRAY`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card#ARRAY)
-  * [`Monster_Card.SPAWN_TYPE`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card#SPAWN_TYPE)
+* [**Enums**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Monster_Card#enums)
+  * [`Monster_Card.ARRAY`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Monster_Card#ARRAY)
+  * [`Monster_Card.SPAWN_TYPE`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Monster_Card#SPAWN_TYPE)
 
-* [**Static Methods**](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card#static-methods)
-  * [`Monster_Card.new`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card#new)
-  * [`Monster_Card.find`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card#find)
-  * [`Monster_Card.wrap`](https://github.com/RoRRModdingToolkit/RoRR_Modding_Toolkit/wiki/Monster_Card#wrap)
+* [**Static Methods**](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Monster_Card#static-methods)
+  * [`Monster_Card.new`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Monster_Card#new)
+  * [`Monster_Card.find`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Monster_Card#find)
+  * [`Monster_Card.wrap`](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Monster_Card#wrap)
 
 <br><br>
 
