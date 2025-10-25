@@ -191,6 +191,55 @@ local ints = {"chest1", "chest2"}
 stage:add_interactable(ints)
 ```
 
+**List of all available Interactables in the game**
+
+| **Interactable** | **Internal Name** |
+| ------------- | -------- |
+| Small Chest         | chest1 |
+| Large Chest | chest2
+| Item Shop Roullete | chest4
+| Golden/Legendary Chest | chest5
+| Small Chest (Damage Category) | chestDamage1
+| Large Chest (Damage Category)| chestDamage2
+| Small Chest (Healing Category)| chestHealing1
+| Large Chest (Healing Category)| chestHealing2
+| Small Chest (Utility Category)| chestUtility1
+| Large Chest (Utility Category)| chestUtility2
+| Small Barrel | barrel1
+| Large Barrel | barrel2
+| Golden/Keycard Barrel | barrel3
+| Strange Battery Pot | barrel4
+| Equipment Barrel | barrelEquipment
+| Equipment Activator | equipmentActivator
+| Golem Shrine | shrine1
+| Blood Shrine | shrine2
+| Imp Shrine | shrine3
+| Imp Overlord Shrine | shrine3S
+| Rock Shrine | shrine4
+| Providence Shrine | shrine5
+| UNUSED Temporary Item Shrine | shrine6
+| UNUSED Empower Shrine | shrineEmpower
+| Mountain Shrine | shrineMountain
+| Mountain Shrine (Prestige Artifact) | shrineMountainS
+| Gunner Drone | drone1
+| Attack Drone | drone2
+| Missile Drone | drone3
+| Healing Drone | drone4
+| Laser Drone | drone5
+| Flame Drone | drone6
+| Medical Drone | drone7
+| Upgraded Laser Drone | drone8
+| Upgraded Missile Drone | drone9
+| Upgraded Flame Drone | drone10
+| Golem Drone | droneGolem
+| Jelly Drone | droneJelly
+| Drone Upgrader | droneUpgrader
+| Drone Recycler | droneRecycler
+| Item Shop (White) | shop1
+| Item Shop (Green) | shop2
+| Item Shop (Equipment) | shopEquipment
+| Temporary Item Vendor | vendor
+
 <br><br>
 
 <a name="add_interactable_loop"></a>
@@ -232,6 +281,53 @@ Adds the monster card(s) to the stage's spawn pool.
 | **Parameter** | **Type** | **Description** |
 | ------------- | -------- | --------------- |
 | `...`         | Card ID(s), Card string identifier(s), <br>Monster_Card object(s), table | A variable amount of cards to add. <br>Alternatively, a table containing them can be provided. |
+
+**List of all available Enemies in the game**
+
+|  **Enemy**  |  **Internal Name**  |
+| ------------- | -------- |
+| Lemurian | lemurian
+| Stone Golem | golem
+| Snow Golem | snowGolem
+| Shining Golem | shiningGolem
+| Jellyfish | jellyfish
+| Lesser Wisp | wisp
+| Greater Wisp | greaterWisp
+| Colossus | colossus
+| Wandering Vagrant | wanderingVagrant
+| Magma Worm | magmaWorm
+| Sand Crab | crab
+| Imp | imp
+| Mushrum | mushrum
+| Ancient Wisp | ancientWisp
+| Bighorn Bison | bison
+| Clay Man | clayMan 
+| Mechanical Spider | spider
+| Evolved Lemurian | evolvedLemurian
+| Toxic Beast | toxicBeast
+| Cremator | cremator
+| Child | child
+| Parent | parent
+| Archer Bug | archerBug
+| Scavenger | scavenger
+| Temple Guard | templeGuard
+| Imp Overlord | impOverlord
+| Elder Lemurian | elderLemurian
+| Spitter | spitter
+| Gup | gup
+| Archaic Wisp | archaicWisp
+| Young Vagrant | youngVagrant
+| Whorl | whorl
+| Ifrit | ifrit
+| Macrobe | macrobe
+| Trokk | trokk
+| Lemurian Cavalry | lemrider
+| Swift | swift
+| Macrobic Predator | macroPredator
+| Lynx Totem | lynxTribe
+| Tuber | tuber
+| Bramble | bramble
+| UNUSED Tardigrade | tardigrade
 
 <br><br>
 
