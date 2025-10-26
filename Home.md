@@ -1,3 +1,7 @@
+**[ReturnsAPI](https://thunderstore.io/c/risk-of-rain-returns/p/ReturnsAPI/ReturnsAPI/) should be used instead over this.**
+
+---
+
 Documentation for RoRR Modding Toolkit.  
 
 Include `RoRRModdingToolkit-RoRR_Modding_Toolkit-1.2.19` as a dependency in `manifest.json`.
@@ -17,8 +21,6 @@ local RMT = mods["RoRRModdingToolkit-RoRR_Modding_Toolkit"].setup()
 **For new modders:**  
 Download and import both [GlobalExtensions and ObjectBrowser](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/tree/main/_ObjectBrowser) (by [AndreLouisIssa](https://github.com/AndreLouisIssa)) if you want to see variables, vanilla functions, etc.  
 Visit the [Getting Started](https://github.com/ReturnsAPI/RoRR_Modding_Toolkit/wiki/Getting-Started) page for a basic rundown.  
-
-**Notice:** RoRR Modding Toolkit will be superceded by ReturnsAPI at some point in the future, which will be mostly similar in syntax but with some differences.
 
 <br>
 
